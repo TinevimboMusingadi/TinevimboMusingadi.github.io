@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does the effect build up with age? · Dimensional Dynamics</title><meta name="description" content="Could the effect grow gradually as the universe gets older?">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/app.js"></script></head><body data-study="3">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+    <div class="trail"><a href="index.html#experiments">← All experiments</a><span>12 December 2026</span></div>
+    <section class="study"><div class="meta"><b>EXP. 03</b><span>Observations</span></div><h1>Does the effect build up with age?</h1></section>
+    <div class="columns"><aside class="panel">
+    <div class="paneltop"><b>Explore the model</b><button id="reset">↺ &nbsp;Reset</button></div>
+    <p class="axis">Active fraction Y</p>
+    <svg id="plot" data-values='[]' viewBox="0 0 400 222" role="img" aria-label="Active fraction Y by Proper age in units of 1/K"></svg>
+    <div class="xaxis">Proper age in units of 1/K</div><label for="control">Rate λ<output id="value" for="control"></output></label>
+    <input id="control" type="range" min="0.1" max="15" step="0.01" value="10.17">
+    <div class="answer" aria-live="polite"></div><p class="note">Compare the fraction of the final contribution that has built up after one expansion time. This illustrates the time law at a chosen rate.</p></aside>
+    <article><p>Imagine each tick of a cosmic clock fills a fixed fraction of the remaining gap to a maximum expansion effect. Early on there is much room to grow. Later the contribution barely changes. A slow buildup would leave a trace in distances to distant galaxies even if the universe is close to saturation today.</p>
+<h2 id="a-clock-with-an-initial-condition">A clock with an initial condition</h2>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> be proper time since an initial dense slice along comoving worldlines. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> be the fraction of a proposed final contribution <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>K</mi><mn>2</mn></msup><annotation encoding="application/x-tex">K^2</annotation></semantics></math> to the squared expansion rate. Choose <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K&gt;0</annotation></semantics></math> in inverse seconds and a dimensionless speed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lambda&gt;0</annotation></semantics></math>.</p>
+<div class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>Y</mi></mrow><mrow><mi>d</mi><mi>T</mi></mrow></mfrac><mo>=</mo><mi>λ</mi><mi>K</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>Y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>H</mi><mn>2</mn></msup><mo>=</mo><msubsup><mi>H</mi><mi>m</mi><mn>2</mn></msubsup><mo>+</mo><msup><mi>K</mi><mn>2</mn></msup><mi>Y</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\frac{dY}{dT}=\lambda K(1-Y),\qquad Y(0)=0,\qquad H^2=H_m^2+K^2 Y.
+</annotation></semantics></math></div>
+<p>Integration gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>K</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">Y=1-e^{-\lambda KT}</annotation></semantics></math>. With conserved dust, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>m</mi></msub><mo>∝</mo><msup><mi>a</mi><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">H_m\propto a^{-3/2}</annotation></semantics></math>. At late times <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>m</mi></msub><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_m\to0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>→</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">H\to K</annotation></semantics></math>. The clock needs a starting surface and a flow of observers. This model proposes an actual dynamical contribution to the expansion. A uniform redefinition of the time coordinate cannot create it.</p>
+<p>We considered a response over one asymptotic expansion time, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lambda=1</annotation></semantics></math>, and one volume expansion time, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\lambda=3</annotation></semantics></math>. We also varied the speed between 0.1 and 100. For context, <a href="https://arxiv.org/abs/0707.4049">agegraphic dark energy</a> uses a cosmic age scale with a different dependence on age. We make no claim of priority for the exponential law.</p>
+<h2 id="how-we-solved-it">How we solved it</h2>
+<p>We need the age to compute the expansion, but the expansion itself sets the age. Define <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>K</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">u=KT</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>K</mi><mi>/</mi><msub><mi>H</mi><mi>m</mi></msub><mo>=</mo><msub><mi>s</mi><mn>0</mn></msub><msup><mi>a</mi><mrow><mn>3</mn><mi>/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">s=K/H_m=s_0 a^{3/2}</annotation></semantics></math>. Since <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>s</mi><mo accent="true">̇</mo></mover><mo>=</mo><mn>3</mn><mi>H</mi><mi>s</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\dot s=3Hs/2</annotation></semantics></math>, the coupled problem reduces to</p>
+<div class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mi>d</mi><mi>s</mi></mrow></mfrac><mo>=</mo><mfrac><mn>2</mn><mrow><mn>3</mn><msqrt><mrow><mn>1</mn><mo>+</mo><msup><mi>s</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>u</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msqrt></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>E</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mo>+</mo><msubsup><mi>s</mi><mn>0</mn><mn>2</mn></msubsup><mi>Y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>1</mn><mo>+</mo><msubsup><mi>s</mi><mn>0</mn><mn>2</mn></msubsup><mi>Y</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>s</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\frac{du}{ds}=\frac{2}{3\sqrt{1+s^2(1-e^{-\lambda u})}},\qquad
+E^2(z)=\frac{(1+z)^3+s_0^2Y(s)}{1+s_0^2Y(s_0)}.
+</annotation></semantics></math></div>
+<p>We integrate from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s=0</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u=0</annotation></semantics></math>, treating the early universe as dust for this exploratory calculation. We also delay the initial condition to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">z=50</annotation></semantics></math>. Neglecting radiation precludes a precision early-universe interpretation. An independent proper-time integral from redshift two to today checks the change of variables.</p>
+<figure>
+<img src="assets/age.png" alt="The best fit saturates rapidly. Slow buildup increases the distance fit penalty." />
+<figcaption aria-hidden="true">The best fit saturates rapidly. Slow buildup increases the distance fit penalty.</figcaption>
+</figure>
+<h2 id="what-happened">What happened</h2>
+<div class="scroll" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Speed</th>
+<th style="text-align: right;">Joint χ²</th>
+<th style="text-align: right;">Change from flat ΛCDM</th>
+<th style="text-align: right;">BAO χ² with the shape fitted only to supernovae</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: right;">1469.08</td>
+<td style="text-align: right;">+52.94</td>
+<td style="text-align: right;">157.81</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td style="text-align: right;">1432.08</td>
+<td style="text-align: right;">+15.94</td>
+<td style="text-align: right;">73.38</td>
+</tr>
+<tr class="odd">
+<td>Free, joint best 10.17</td>
+<td style="text-align: right;">1415.35</td>
+<td style="text-align: right;">−0.79</td>
+<td style="text-align: right;">22.52</td>
+</tr>
+<tr class="even">
+<td>Instantaneous</td>
+<td style="text-align: right;">1416.14</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">24.12</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the free row, the supernova-only fit used in the last column gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>8.73</mn></mrow><annotation encoding="application/x-tex">\lambda=8.73</annotation></semantics></math>. Delaying the clock start increases the joint χ² at speeds 1 and 3 by only 0.41 and 0.19, respectively.</p>
+<p><strong>The best fit is already 99.97% saturated today.</strong> The profile rises by one near a speed of 6.94 on the low side. It never rises that far on the high side, even in the instantaneous limit. Adding a speed parameter reduces χ² by only 0.79, giving a nominal AIC change of +1.21. The model does not require a finite buildup time.</p>
+<h2 id="the-unresolved-physics">The unresolved physics</h2>
+<p>If the growing contribution is a separately conserved fluid, then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>Y</mi></msub><mo>=</mo><mi>−</mi><mn>1</mn><mo>−</mo><mover><mi>Y</mi><mo accent="true">̇</mo></mover><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mi>H</mi><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&lt;</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">w_Y=-1-\dot Y/(3HY)&lt;-1</annotation></semantics></math> while it grows. We would need a consistent stress tensor and stable perturbations, or a specified change in gravity. The chosen age origin is also undefined in a perfectly empty, eternal spacetime. A covariant completion must explain both the clock and its origin.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+    <nav class="paging"><a href="02-rate-composition.html">← 02 &nbsp;Combining expansion rates</a><a href="04-noise-and-stability.html">04 &nbsp;Signal or chance? →</a></nav>
+    <dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How do matter and empty space combine? · Dimensional Dynamics</title><meta name="description" content="How should the expansion rates from matter and empty space combine?">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/app.js"></script></head><body data-study="2">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+    <div class="trail"><a href="index.html#experiments">← All experiments</a><span>12 December 2026</span></div>
+    <section class="study"><div class="meta"><b>EXP. 02</b><span>Observations</span></div><h1>How do matter and empty space combine?</h1></section>
+    <div class="columns"><aside class="panel">
+    <div class="paneltop"><b>Explore the model</b><button id="reset">↺ &nbsp;Reset</button></div>
+    <p class="axis">Increase in χ²</p>
+    <svg id="plot" data-values='[[1.0, 38.75502], [1.1, 28.19412], [1.2, 19.44857], [1.3, 12.44342], [1.4, 7.09406], [1.5, 3.3085], [1.6, 0.98953], [1.7000000000000002, 0.03671], [1.7242561966347507, 0.0], [1.8, 0.34818], [1.9, 1.82221], [2.0, 4.35855], [2.1, 7.85953], [2.2, 12.23093], [2.3, 17.38269], [2.4000000000000004, 23.22941], [2.5, 29.69067], [2.6, 36.69122], [2.7, 44.16108], [2.8, 52.03549], [2.9000000000000004, 60.25484], [3.0, 68.76448], [3.1, 77.51452], [3.2, 86.4596], [3.3000000000000003, 95.55863], [3.4000000000000004, 104.77451], [3.5, 114.07385], [3.6, 123.4267], [3.7, 132.80631], [3.8000000000000003, 142.1888], [3.9000000000000004, 151.553], [4.0, 160.88014]]' viewBox="0 0 400 222" role="img" aria-label="Increase in χ² by Power p"></svg>
+    <div class="xaxis">Power p</div><label for="control">Power p<output id="value" for="control"></output></label>
+    <input id="control" type="range" min="1" max="4" step="0.01" value="1.72">
+    <div class="answer" aria-live="polite"></div><p class="note">Values between computed fits use linear interpolation. For each sampled power, matter density and both calibration constants have been refitted. Lower values fit better.</p></aside>
+    <article><p>The empty-space argument left us with a constant rate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>. The real universe also contains matter. If matter alone gives a rate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mi>m</mi></msub><annotation encoding="application/x-tex">H_m</annotation></semantics></math> and empty space alone gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>, why should their squares add? We tested a family in which the power itself can vary.</p>
+<h2 id="from-the-thought-experiment-to-a-prediction">From the thought experiment to a prediction</h2>
+<p>Set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a=1</annotation></semantics></math> today, let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>m</mi></msub><mo>=</mo><msub><mi>H</mi><mn>0</mn></msub><msqrt><mi>Ω</mi></msqrt><mspace width="0.167em"></mspace><msup><mi>a</mi><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">H_m=H_0\sqrt{\Omega}\,a^{-3/2}</annotation></semantics></math> and assume the expanding branch. Both rates have units of inverse time. For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p&gt;0</annotation></semantics></math>,</p>
+<div class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>H</mi><mi>p</mi></msup><mo>=</mo><msubsup><mi>H</mi><mi>m</mi><mi>p</mi></msubsup><mo>+</mo><msup><mi>K</mi><mi>p</mi></msup><mo>,</mo><mspace width="2.0em"></mspace><mfrac><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><msub><mi>H</mi><mn>0</mn></msub></mfrac><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><mi>f</mi><mo>+</mo><mi>f</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mn>3</mn><mi>p</mi><mi>/</mi><mn>2</mn></mrow></msup><mo stretchy="true" form="postfix">]</mo></mrow><mrow><mn>1</mn><mi>/</mi><mi>p</mi></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>f</mi><mo>=</mo><msup><mi>Ω</mi><mrow><mi>p</mi><mi>/</mi><mn>2</mn></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+H^p=H_m^p+K^p,\qquad
+\frac{H(z)}{H_0}=\left[1-f+f(1+z)^{3p/2}\right]^{1/p},\qquad f=\Omega^{p/2}.
+</annotation></semantics></math></div>
+<p>The matter term dominates in the distant past and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>→</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">H\to K</annotation></semantics></math> in the future. The two limits agree across the family. The middle is where different powers predict different distances. The present deceleration is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mn>0</mn></msub><mo>=</mo><mn>3</mn><mi>f</mi><mi>/</mi><mn>2</mn><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">q_0=3f/2-1</annotation></semantics></math>.</p>
+<p>Only <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">p=2</annotation></semantics></math> has the usual flat matter-plus-constant Friedmann interpretation. At other powers, Ω parameterizes the early matter-like coefficient. Its identification with independently measured matter density requires an underlying theory.</p>
+<figure>
+<img src="assets/power.png" alt="The expansion histories differ most around redshift 0.5 to 0.7. The fitted power lies below two." />
+<figcaption aria-hidden="true">The expansion histories differ most around redshift 0.5 to 0.7. The fitted power lies below two.</figcaption>
+</figure>
+<h2 id="what-happened">What happened</h2>
+<div class="scroll" tabindex="0"><table>
+
+<thead>
+<tr class="header">
+<th>Power</th>
+<th style="text-align: right;">Fitted Ω</th>
+<th style="text-align: right;">Present q</th>
+<th style="text-align: right;">Joint χ²</th>
+<th style="text-align: right;">BAO χ² after fitting the shape to supernovae alone</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: right;">0.2363</td>
+<td style="text-align: right;">−0.271</td>
+<td style="text-align: right;">1450.54</td>
+<td style="text-align: right;">186.02</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td style="text-align: right;">0.3042</td>
+<td style="text-align: right;">−0.544</td>
+<td style="text-align: right;">1416.14</td>
+<td style="text-align: right;">24.12</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td style="text-align: right;">0.3290</td>
+<td style="text-align: right;">−0.838</td>
+<td style="text-align: right;">1572.66</td>
+<td style="text-align: right;">364.93</td>
+</tr>
+<tr class="even">
+<td>Free, joint best 1.724</td>
+<td style="text-align: right;">0.2942</td>
+<td style="text-align: right;">−0.478</td>
+<td style="text-align: right;">1411.78</td>
+<td style="text-align: right;">14.55</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last column uses a separate experiment. We fit Ω and, where applicable, the power only to supernovae, then fit just the BAO ruler scale to the 13 BAO values. That gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>1.571</mn></mrow><annotation encoding="application/x-tex">p=1.571</annotation></semantics></math> for the free case. This cross-check reuses already studied surveys. It is not a blind forecast.</p>
+<p>The free fit lowered χ² by 4.36 at the cost of one additional shape parameter. The nominal change in Akaike information criterion is −2.36. Refitting Ω at each power, the profile rises by one at 1.599 and 1.854. Neither simple linear addition nor fourth-power addition worked well.</p>
+<h2 id="what-did-we-rediscover">What did we rediscover?</h2>
+<p>In flat GR, treat the total density as a single fluid with pressure <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>−</mi><mi>A</mi><mi>/</mi><msup><mi>ρ</mi><mi>α</mi></msup></mrow><annotation encoding="application/x-tex">P=-A/\rho^\alpha</annotation></semantics></math> in units <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">c=1</annotation></semantics></math>. Energy conservation gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ρ</mi><mrow><mn>1</mn><mo>+</mo><mi>α</mi></mrow></msup><mo>=</mo><mi>A</mi><mo>+</mo><mi>B</mi><msup><mi>a</mi><mrow><mi>−</mi><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>α</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msup></mrow><annotation encoding="application/x-tex">\rho^{1+\alpha}=A+B a^{-3(1+\alpha)}</annotation></semantics></math>. Since <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>H</mi><mn>2</mn></msup><annotation encoding="application/x-tex">H^2</annotation></semantics></math> is proportional to density, this reproduces our background law with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>α</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">p=2(1+\alpha)</annotation></semantics></math>. It is a continuation of the <a href="https://arxiv.org/abs/gr-qc/0202064">generalized Chaplygin gas</a> formula. Our best fit gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mi>−</mi><mn>0.138</mn></mrow><annotation encoding="application/x-tex">\alpha=-0.138</annotation></semantics></math>, outside the positive range considered in that paper. This correspondence concerns the total background history and assumes no separate baryon or radiation term.</p>
+<p>The extra flexibility gives an interesting fit. The <a href="04-noise-and-stability.html">stability check</a> exposes a problem with the simplest physical interpretation.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+    <nav class="paging"><a href="01-empty-space.html">← 01 &nbsp;Equal ticks, equal stretches</a><a href="03-proper-age.html">03 &nbsp;Expansion with age →</a></nav>
+    <dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>
