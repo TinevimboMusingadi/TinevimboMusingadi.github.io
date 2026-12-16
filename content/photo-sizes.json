@@ -1,0 +1,122 @@
+{
+  "econet-prize": {
+    "w": 1080,
+    "h": 719
+  },
+  "econet-panel": {
+    "w": 1080,
+    "h": 720
+  },
+  "econet-portrait": {
+    "w": 1205,
+    "h": 1600
+  },
+  "isef-poster": {
+    "w": 810,
+    "h": 810
+  },
+  "isef-booth": {
+    "w": 1024,
+    "h": 768
+  },
+  "isef-flag": {
+    "w": 816,
+    "h": 540
+  },
+  "isef-friends": {
+    "w": 720,
+    "h": 484
+  },
+  "ai4i-trophy": {
+    "w": 1205,
+    "h": 1600
+  },
+  "ai4i-stage": {
+    "w": 1204,
+    "h": 1600
+  },
+  "indaba-sponsors": {
+    "w": 1205,
+    "h": 1600
+  },
+  "cassava-prize": {
+    "w": 1205,
+    "h": 1600
+  },
+  "tpu-sprint-badge": {
+    "w": 1205,
+    "h": 1600
+  },
+  "indaba-friends": {
+    "w": 1600,
+    "h": 1200
+  },
+  "indaba-selfie": {
+    "w": 1080,
+    "h": 810
+  },
+  "indaba-crew": {
+    "w": 1600,
+    "h": 1200
+  },
+  "indaba-trio": {
+    "w": 900,
+    "h": 1600
+  },
+  "buskers-2022": {
+    "w": 1080,
+    "h": 1080
+  },
+  "talk-laptop": {
+    "w": 1000,
+    "h": 750
+  },
+  "talk-cloud-symposium": {
+    "w": 608,
+    "h": 1080
+  },
+  "talk-night": {
+    "w": 1080,
+    "h": 810
+  },
+  "talk-ai-week": {
+    "w": 1020,
+    "h": 765
+  },
+  "teaching": {
+    "w": 1600,
+    "h": 1200
+  },
+  "skills-week": {
+    "w": 1600,
+    "h": 900
+  },
+  "hackathon-room": {
+    "w": 1080,
+    "h": 720
+  },
+  "poster-session": {
+    "w": 1200,
+    "h": 1600
+  },
+  "poster-screen": {
+    "w": 1200,
+    "h": 1600
+  },
+  "braai": {
+    "w": 1200,
+    "h": 1600
+  },
+  "mt-ziwa": {
+    "w": 1200,
+    "h": 1600
+  },
+  "sky-selfie": {
+    "w": 684,
+    "h": 912
+  },
+  "nyanga": {
+    "w": 1600,
+    "h": 1200
+  }
+}
