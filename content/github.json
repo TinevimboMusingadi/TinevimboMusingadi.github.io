@@ -1,6 +1,31 @@
 {
-  "fetchedAt": "2026-12-16T10:21:11.461Z",
+  "fetchedAt": "2026-12-24T17:21:02.927Z",
   "repos": [
+    {
+      "name": "TinevimboMusingadi",
+      "description": "Config files for my GitHub profile.",
+      "language": "Jupyter Notebook",
+      "stars": 2,
+      "fork": false,
+      "pushedAt": "2026-12-21T04:30:31Z",
+      "url": "https://github.com/TinevimboMusingadi/TinevimboMusingadi",
+      "homepage": "https://github.com/TinevimboMusingadi",
+      "topics": [
+        "config",
+        "github-config"
+      ]
+    },
+    {
+      "name": "potential-bassoon",
+      "description": "my repo  for the final challenge for the econ Ai hack",
+      "language": "TypeScript",
+      "stars": 1,
+      "fork": false,
+      "pushedAt": "2026-12-16T12:04:10Z",
+      "url": "https://github.com/TinevimboMusingadi/potential-bassoon",
+      "homepage": "",
+      "topics": []
+    },
     {
       "name": "kwtfs-public",
       "description": "Teaching one LM when to decide in one step, answer directly, or reason (Qwen3-4B, Tunix, TPU)",
@@ -64,17 +89,6 @@
       "fork": false,
       "pushedAt": "2026-12-12T23:32:48Z",
       "url": "https://github.com/TinevimboMusingadi/demosense",
-      "homepage": "",
-      "topics": []
-    },
-    {
-      "name": "potential-bassoon",
-      "description": "my repo  for the final challenge for the econ Ai hack",
-      "language": "TypeScript",
-      "stars": 1,
-      "fork": false,
-      "pushedAt": "2026-12-12T22:56:27Z",
-      "url": "https://github.com/TinevimboMusingadi/potential-bassoon",
       "homepage": "",
       "topics": []
     },
@@ -209,20 +223,6 @@
       "url": "https://github.com/TinevimboMusingadi/llm-steering-tpu",
       "homepage": "",
       "topics": []
-    },
-    {
-      "name": "TinevimboMusingadi",
-      "description": "Config files for my GitHub profile.",
-      "language": "Jupyter Notebook",
-      "stars": 2,
-      "fork": false,
-      "pushedAt": "2026-11-11T11:11:06Z",
-      "url": "https://github.com/TinevimboMusingadi/TinevimboMusingadi",
-      "homepage": "https://github.com/TinevimboMusingadi",
-      "topics": [
-        "config",
-        "github-config"
-      ]
     },
     {
       "name": "interp-engine",

@@ -79,6 +79,9 @@ export default function Hero() {
             <Link href="/explore/" className="group inline-flex items-center gap-3 border border-ink/40 px-6 py-3 transition-colors hover:border-chalk hover:text-chalk">
               Explore the map <span className="transition-transform duration-500 group-hover:translate-x-1">→</span>
             </Link>
+            <Link href="/palazzo/" className="group inline-flex items-center gap-3 border border-chalk px-6 py-3 text-chalk transition-colors hover:bg-chalk hover:text-paper">
+              Walk the Colosseo in 3D <span className="transition-transform duration-500 group-hover:translate-x-1">→</span>
+            </Link>
           </motion.div>
           <motion.a
             href="#victories"

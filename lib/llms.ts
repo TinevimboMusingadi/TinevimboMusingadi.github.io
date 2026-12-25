@@ -30,7 +30,7 @@ export function llmsSummary(full: boolean) {
   }
   L.push('## Pages',
     `- Story: ${site.url}/`, `- Research: ${site.url}/research/`, `- Workshop (all repos): ${site.url}/workshop/`,
-    `- Library: ${site.url}/library/`, `- Life: ${site.url}/life/`, `- Now: ${site.url}/now/`,
+    `- Library: ${site.url}/library/`, `- Life: ${site.url}/life/`, `- Now: ${site.url}/now/`, `- Il Colosseo (walkable 3D building): ${site.url}/palazzo/`,
     `- Write-up, adaptive compute: ${site.links.kwtfsBlog}`, `- Write-up, batched steering: ${site.links.steeringBlog}`,
     `- Physics, Dimensional Dynamics: ${site.url}${site.links.dimensional}`,
     `- Full version of this file: ${site.url}/llms-full.txt`, '');

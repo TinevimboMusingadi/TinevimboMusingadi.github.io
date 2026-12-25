@@ -27,4 +27,5 @@ export const nav = [
   { href: '/library/', label: 'Library', roman: 'V' },
   { href: '/life/', label: 'Life', roman: 'VI' },
   { href: '/now/', label: 'Now', roman: 'VII' },
+  { href: '/palazzo/', label: 'Il Colosseo', roman: 'VIII' },
 ];

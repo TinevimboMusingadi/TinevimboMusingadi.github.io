@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import PageHead from '@/components/ui/PageHead';
 import ExploreMap, { type District } from '@/components/map/ExploreMap';
 import { site } from '@/content/site';
@@ -22,6 +23,12 @@ export default function Explore() {
       <PageHead roman="II" kicker="Explore" title={<>A map of the <em className="text-chalk">codex</em>.</>} />
       <section className="mx-auto max-w-6xl px-6 pb-24 md:px-10">
         <ExploreMap districts={districts} />
+        <Link href="/palazzo/" className="leaf group mt-20 block p-8 md:p-12">
+          <p className="font-hand text-2xl text-chalk">Il Colosseo</p>
+          <p className="mt-1 font-display text-4xl font-semibold leading-tight md:text-5xl">Or walk through it in 3D.</p>
+          <p className="mt-4 max-w-2xl text-lg text-ink-soft">A Renaissance colosseum with seven doors. Open them to see the machines, prizes, books and photographs behind this codex, with museum art on the walls and music in the arches.</p>
+          <span className="mt-6 inline-block font-hand text-2xl text-chalk">open the gate →</span>
+        </Link>
       </section>
     </>
   );
