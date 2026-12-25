@@ -29,6 +29,12 @@ export default function Explore() {
           <p className="mt-4 max-w-2xl text-lg text-ink-soft">A Renaissance colosseum with seven doors. Open them to see the machines, prizes, books and photographs behind this codex, with museum art on the walls and music in the arches.</p>
           <span className="mt-6 inline-block font-hand text-2xl text-chalk">open the gate →</span>
         </Link>
+        <Link href="/space/" className="group mt-8 block bg-[#05060f] p-8 text-[#dff4ff] md:p-12">
+          <p className="text-lg text-[#ff9a68]">Nyenyedzi, “star” in Shona</p>
+          <p className="mt-1 font-display text-4xl font-semibold leading-tight md:text-5xl">Or crash-land on another planet.</p>
+          <p className="mt-4 max-w-2xl text-lg text-[#b9cbe0]">A starship is down under a black hole and a ringed giant. Walk out in low gravity, throw things, launch probes into orbit, and find the seven lights that hold my work.</p>
+          <span className="mt-6 inline-block text-lg text-[#58e1ff]">begin the descent →</span>
+        </Link>
       </section>
     </>
   );

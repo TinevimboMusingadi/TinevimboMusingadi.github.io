@@ -1,15 +1,16 @@
 import type { Metadata, Viewport } from 'next';
-import { Cormorant_Garamond, EB_Garamond, Caveat, JetBrains_Mono } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import Nav from '@/components/ui/Nav';
 import Footer from '@/components/ui/Footer';
 import SmoothScroll from '@/components/motion/SmoothScroll';
 import { site } from '@/content/site';
 
-const cormorant = Cormorant_Garamond({ subsets: ['latin'], weight: ['300', '400', '500', '600'], style: ['normal', 'italic'], variable: '--font-cormorant', display: 'swap' });
-const garamond = EB_Garamond({ subsets: ['latin'], style: ['normal', 'italic'], variable: '--font-garamond', display: 'swap' });
-const caveat = Caveat({ subsets: ['latin'], weight: ['400', '600'], variable: '--font-caveat', display: 'swap' });
-const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['400'], variable: '--font-jetbrains', display: 'swap' });
+// Fonts live in app/fonts (see scripts/fonts.mjs), so builds never wait on Google Fonts.
+const cormorant = localFont({ src: [{ path: './fonts/cormorant.woff2', weight: '300 600', style: 'normal' }, { path: './fonts/cormorant-italic.woff2', weight: '300 600', style: 'italic' }], variable: '--font-cormorant', display: 'swap', adjustFontFallback: 'Times New Roman' });
+const garamond = localFont({ src: [{ path: './fonts/garamond.woff2', weight: '400 800', style: 'normal' }, { path: './fonts/garamond-italic.woff2', weight: '400 800', style: 'italic' }], variable: '--font-garamond', display: 'swap', adjustFontFallback: 'Times New Roman' });
+const caveat = localFont({ src: './fonts/caveat.woff2', weight: '400 700', variable: '--font-caveat', display: 'swap' });
+const mono = localFont({ src: './fonts/jetbrains.woff2', weight: '400', variable: '--font-jetbrains', display: 'swap' });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

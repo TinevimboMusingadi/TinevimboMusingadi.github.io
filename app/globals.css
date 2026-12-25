@@ -186,6 +186,6 @@ a.ink-link:hover { background-size: 100% 1px; }
 @media (prefers-reduced-motion: reduce) { .page-wipe { display: none; } .page-enter { animation: none; } }
 
 /* Il Colosseo: the 3D building covers the page, so the site chrome steps aside */
-html.in-palazzo, html.in-palazzo body { overflow: hidden; }
-html.in-palazzo body > header, html.in-palazzo body > footer { display: none; }
-html.in-palazzo .page-enter { animation: none; }
+html.in-palazzo, html.in-palazzo body, html.in-space, html.in-space body { overflow: hidden; }
+html.in-palazzo body > header, html.in-palazzo body > footer, html.in-space body > header, html.in-space body > footer { display: none; }
+html.in-palazzo .page-enter, html.in-space .page-enter { animation: none; }

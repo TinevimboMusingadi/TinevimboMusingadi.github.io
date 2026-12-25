@@ -28,4 +28,5 @@ export const nav = [
   { href: '/life/', label: 'Life', roman: 'VI' },
   { href: '/now/', label: 'Now', roman: 'VII' },
   { href: '/palazzo/', label: 'Il Colosseo', roman: 'VIII' },
+  { href: '/space/', label: 'Nyenyedzi', roman: 'IX' },
 ];
