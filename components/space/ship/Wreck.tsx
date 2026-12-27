@@ -71,9 +71,9 @@ export default function Wreck() {
       <mesh {...smoke} frustumCulled={false} renderOrder={3} />
       <points {...sparks} frustumCulled={false} renderOrder={4} />
       <points {...lamps} frustumCulled={false} renderOrder={4} />
-      <Label width={5.6} height={0.95} position={[0, 5.33, 17.24]} background="#141a2c" ink={ink} lines={[{ text: 'NYENYEDZI', size: 6.4, font: 'display', gap: 0 }]} />
-      <Label width={9} height={1.35} position={[-14.52, 4.6, -1]} rotation={[0, -Math.PI / 2 + 0.01, 0]} background={null} ink="#ff9a5c" res={114} lines={[{ text: 'NYENYEDZI', size: 7.5, font: 'display', gap: 0 }]} />
-      <Label width={9} height={1.35} position={[14.52, 2.9, -1]} rotation={[0, Math.PI / 2, 0]} background={null} ink="#ff9a5c" res={114} lines={[{ text: 'NYENYEDZI', size: 7.5, font: 'display', gap: 0 }]} />
+      <Label width={5.6} height={0.95} position={[0, 5.33, 17.24]} background="#141a2c" ink={ink} lines={[{ text: 'STARFALL', size: 6.4, font: 'display', gap: 0 }]} />
+      <Label width={9} height={1.35} position={[-14.52, 4.6, -1]} rotation={[0, -Math.PI / 2 + 0.01, 0]} background={null} ink="#ff9a5c" res={114} lines={[{ text: 'STARFALL', size: 7.5, font: 'display', gap: 0 }]} />
+      <Label width={9} height={1.35} position={[14.52, 2.9, -1]} rotation={[0, Math.PI / 2, 0]} background={null} ink="#ff9a5c" res={114} lines={[{ text: 'STARFALL', size: 7.5, font: 'display', gap: 0 }]} />
     </group>
   );
 }

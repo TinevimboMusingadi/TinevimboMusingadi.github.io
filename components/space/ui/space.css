@@ -1,4 +1,4 @@
-/* Nyenyedzi: the inside of a visor. Thin light on dark glass, wide empty space. Everything is scoped under .space-world. */
+/* Starfall: the inside of a visor. Thin light on dark glass, wide empty space. Everything is scoped under .space-world. */
 .space-world {
   --plasma: #7fe4ff;
   --line: rgba(127, 228, 255, 0.42);
@@ -221,6 +221,29 @@
 .space-world .sw-page-blurb { font-weight: 600; }
 @media (max-width: 47.99rem) { .space-world .sw-page li { grid-template-columns: minmax(0, 1fr); } }
 
-/* The site's header is drawn in brown ink; over the dark page it needs light ink instead. Only on this page, only until it gains its paper strip. */
-body:has(.sw-page) > header.bg-transparent > nav :is(a, button) { color: #eef7ff; }
-body:has(.sw-page) > header.bg-transparent > nav .ink-stroke { stroke: #eef7ff; }
+/* the tour: a caption along the bottom, the view above it */
+.space-world .sw-tour { position: absolute; inset: auto 0 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 1rem 3rem; padding: 6rem var(--safe-r) var(--safe-b) var(--safe-l); background: linear-gradient(to top, rgba(5, 6, 15, 0.9), rgba(5, 6, 15, 0.6) 55%, transparent); }
+.space-world .sw-tour h2 { font-size: clamp(1.25rem, 2.6vw, 2.1rem); }
+.space-world .sw-tour-blurb { margin-top: 0.35rem; font-size: 1.1rem; }
+.space-world .sw-things { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
+.space-world .sw-thing { min-height: 2.5rem; padding: 0.3rem 0.9rem; border: 1px solid var(--line); background: rgba(5, 6, 15, 0.6); text-align: left; line-height: 1.25; transition: border-color 0.2s, color 0.2s; }
+.space-world .sw-thing:hover, .space-world .sw-thing[data-on] { border-color: var(--place); color: var(--place); }
+.space-world .sw-steps { display: flex; align-items: center; gap: 0.75rem; }
+.space-world .sw-steps span { min-width: 3.5rem; text-align: center; font-variant-numeric: tabular-nums; color: var(--dim); }
+.space-world .sw-step { display: grid; width: 3.25rem; height: 3.25rem; place-items: center; border: 1px solid var(--plasma); border-radius: 50%; background: rgba(5, 6, 15, 0.6); }
+.space-world .sw-step:hover { background: var(--plasma); color: var(--void); }
+.space-world .sw-step svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.space-world .sw-cut { position: absolute; inset: 0; background: var(--void); }
+.space-world .sw-label { display: inline-flex; min-height: 2.75rem; align-items: center; padding: 0 0.75rem; color: var(--lit); }
+.space-world .sw-label:hover { color: var(--plasma); }
+@media (max-width: 47.99rem) {
+  .space-world .sw-tour { grid-template-columns: minmax(0, 1fr); padding-top: 4rem; }
+  .space-world .sw-things { flex-wrap: nowrap; margin-inline: calc(var(--safe-l) * -1) calc(var(--safe-r) * -1); padding-inline: var(--safe-l) var(--safe-r); overflow-x: auto; scrollbar-width: none; }
+  .space-world .sw-thing { flex: none; max-width: 16rem; }
+  .space-world .sw-steps { justify-content: space-between; }
+}
+.space-world .sw-help .sw-text { margin: 0.5rem 0 -0.5rem 0.75rem; }
+.space-world .sw-page .sw-credits { margin-top: 1.5rem; }
+.space-world .sw-page .sw-credits li { display: list-item; max-width: 48rem; padding: 0.6rem 0; color: var(--dim); }
+.space-world .sw-page .sw-credits a { color: var(--lit); text-decoration: underline; text-underline-offset: 0.25em; }
+@media (max-width: 47.99rem) { .space-world .sw-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }

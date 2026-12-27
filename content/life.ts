@@ -27,7 +27,7 @@ export const now = {
     { title: 'Weight-space programming with interpretability tools', note: 'Running the pre-registered experiment matrix: loop-fix, sycophancy and backdoor audits.', href: 'https://github.com/TinevimboMusingadi/Interp-tools-wsp' },
     { title: 'kwtfs, the public release', note: 'Cleaning up code and data so anyone can reproduce adaptive-compute routing on TPUs.', href: 'https://github.com/TinevimboMusingadi/kwtfs-public' },
     { title: 'Dimensional Dynamics', note: 'Pushing the time-stretches-space idea through more data and harder tests.', href: '/dimentional-dynamics/' },
-    { title: 'Rebuilding this notebook', note: 'You are looking at it.' },
+    { title: 'This website', note: 'A simpler home for the work, with two 3D places to look around.', href: '/explore/' },
   ],
   learning: ['Sparse autoencoders at scale', 'TorchTPU internals', 'Cosmology data pipelines'],
   listening: ['Dwarkesh Patel', 'Veritasium'],

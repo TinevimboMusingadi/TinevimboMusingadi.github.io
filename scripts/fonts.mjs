@@ -4,7 +4,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const want = {
   'cormorant': 'Cormorant+Garamond:wght@300..600', 'cormorant-italic': 'Cormorant+Garamond:ital,wght@1,300..600',
   'garamond': 'EB+Garamond:wght@400..800', 'garamond-italic': 'EB+Garamond:ital,wght@1,400..800',
-  'caveat': 'Caveat:wght@400..700', 'jetbrains': 'JetBrains+Mono:wght@400', 'michroma': 'Michroma', 'saira': 'Saira:wght@400..700',
+  'inter': 'Inter:wght@400..700', 'caveat': 'Caveat:wght@400..700', 'jetbrains': 'JetBrains+Mono:wght@400', 'michroma': 'Michroma', 'saira': 'Saira:wght@400..700',
 };
 const get = async (url) => { const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) }); if (!r.ok) throw new Error(`${r.status} ${url}`); return r; };
 await Promise.all(Object.entries(want).map(async ([name, q]) => {

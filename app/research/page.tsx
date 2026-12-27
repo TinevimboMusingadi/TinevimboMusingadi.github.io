@@ -1,20 +1,23 @@
 import type { Metadata } from 'next';
 import PageHead from '@/components/ui/PageHead';
 import ProjectGrid from '@/components/story/ProjectGrid';
-import Reveal from '@/components/motion/Reveal';
-import InkSketch from '@/components/ink/InkSketch';
 import { projects } from '@/content/projects';
 import { site } from '@/content/site';
 
 export const metadata: Metadata = {
   title: 'Research',
-  description: 'Reasoning models, adaptive compute, interpretability, weight-space programming, steering, world models, multimodal embeddings and physics.',
+  description: 'Reasoning models, adaptive compute, interpretability, weight-space programming, AI safety, steering, world models, multimodal embeddings and physics.',
 };
 
 const writeups = [
-  { title: 'Knowing When to Think Fast or Slow at Test Time', href: site.links.kwtfsBlog, note: 'Qwen3-4B learns when to decide, answer or reason. GRPO with a regret reward.', sketch: 'scales' as const },
-  { title: 'Batched Steering on TPU (8 parts)', href: site.links.steeringBlog, note: 'Hundreds of steering experiments per forward pass, plus a TorchTPU-vs-GPU benchmark.', sketch: 'gears' as const },
-  { title: 'Dimensional Dynamics', href: site.links.dimensional, note: 'Does time stretch space? Six experiments with real cosmological data.', sketch: 'orbit' as const },
+  { title: 'Knowing When to Think Fast or Slow at Test Time', href: site.links.kwtfsBlog, note: 'Qwen3-4B learns when to decide, answer or reason. GRPO with a regret reward.' },
+  { title: 'Batched Steering on TPU, in eight parts', href: site.links.steeringBlog, note: 'Hundreds of steering experiments per forward pass, plus a TorchTPU and GPU benchmark.' },
+  { title: 'Interpretability Tools for Weight-Space Programming', href: site.links.interpBlog, note: 'Do they help an AI agent edit a model’s weights? A series in progress.' },
+  { title: 'Can Qwen Keep Track of x?', href: site.links.worldModel, note: 'A small model learns single steps almost perfectly, then loses the thread across several.' },
+  { title: 'Compaction Index', href: site.links.agentMemory, note: 'Memory for coding agents: summarise the prompt, but keep everything searchable.' },
+  { title: 'Future Compute as Currency', href: site.links.computeCurrency, note: 'AI agents trade with hours of future inference instead of dollars.' },
+  { title: 'AfriVish-Bench', href: site.links.afrivish, note: 'A proposed benchmark for detecting AI voice scams aimed at mobile money in Africa.' },
+  { title: 'Dimensional Dynamics', href: site.links.dimensional, note: 'Does time stretch space? Six interactive experiments with real cosmological data.' },
 ];
 
 const questions = [
@@ -25,42 +28,27 @@ const questions = [
 ];
 
 export default function Research() {
-  const items = projects.filter((p) => p.kind !== 'engineering');
   return (
     <>
-      <PageHead roman="III" kicker="Research codex" title={<>Studies in how models <em className="text-chalk">think</em>.</>}>
-        I start from questions, not leaderboards. Every entry below is an experiment I designed and ran, most of them on TPUs I set up myself.
-      </PageHead>
-
-      <section className="mx-auto max-w-6xl px-6 md:px-10">
-        <h2 className="smallcaps mb-6 text-sm text-ink-soft">Write-ups</h2>
-        <ul className="grid gap-6 md:grid-cols-3">
-          {writeups.map((w, i) => (
-            <Reveal as="li" key={w.href} delay={i * 0.08}>
-              <a href={w.href} className="leaf group block h-full p-6">
-                <InkSketch id={w.sketch} className="mb-3 h-24 w-full" />
-                <h3 className="font-display text-2xl font-semibold leading-tight group-hover:text-chalk">{w.title}</h3>
-                <p className="mt-2 text-ink-soft">{w.note}</p>
-                <span className="mt-4 inline-block font-hand text-lg text-chalk">read →</span>
-              </a>
-            </Reveal>
+      <PageHead title="Research">I start from questions, not leaderboards. The experiments and proposals here are my own, and many of the experiments run on TPUs I set up myself.</PageHead>
+      <section className="mx-auto max-w-5xl px-6">
+        <h2 className="mb-6 text-2xl font-semibold">Write-ups</h2>
+        <ul className="grid gap-10 md:grid-cols-3">
+          {writeups.map((w) => (
+            <li key={w.href} className="border-t-2 border-accent pt-4">
+              <h3 className="text-lg font-semibold leading-snug"><a href={w.href} className="hover:text-accent">{w.title}</a></h3>
+              <p className="mt-2 text-ink-soft">{w.note}</p>
+            </li>
           ))}
         </ul>
       </section>
-
-      <section className="mx-auto max-w-6xl px-6 py-24 md:px-10">
-        <h2 className="smallcaps mb-6 text-sm text-ink-soft">Experiments</h2>
-        <ProjectGrid items={items} />
+      <section className="mx-auto max-w-5xl px-6 pt-20">
+        <h2 className="mb-6 text-2xl font-semibold">Experiments</h2>
+        <ProjectGrid items={projects.filter((p) => p.kind !== 'engineering')} />
       </section>
-
-      <section className="mx-auto max-w-4xl px-6 pb-24 md:px-10">
-        <Reveal className="leaf p-10">
-          <p className="font-hand text-2xl text-chalk">Quaestiones apertae</p>
-          <h2 className="font-display text-4xl font-semibold">Open questions I keep coming back to</h2>
-          <ol className="mt-6 list-[lower-roman] space-y-3 pl-6 text-lg">
-            {questions.map((q) => <li key={q}>{q}</li>)}
-          </ol>
-        </Reveal>
+      <section className="mx-auto max-w-5xl px-6 pt-20">
+        <h2 className="text-2xl font-semibold">Questions I keep coming back to</h2>
+        <ul className="mt-5 max-w-3xl space-y-3 text-lg text-ink-soft">{questions.map((q) => <li key={q}>{q}</li>)}</ul>
       </section>
     </>
   );

@@ -1,14 +1,15 @@
 import Link from 'next/link';
 import { site } from '@/content/site';
+import { spaceAssets } from '@/content/space-assets';
 import { sites, type SiteId } from '../world';
 import StarChart from './StarChart';
 
 const links: Record<SiteId, { href: string; label: string; more: string }> = {
   origins: { href: '/#origins', label: 'Read how it began', more: 'The first thing I built that travelled further than I had: a device to warn people that a flood is coming.' },
   research: { href: '/research/', label: 'See the research', more: 'Teaching a model when to think fast and when to think slowly, and using interpretability tools to read and edit its weights.' },
-  engines: { href: '/workshop/', label: 'Visit the workshop', more: 'The machines behind the ideas: training and steering on TPUs, faster decoding, and agents that do real work.' },
+  engines: { href: '/workshop/', label: 'See the projects', more: 'The machines behind the ideas: training and steering on TPUs, faster decoding, and agents that do real work.' },
   physics: { href: site.links.dimensional, label: 'Open Dimensional Dynamics', more: 'My physics side quest asks whether the passage of time itself could drive the expansion of empty space, in six interactive experiments.' },
-  victories: { href: '/#victories', label: 'See the victories', more: 'Third place at Econet E-Novate 2026, Champion of the POTRAZ AI4I Challenge 2026, third prize at the Cassava AI Hackathon, and a finalist for Zimbabwe at Regeneron ISEF 2023.' },
+  victories: { href: '/#victories', label: 'See the awards', more: 'Third place at Econet E-Novate 2026, Champion of the POTRAZ AI4I Challenge 2026, third prize at the Cassava AI Hackathon, and a finalist for Zimbabwe at Regeneron ISEF 2023.' },
   library: { href: '/library/', label: 'Browse the library', more: 'The people I keep learning from, and the works I return to.' },
   life: { href: '/life/', label: 'Look through the photos', more: 'The people and places around the work.' },
 };
@@ -21,10 +22,9 @@ export default function Fallback() {
         <header>
           <div>
             <p className="sw-owner">{site.name}</p>
-            <h1 lang="sn">Nyenyedzi</h1>
-            <p className="sw-meaning">star, in Shona</p>
+            <h1>Starfall</h1>
             <p className="sw-page-lead">A ship has come down on a dusky planet under a ringed giant and a black hole. Seven sites lie within a short walk of the wreck, and each one holds a part of my work and life. The ship is fiction. Everything at the sites is true.</p>
-            <p><Link href="/explore/" className="sw-text">Leave the planet</Link></p>
+            <p><Link href="/" className="sw-text">Back to the home page</Link></p>
           </div>
           <StarChart />
         </header>
@@ -46,6 +46,11 @@ export default function Fallback() {
             );
           })}
         </ol>
+        <h2 id="credits">Picture and model credits</h2>
+        <p className="sw-page-lead">The planet, stars, ground and spacecraft use real imagery and models. NASA does not endorse this site.</p>
+        <ul className="sw-credits">
+          {spaceAssets.filter((a) => a.id !== 'ground-normal').map((a) => <li key={a.id}><a href={a.source}>{a.title.replace(', colour', '')}</a>, {a.credit}. {a.licence}.</li>)}
+        </ul>
       </div>
     </div>
   );

@@ -2,7 +2,7 @@
 import fs from 'fs';
 const USER = 'TinevimboMusingadi';
 const OUT = 'content/github.json';
-const headers = { 'User-Agent': 'codex-site-build', Accept: 'application/vnd.github+json' };
+const headers = { 'User-Agent': 'portfolio-site-build', Accept: 'application/vnd.github+json' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
 async function main() {

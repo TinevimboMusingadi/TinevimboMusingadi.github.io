@@ -1,13 +1,15 @@
 'use client';
 import { useEffect, useRef } from 'react';
+import * as THREE from 'three';
 import { useFrame, useThree } from '@react-three/fiber';
-import { EYE, GRAVITY, groundAt, placeAt, PAD_R, siteToWorld, sites, siteYaw, START, WORLD_R, type Obstacle } from './world';
-import { cue, getState, input, pose, setState, usables, useSpace, type Usable } from './store';
+import { EYE, GRAVITY, groundAt, placeAt, PAD_R, SHIP, siteToWorld, sites, siteYaw, START, terrain, viewOf, WORLD_R, type Obstacle } from './world';
+import { cue, getState, input, pose, setState, usables, useSpace, type Stop, type Usable } from './store';
 
 const keys = new Set<string>();
 const MOVE = ['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ShiftLeft', 'ShiftRight', 'Space'];
 const has = (...k: string[]) => k.some((x) => keys.has(x));
 const JUMP = 3.4; // m/s: clears about 1.5 m and hangs for 1.7 s under 3.9 m/s^2
+const inShip = (x: number, z: number) => Math.hypot(x, z) < SHIP.R + 1;
 const STEP = 0.55; // tallest ledge walked up without jumping
 
 /** `solids`: every obstacle in the world as a world-space circle. */
@@ -15,16 +17,18 @@ export default function Player({ solids }: { solids: Obstacle[] }) {
   const { camera, gl } = useThree();
   const travel = useSpace((s) => s.travel), phase = useSpace((s) => s.phase);
   const s = useRef({ bob: 0, stride: 0, tick: 0, orbit: 0.4, dip: 0 });
+  const tour = useRef({ stop: null as Stop | null, k: 1, secs: 1, dist: 0, x: 0, y: 0, z: 0, yaw: 0, pitch: 0, dyaw: 0, dpitch: 0, t: 0 }); // a flight: where it left from, how far along it is, and how far the visitor has turned
   const reduced = useRef(false);
   useEffect(() => { reduced.current = matchMedia('(prefers-reduced-motion: reduce)').matches; }, []);
 
   useEffect(() => { // wake beside the wreck
-    if (phase !== 'play') return;
+    if (phase !== 'play' || getState().view !== 'walk') return;
     Object.assign(pose, { x: START.x, z: START.z, y: groundAt(START.x, START.z) ?? 0, yaw: START.yaw, pitch: 0.06, vx: 0, vy: 0, vz: 0, grounded: true });
   }, [phase]);
 
   useEffect(() => {
     if (!travel) return;
+    if (getState().view !== 'walk') { setState({ travel: null, view: 'tour', ...(travel !== 'wilds' && { stop: travel }) }); return; } // on the tour, travelling is just another stop
     const site = sites.find((x) => x.id === travel);
     let x: number = START.x, z: number = START.z, yaw: number = START.yaw;
     if (site) { ({ x, z } = siteToWorld(site, 0, PAD_R - 0.5)); yaw = siteYaw(site); }
@@ -41,12 +45,13 @@ export default function Player({ solids }: { solids: Obstacle[] }) {
       if (e.pointerId !== id || getState().phase !== 'play') return;
       const k = e.pointerType === 'touch' ? 0.0052 : 0.0036, dx = e.clientX - lx, dy = e.clientY - ly; lx = e.clientX; ly = e.clientY;
       if (getState().view === 'orbit') { s.current.orbit -= dx * 0.005; return; }
+      if (getState().view === 'tour') { const t = tour.current; t.dyaw += dx * k; t.dpitch = Math.max(-1, Math.min(1, t.dpitch + dy * k)); return; }
       pose.yaw += dx * k; pose.pitch = Math.max(-1.2, Math.min(1.4, pose.pitch + dy * k));
     };
     const up = (e: PointerEvent) => { if (e.pointerId === id) id = null; };
     const busy = (t: EventTarget | null) => t instanceof HTMLElement && !!t.closest('input,textarea,select,[role=dialog]');
     const kd = (e: KeyboardEvent) => {
-      if (!MOVE.includes(e.code) || e.ctrlKey || e.metaKey || e.altKey || busy(e.target) || getState().phase !== 'play') return;
+      if (!MOVE.includes(e.code) || e.ctrlKey || e.metaKey || e.altKey || busy(e.target) || getState().phase !== 'play' || getState().view === 'tour') return;
       if (e.code === 'Space' && e.target instanceof HTMLElement && e.target.closest('button,a')) return;
       if (getState().view === 'orbit') setState({ view: 'walk' });
       keys.add(e.code); if (e.code.startsWith('Arrow') || e.code === 'Space') e.preventDefault();
@@ -78,9 +83,29 @@ export default function Player({ solids }: { solids: Obstacle[] }) {
       if (!reduced.current) m.orbit += dt * (title ? 0.018 : 0.05);
       const r = title ? 46 : 92, a = title ? 0.32 + Math.sin(m.orbit) * 0.22 : m.orbit;
       camera.position.set(Math.sin(a) * r, title ? 7 : 62, Math.cos(a) * r); camera.lookAt(0, title ? 11 : 0, title ? -20 : 0);
+      tour.current.stop = null;
       if (st.focus) setState({ focus: null });
       return;
     }
+    const t = tour.current;
+    if (st.view === 'tour') {
+      const to = viewOf(st.stop, camera instanceof THREE.PerspectiveCamera && camera.aspect < 0.8);
+      if (t.stop !== st.stop) {
+        const first = t.stop === null && t.t === 0, d = Math.hypot(to.x - camera.position.x, to.z - camera.position.z);
+        const e = new THREE.Euler().setFromQuaternion(camera.quaternion, 'YXZ');
+        Object.assign(t, { stop: st.stop, x: camera.position.x, y: camera.position.y, z: camera.position.z, yaw: e.y, pitch: e.x, dyaw: 0, dpitch: 0, dist: d, secs: Math.min(3.4, 1.5 + d / 60), k: first || reduced.current || inShip(to.x, to.z) !== inShip(camera.position.x, camera.position.z) ? 1 : 0 });
+        setState({ focus: null, place: st.stop, found: new Set([...st.found, st.stop]) });
+      }
+      t.t += dt; t.k = Math.min(1, t.k + dt / t.secs);
+      const k = t.k * t.k * (3 - 2 * t.k), turn = Math.atan2(Math.sin(to.yaw - t.yaw), Math.cos(to.yaw - t.yaw)), sway = reduced.current ? 0 : Math.sin(t.t * 0.25) * 0.02;
+      const x = t.x + (to.x - t.x) * k, z = t.z + (to.z - t.z) * k, y = t.y + (to.y - t.y) * k + Math.sin(Math.PI * k) * t.dist * 0.2;
+      camera.position.set(x, t.k < 1 ? Math.max(y, terrain(x, z) + 1.8) : y, z);
+      pose.yaw = t.yaw + turn * k + t.dyaw + sway; pose.pitch = Math.max(-1.2, Math.min(1.4, t.pitch + (to.pitch - t.pitch) * k + t.dpitch));
+      camera.rotation.set(pose.pitch, pose.yaw, 0, 'YXZ');
+      Object.assign(pose, { x, z, y: camera.position.y - EYE, vx: 0, vy: 0, vz: 0, grounded: true });
+      return;
+    }
+    t.stop = null;
     const live = !st.panel;
     let f = 0, r = 0;
     if (live) {

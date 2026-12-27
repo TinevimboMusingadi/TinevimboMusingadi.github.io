@@ -15,6 +15,7 @@ import Victories, { obstacles as o5 } from './sites/Victories';
 import Library, { obstacles as o6 } from './sites/Library';
 import Life, { obstacles as o7 } from './sites/Life';
 import Player from './Player';
+import Visitors, { obstacles as o8 } from './sites/Visitors';
 import Hud from './ui/Hud';
 import { siteToWorld, siteTransform, sites, type Obstacle, type SiteId } from './world';
 import { getState, initial, onCue, pose, setState, useSpace } from './store';
@@ -24,7 +25,7 @@ const parts: Record<SiteId, [() => React.ReactNode, Obstacle[]]> = { origins: [O
 
 function World() {
   const phase = useSpace((s) => s.phase);
-  const solids = useMemo<Obstacle[]>(() => [...rocks, ...inside, ...sites.flatMap((s) => parts[s.id][1].map(([x, z, r]): Obstacle => { const p = siteToWorld(s, x, z); return [p.x, p.z, r]; }))], []);
+  const solids = useMemo<Obstacle[]>(() => [...rocks, ...inside, ...o8, ...sites.flatMap((s) => parts[s.id][1].map(([x, z, r]): Obstacle => { const p = siteToWorld(s, x, z); return [p.x, p.z, r]; }))], []);
   return (
     <>
       <fog attach="fog" args={fogArgs} />
@@ -33,6 +34,7 @@ function World() {
       <Wreck />
       <Interior />
       {sites.map((s) => { const Site = parts[s.id][0]; return <group key={s.id} {...siteTransform(s)}><Site /></group>; })}
+      <Visitors />
       {phase === 'crash' && <CrashFilm onDone={() => setState({ phase: 'play' })} />}
       <Player solids={solids} />
       <Bodies obstacles={solids} />
@@ -72,7 +74,7 @@ export default function Space() {
   useEffect(() => () => setState(initial), []);
   return (
     <div className="space-world fixed inset-0 z-[70] select-none overflow-hidden bg-[#05060f]">
-      <Canvas dpr={[0.6, 1.25]} camera={{ fov: 66, near: 0.1, far: 1200, position: [14, 7, 46] }} gl={{ antialias: true, powerPreference: 'high-performance' }} aria-label="A walkable crash site on an alien planet. Press M for the mission log.">
+      <Canvas dpr={[0.6, 1.25]} camera={{ fov: 66, near: 0.1, far: 1200, position: [14, 7, 46] }} gl={{ antialias: true, powerPreference: 'high-performance' }} aria-label="A crash site on another planet, in 3D. Press M for a list of places.">
         <World />
         <Adaptive onReady={() => setLoading(false)} />
       </Canvas>

@@ -311,6 +311,7 @@ export default function Physics() {
 
       <Exhibit id="physics/black-hole" label="Read about light and black holes" position={[HOLE.x, 0, HOLE.z]} rotation={[0, HOLE.yaw, 0]} anchor={[0, 1.4, 0.6]} radius={3} panel={{
         title: 'How a black hole bends light', kicker: 'Gravity Field · Schwarzschild black hole',
+        image: '/space/real/black-hole.webp', credit: 'Picture: a simulated black hole and its disc, NASA’s Goddard Space Flight Center / Jeremy Schnittman',
         body: 'Each line is the path of a light ray near a black hole that does not spin, calculated from general relativity. Aim closer to the centre than 2.6 times the horizon radius (the gold marks on the left) and the ray falls in. Aim a little wider and it can swing right around before it escapes; far out, it hardly bends. The moving dots keep the time of a distant clock, which is why they seem to freeze as they near the horizon.',
       }}>
         <mesh geometry={light.geo} material={rayMat()} position={[0, HOLE.y, 0]} />

@@ -1,4 +1,4 @@
-// Geometry of the Nyenyedzi, shared by the wreck, its interior and the crash film. Ship frame = world frame of the wreck:
+// Geometry of the ship, shared by the wreck, its interior and the crash film. Ship frame = world frame of the wreck:
 // nose +z, tail -z, +y up. Two long booms cradle a slim body and carry two crescent radiator sails, like a sea bird with raised wings.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
@@ -149,7 +149,7 @@ function skinMat(wreck: boolean) {
       .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\ntotalEmissiveRadiance += vec3(1.7, .5, .13) * exp(-bd * 4.5);');
     else s.fragmentShader = s.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\ntotalEmissiveRadiance += vec3(2.4, .7, .18) * uHeat * smoothstep(-6., 16., vP.z - vP.y * .6);');
   };
-  m.customProgramCacheKey = () => `nyenyedzi${wreck}`; return m;
+  m.customProgramCacheKey = () => `ship${wreck}`; return m;
 }
 export const wreckSkin = () => once('nyWreck', () => skinMat(true));
 export const flySkin = () => once('nyFly', () => skinMat(false));
@@ -167,7 +167,7 @@ export const sailMat = () => once('nySail', () => {
       float beat = .55 + .45 * sin(uT * 1.7 - vUv.x * 14.) * step(.12, fract(sin(floor(uT * 7.)) * 43.7));
       totalEmissiveRadiance += vec3(1.5, .42, .12) * (pipe * 1.1 + .16) * exp(-vUv.x * 3.6) * (.5 + vHot) + vec3(.12, .62, .95) * (pipe * .55 + cross_ * .16) * beat * (1. - vHot * .5) * smoothstep(.05, .5, vUv.x);`);
   };
-  m.customProgramCacheKey = () => 'nyenyedziSail'; return m;
+  m.customProgramCacheKey = () => 'shipSail'; return m;
 });
 
 // ---------- the flying ship ----------

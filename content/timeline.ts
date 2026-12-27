@@ -86,6 +86,15 @@ export const timeline: Entry[] = [
     href: 'https://github.com/TinevimboMusingadi/ssd-tpu-',
   },
   {
+    date: '2026-06-22',
+    thread: 'research',
+    marker: 'paper',
+    title: 'Global South AI Safety Hackathon: AfriVish-Bench',
+    note: 'Proposed a benchmark for detecting AI voice-agent scams that target mobile money in Africa.',
+    with: 'Apart Research sprint, Team Latentia',
+    href: 'https://apartresearch.com/sprints/projects/afrivishbench-i54o',
+  },
+  {
     date: '2026-07',
     thread: 'engineering',
     marker: 'ship',

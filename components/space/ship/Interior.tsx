@@ -212,7 +212,7 @@ export default function Interior() {
       <KeeperDrone />
       <Exhibit id="ship/log" label="Read the captain’s log" position={[LOG[0], D + 1.55, LOG[1]]} rotation={[0, 0.35, 0]} anchor={[0, 0, 0]} radius={3} panel={{
         kicker: 'Captain’s log', title: `I am ${site.name}`,
-        body: `I am a researcher-engineer from ${site.location}. I move between research and engineering: reasoning models, interpretability, weight-space programming and TPU systems on one side, agents and products like Keeper on the other. This ship is called Nyenyedzi, the Shona word for star. She is a story, but what you will find at the seven sites around her is my real work and life.`,
+        body: `I am a researcher-engineer from ${site.location}. I move between research and engineering: reasoning models, interpretability, weight-space programming and TPU systems on one side, agents and products like Keeper on the other. The ship is a story, but what you will find at the seven sites around her is my real work and life.`,
         href: '/', hrefLabel: 'Read my story',
       }}>
         <Label width={1.5} height={1} rotation={[-0.12, 0, 0]} lines={[{ text: 'CAPTAIN’S LOG', size: 0.9, font: 'display', color: C.gold, gap: 0.6 }, { text: site.name, size: 1.15, font: 'display', gap: 0.5 }, { text: site.tagline, size: 0.78, gap: 0 }]} />

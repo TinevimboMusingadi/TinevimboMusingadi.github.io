@@ -24,6 +24,7 @@ export default function RepoShelf({ repos, fetchedAt }: { repos: Repo[]; fetched
   const [q, setQ] = useState('');
   const [tag, setTag] = useState('All');
   const [showForks, setShowForks] = useState(false);
+  const [all, setAll] = useState(false);
   const now = fetchedAt ? new Date(fetchedAt).getTime() : Date.now();
 
   const list = useMemo(
@@ -36,54 +37,45 @@ export default function RepoShelf({ repos, fetchedAt }: { repos: Repo[]; fetched
     [repos, q, tag, showForks],
   );
 
+  const shown = all || q || tag !== 'All' ? list : list.slice(0, 12);
+
   return (
     <div>
-      <div className="mb-8 flex flex-col gap-4 md:flex-row md:items-center">
-        <label className="relative flex-1">
+      <div className="mb-5 flex flex-col gap-4 md:flex-row md:items-center">
+        <label className="flex-1">
           <span className="sr-only">Search repositories</span>
-          <input
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-            placeholder="Search the shelf: tpu, agent, steering…"
-            className="w-full border-b border-ink/30 bg-transparent py-2 pl-7 font-display text-xl italic placeholder:text-ink-faint focus:border-chalk focus:outline-none"
-          />
-          <span aria-hidden className="absolute left-0 top-2.5 text-ink-faint">⌕</span>
+          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search repositories, such as tpu, agent or steering"
+            className="h-11 w-full rounded-lg border border-[#d1d5db] bg-paper px-4 placeholder:text-ink-faint focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20" />
         </label>
         <label className="flex items-center gap-2 text-sm text-ink-soft">
-          <input type="checkbox" checked={showForks} onChange={(e) => setShowForks(e.target.checked)} className="accent-[#b5432a]" />
-          include forks
+          <input type="checkbox" checked={showForks} onChange={(e) => setShowForks(e.target.checked)} className="h-4 w-4 accent-[#1d4ed8]" /> Include forks
         </label>
       </div>
-      <div className="mb-8 flex flex-wrap gap-2">
-        {['All', ...tags.map(([t]) => t)].map((t) => (
-          <button key={t} onClick={() => setTag(t)} aria-pressed={tag === t} className={`border px-3 py-1 text-sm ${tag === t ? 'border-ink bg-ink text-paper' : 'border-ink/25 hover:border-chalk hover:text-chalk'}`}>
-            {t}
-          </button>
-        ))}
+      <div role="group" aria-label="Filter by topic" className="mb-5 flex flex-wrap gap-2">
+        {['All', ...tags.map(([t]) => t)].map((t) => <button key={t} onClick={() => setTag(t)} aria-pressed={tag === t} className="chip">{t}</button>)}
       </div>
-      <p className="mb-4 font-hand text-lg text-ink-faint">{list.length} volumes on this shelf</p>
-      <ul className="divide-y divide-ink/10 border-y border-ink/15">
-        {list.map((r) => {
+      <p role="status" className="mb-3 text-sm text-ink-faint">{list.length} {list.length === 1 ? 'repository' : 'repositories'}</p>
+      <ul className="border-b border-paper-3">
+        {shown.map((r) => {
           const fresh = now - new Date(r.pushedAt).getTime() < 1000 * 60 * 60 * 24 * 14;
           return (
-            <li key={r.name} className="group relative grid gap-1 py-4 transition-colors hover:bg-paper-2/50 md:grid-cols-[1fr_auto] md:gap-6 md:px-3">
-              <div>
-                <a href={r.url} className="font-display text-xl font-semibold after:absolute after:inset-0 group-hover:text-chalk">
-                  {r.name}
-                </a>
-                {fresh && <span className="ml-3 -rotate-2 inline-block border border-chalk px-1.5 font-hand text-sm text-chalk">latest</span>}
-                {r.fork && <span className="ml-2 smallcaps text-xs text-ink-faint">fork</span>}
+            <li key={r.name} className="grid gap-1 border-t border-paper-3 py-4 md:grid-cols-[1fr_auto] md:gap-8">
+              <div className="min-w-0">
+                <a href={r.url} className="font-medium break-words hover:text-accent">{r.name}</a>
+                {fresh && <span className="ml-2 rounded bg-[#e8eeff] px-1.5 py-0.5 text-xs font-medium text-accent">New</span>}
+                {r.fork && <span className="ml-2 text-xs text-ink-faint">Fork</span>}
                 {r.description && <p className="mt-0.5 line-clamp-2 text-[0.95rem] text-ink-soft">{r.description}</p>}
               </div>
-              <div className="flex items-center gap-4 font-mono text-xs text-ink-faint md:justify-end">
+              <p className="flex gap-4 text-sm text-ink-faint md:justify-end">
                 {r.language && <span>{r.language}</span>}
                 {r.stars > 0 && <span>★ {r.stars}</span>}
                 <span>{new Date(r.pushedAt).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })}</span>
-              </div>
+              </p>
             </li>
           );
         })}
       </ul>
+      {shown.length < list.length && <button onClick={() => setAll(true)} className="btn mt-6">Show all {list.length}</button>}
     </div>
   );
 }

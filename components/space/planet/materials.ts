@@ -5,7 +5,7 @@ import { hull, once } from '../shared/materials';
 import { rng } from './layout';
 
 /** Shared by every shader here; Planet.tsx writes them once per frame. */
-export const uniforms = { uTime: { value: 6 }, uPose: { value: new THREE.Vector3(0, 0, 999) }, uFoot: { value: 0 }, uPx: { value: 800 }, uStill: { value: 0 } };
+export const uniforms = { uTime: { value: 6 }, uPose: { value: new THREE.Vector3(0, 0, 999) }, uFoot: { value: 0 }, uPx: { value: 800 }, uStill: { value: 0 }, uSoil: { value: 0 } };
 
 function patched(key: string, params: THREE.MeshLambertMaterialParameters, vert: [head: string, body: string], frag: [head: string, at: string, body: string]) {
   return once(`planet/${key}`, () => {
@@ -42,9 +42,16 @@ const cracks = () => canvas(256, (c) => {
   c.putImageData(im, 0, 0);
 }, false);
 
-export const groundMat = () => patched('ground', { vertexColors: true, map: once('planet/tex', () => new THREE.MeshBasicMaterial({ map: grain(), alphaMap: cracks() })).map, emissive: '#ff5a1c', emissiveMap: (once('planet/tex', () => new THREE.MeshBasicMaterial())).alphaMap },
+/** Photographed soil takes the place of the painted grain once it has loaded. Only its light and dark are used, so the planet keeps its own rust. */
+function realGround(m: THREE.MeshLambertMaterial) {
+  const get = (f: string) => new THREE.TextureLoader().loadAsync(`/space/real/${f}`).then((t) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t; });
+  Promise.all([get('ground-color.webp'), get('ground-normal.webp')]).then(([c, n]) => { c.colorSpace = THREE.SRGBColorSpace; m.map = c; m.normalMap = n; m.normalScale.set(1.3, 1.3); uniforms.uSoil.value = 1; m.needsUpdate = true; }, () => {});
+  return m;
+}
+const ground = () => patched('ground', { vertexColors: true, map: once('planet/tex', () => new THREE.MeshBasicMaterial({ map: grain(), alphaMap: cracks() })).map, emissive: '#ff5a1c', emissiveMap: (once('planet/tex', () => new THREE.MeshBasicMaterial())).alphaMap },
   ['attribute float aHeat; varying float vHeat; varying vec2 vXZ;', 'vHeat = aHeat; vXZ = position.xz;'],
-  ['varying float vHeat; varying vec2 vXZ;', 'emissivemap_fragment', 'totalEmissiveRadiance *= vHeat * (2.3 + 0.8 * sin(uTime * 0.9 + vXZ.x * 0.35 + sin(vXZ.y * 0.3) * 2.0)); totalEmissiveRadiance += vec3(0.16, 0.03, 0.008) * vHeat;']);
+  ['varying float vHeat; varying vec2 vXZ; uniform float uSoil;', 'emissivemap_fragment', 'totalEmissiveRadiance *= vHeat * (2.3 + 0.8 * sin(uTime * 0.9 + vXZ.x * 0.35 + sin(vXZ.y * 0.3) * 2.0)); totalEmissiveRadiance += vec3(0.16, 0.03, 0.008) * vHeat; if (uSoil > 0.5) { float grit = dot(texture2D(map, vMapUv).rgb, vec3(0.3, 0.6, 0.1)) / 0.0815; diffuseColor.rgb = vColor.rgb * min(0.12 + grit * 0.55, 1.8); }']);
+export const groundMat = () => once('planet/ground-real', () => realGround(ground()));
 /** Rock with rust-coloured dust settled on whatever faces up. */
 export const rockMat = (smooth = false) => patched(`rock${smooth}`, { flatShading: !smooth, side: THREE.FrontSide }, ['', ''],
   ['', 'normal_fragment_maps', `float up = dot(normal, normalize((viewMatrix * vec4(0.0, 1.0, 0.0, 0.0)).xyz)); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.30, 0.105, 0.06), smoothstep(0.45, 0.95, up) * ${smooth ? '0.35' : '0.6'});`]);

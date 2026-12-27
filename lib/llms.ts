@@ -29,8 +29,8 @@ export function llmsSummary(full: boolean) {
     L.push('## Channels they learn from', channels.map((c) => c.name).join(', '), '');
   }
   L.push('## Pages',
-    `- Story: ${site.url}/`, `- Research: ${site.url}/research/`, `- Workshop (all repos): ${site.url}/workshop/`,
-    `- Library: ${site.url}/library/`, `- Life: ${site.url}/life/`, `- Now: ${site.url}/now/`, `- Il Colosseo (walkable 3D building): ${site.url}/palazzo/`, `- Nyenyedzi (walkable 3D crash site on an alien planet): ${site.url}/space/`,
+    `- Home, with the short story: ${site.url}/`, `- Research: ${site.url}/research/`, `- Projects (all repos): ${site.url}/workshop/`,
+    `- Library: ${site.url}/library/`, `- About, timeline and photos: ${site.url}/life/`, `- Now: ${site.url}/now/`, `- The Colosseum (walkable 3D building): ${site.url}/palazzo/`, `- Starfall (3D tour of a crash site on another planet): ${site.url}/space/`,
     `- Write-up, adaptive compute: ${site.links.kwtfsBlog}`, `- Write-up, batched steering: ${site.links.steeringBlog}`,
     `- Physics, Dimensional Dynamics: ${site.url}${site.links.dimensional}`,
     `- Full version of this file: ${site.url}/llms-full.txt`, '');

@@ -70,3 +70,15 @@ export function placeAt(x: number, z: number): Place {
   for (const s of sites) if (Math.hypot(x - s.x, z - s.z) < PAD_R + 4) return s.id;
   return r < 48 ? 'crash' : 'wilds';
 }
+
+/** The tour, in order. */
+export const stops = ['crash', 'ship', 'origins', 'research', 'engines', 'physics', 'victories', 'library', 'life'] as const;
+/** Where the tour's camera stands for a place, and what it looks at. `narrow`: a tall phone screen, which needs more distance. */
+export function viewOf(stop: (typeof stops)[number], narrow = false) {
+  let x = 12, z = 47, y = terrain(12, 47) + 5, tx = 0, ty = 8, tz = -8;
+  const s = sites.find((q) => q.id === stop);
+  if (stop === 'ship') { x = 0; z = 8.2; y = SHIP.DECK_Y + EYE; ty = SHIP.DECK_Y + 1.6; tz = -4; }
+  else if (s) { const d = PAD_R + (narrow ? 9 : 2); ({ x, z } = siteToWorld(s, 0, d)); y = Math.max(terrain(x, z) + 2.2, padY(s) + 4.4); tx = s.x; tz = s.z; ty = padY(s) + 2.2; }
+  const dx = tx - x, dz = tz - z;
+  return { x, y, z, yaw: Math.atan2(-dx, -dz), pitch: Math.atan2(ty - y, Math.hypot(dx, dz)) };
+}

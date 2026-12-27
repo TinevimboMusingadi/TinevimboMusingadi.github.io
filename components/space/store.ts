@@ -3,6 +3,7 @@ import { useSyncExternalStore } from 'react';
 import { START, type Place } from './world';
 
 export interface Panel { title: string; kicker?: string; body: string; href?: string; hrefLabel?: string; image?: string; credit?: string }
+export type Stop = Exclude<Place, 'wilds'>;
 export interface SpaceState {
   phase: 'title' | 'crash' | 'play'; // title card, the crash film, then walking around
   place: Place;
@@ -10,11 +11,12 @@ export interface SpaceState {
   panel: Panel | null; // movement pauses while a panel is open
   found: ReadonlySet<Place>; // places visited, for the mission log
   music: boolean;
-  view: 'walk' | 'orbit'; // on foot, or the camera circling the planet site from above
+  view: 'tour' | 'walk' | 'orbit'; // looking at one place at a time (the default), on foot, or circling the site from above
+  stop: Stop; // the place the tour is showing
   carrying: string | null; // label of the physics object in hand
   travel: Place | null; // set to teleport; the player clears it
 }
-export const initial: SpaceState = { phase: 'title', place: 'crash', focus: null, panel: null, found: new Set(), music: false, view: 'walk', carrying: null, travel: null };
+export const initial: SpaceState = { phase: 'title', place: 'crash', focus: null, panel: null, found: new Set(), music: false, view: 'tour', stop: 'crash', carrying: null, travel: null };
 let state = initial;
 const subs = new Set<() => void>();
 export const getState = () => state;

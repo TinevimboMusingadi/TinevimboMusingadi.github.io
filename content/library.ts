@@ -9,9 +9,9 @@ export interface Channel {
 }
 
 export const shelves: Record<Channel['shelf'], { title: string; note: string }> = {
-  frontier: { title: 'The Frontier', note: 'Where research is heading, in the researchers’ own words' },
-  builders: { title: 'The Builders', note: 'How companies and products actually get made' },
-  wonder: { title: 'The Cabinet of Wonders', note: 'Science and maths, made visual' },
+  frontier: { title: 'AI research', note: 'Where the field is heading, from the people doing the work' },
+  builders: { title: 'Startups and products', note: 'How companies and products actually get made' },
+  wonder: { title: 'Science and maths', note: 'Big ideas, made visual' },
 };
 
 export const channels: Channel[] = [

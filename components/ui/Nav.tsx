@@ -2,87 +2,37 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
-import { nav } from '@/content/site';
+import { nav, site } from '@/content/site';
 
 export default function Nav() {
   const path = usePathname();
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-
-  useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 40);
-    on();
-    window.addEventListener('scroll', on, { passive: true });
-    return () => window.removeEventListener('scroll', on);
-  }, []);
   useEffect(() => setOpen(false), [path]);
-
-  const active = (href: string) => (href === '/' ? path === '/' : path?.startsWith(href.replace(/\/$/, '')));
+  useEffect(() => {
+    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    window.addEventListener('keydown', key);
+    return () => window.removeEventListener('keydown', key);
+  }, []);
+  const current = (href: string) => (path?.startsWith(href.replace(/\/$/, '')) ? 'page' as const : undefined);
+  const item = 'text-ink-soft hover:text-ink aria-[current]:font-medium aria-[current]:text-accent';
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-        scrolled ? 'bg-paper/85 shadow-[0_1px_0_rgba(59,42,26,0.15)] backdrop-blur-md' : 'bg-transparent'
-      }`}
-    >
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:bg-paper focus:px-3 focus:py-1">
-        Skip to content
-      </a>
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10" aria-label="Main">
-        <Link href="/" className="group flex items-baseline gap-2">
-          <span className="font-display text-2xl font-semibold italic tracking-tight">Tinevimbo</span>
-          <span className="font-hand text-lg text-chalk transition-transform duration-500 group-hover:-rotate-6">codex</span>
-        </Link>
-        <ul className="hidden items-center gap-7 md:flex">
-          {nav.slice(1).map((n) => (
-            <li key={n.href}>
-              <Link
-                href={n.href}
-                className={`group relative text-[0.95rem] tracking-wide transition-colors ${active(n.href) ? 'text-chalk' : 'text-ink hover:text-chalk'}`}
-              >
-                <span className="mr-1 font-display text-xs italic text-ink-faint">{n.roman}</span>
-                {n.label}
-                <span
-                  className={`absolute -bottom-1 left-0 h-px bg-chalk transition-all duration-500 ${active(n.href) ? 'w-full' : 'w-0 group-hover:w-full'}`}
-                />
-              </Link>
-            </li>
-          ))}
+    <header className="sticky top-0 z-50 border-b border-paper-3 bg-paper/90 backdrop-blur-md">
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:bg-paper focus:px-3 focus:py-1">Skip to content</a>
+      <nav className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6" aria-label="Main">
+        <Link href="/" className="font-semibold tracking-tight">{site.name}</Link>
+        <ul className="hidden items-center gap-8 text-[0.95rem] md:flex">
+          {nav.map((n) => <li key={n.href}><Link href={n.href} aria-current={current(n.href)} className={item}>{n.label}</Link></li>)}
         </ul>
-        <button
-          className="flex h-10 w-10 items-center justify-center md:hidden"
-          aria-label={open ? 'Close menu' : 'Open menu'}
-          aria-expanded={open}
-          onClick={() => setOpen((o) => !o)}
-        >
-          <svg width="26" height="18" viewBox="0 0 26 18" className="ink-stroke" style={{ strokeWidth: 1.6 }}>
-            <path d={open ? 'M3 2 L23 16 M3 16 L23 2' : 'M2 3 Q13 1 24 3 M2 9 Q13 11 24 9 M2 15 Q13 13 24 15'} />
-          </svg>
+        <button className="-mr-2 grid h-11 w-11 place-items-center md:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="menu" onClick={() => setOpen((o) => !o)}>
+          <svg aria-hidden width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d={open ? 'M5 5 L17 17 M17 5 L5 17' : 'M3 7 H19 M3 15 H19'} /></svg>
         </button>
       </nav>
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ clipPath: 'inset(0 0 100% 0)' }}
-            animate={{ clipPath: 'inset(0 0 0% 0)' }}
-            exit={{ clipPath: 'inset(0 0 100% 0)' }}
-            transition={{ duration: 0.6, ease: [0.76, 0, 0.24, 1] }}
-            className="border-t border-ink/10 bg-paper md:hidden"
-          >
-            <ul className="space-y-1 px-6 py-6">
-              {nav.map((n) => (
-                <li key={n.href}>
-                  <Link href={n.href} className="flex items-baseline gap-4 py-2 font-display text-3xl">
-                    <span className="w-10 text-base italic text-chalk">{n.roman}</span>
-                    {n.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {open && (
+        <ul id="menu" className="border-t border-paper-3 px-6 py-3 md:hidden">
+          {nav.map((n) => <li key={n.href}><Link href={n.href} aria-current={current(n.href)} className={`block py-3 text-lg ${item}`}>{n.label}</Link></li>)}
+        </ul>
+      )}
     </header>
   );
 }

@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-25T07:02:17.560Z",
+  "fetchedAt": "2026-12-27T16:13:09.595Z",
   "repos": [
+    {
+      "name": "couple-watch",
+      "description": "Cross-platform Expo (Mobile + Web) + Desktop Chrome Extension watch-together app for long-distance couples with synced playback and floating WebRTC video call",
+      "language": "TypeScript",
+      "stars": 0,
+      "fork": false,
+      "pushedAt": "2026-12-26T19:29:56Z",
+      "url": "https://github.com/TinevimboMusingadi/couple-watch",
+      "homepage": "",
+      "topics": []
+    },
     {
       "name": "TinevimboMusingadi",
       "description": "Config files for my GitHub profile.",
@@ -23,7 +34,7 @@
       "fork": false,
       "pushedAt": "2026-12-16T12:04:10Z",
       "url": "https://github.com/TinevimboMusingadi/potential-bassoon",
-      "homepage": "",
+      "homepage": "https://tinevimbomusingadi.github.io/potential-bassoon/",
       "topics": []
     },
     {
@@ -56,7 +67,7 @@
       "fork": false,
       "pushedAt": "2026-12-14T14:06:04Z",
       "url": "https://github.com/TinevimboMusingadi/Interp-tools-wsp",
-      "homepage": "",
+      "homepage": "https://tinevimbomusingadi.github.io/Interp-tools-wsp/",
       "topics": []
     },
     {
@@ -67,7 +78,7 @@
       "fork": false,
       "pushedAt": "2026-12-14T06:43:47Z",
       "url": "https://github.com/TinevimboMusingadi/lm-world-model",
-      "homepage": "",
+      "homepage": "https://tinevimbomusingadi.github.io/lm-world-model/",
       "topics": []
     },
     {
@@ -188,18 +199,18 @@
       "fork": false,
       "pushedAt": "2026-12-01T08:00:49Z",
       "url": "https://github.com/TinevimboMusingadi/agent-memory-notes",
-      "homepage": "",
+      "homepage": "https://tinevimbomusingadi.github.io/agent-memory-notes/",
       "topics": []
     },
     {
       "name": "steering-blog",
-      "description": "Batched LLM steering on TPU: a six-part research blog (TorchTPU Sprint 26H4)",
+      "description": "Batched LLM steering on TPU: an eight-part research blog (TorchTPU Sprint 26H4)",
       "language": "Python",
       "stars": 0,
       "fork": false,
       "pushedAt": "2026-11-29T14:15:59Z",
       "url": "https://github.com/TinevimboMusingadi/steering-blog",
-      "homepage": "",
+      "homepage": "https://tinevimbomusingadi.github.io/steering-blog/",
       "topics": []
     },
     {

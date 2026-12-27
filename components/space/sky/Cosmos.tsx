@@ -19,6 +19,25 @@ function data(px: Uint8Array<ArrayBuffer>, w: number, h: number, wrap: THREE.Wra
 }
 const target = (w: number, h: number, type: THREE.TextureDataType = THREE.UnsignedByteType) => new THREE.WebGLRenderTarget(w, h, { type, depthBuffer: false, wrapS: THREE.RepeatWrapping });
 
+/** Turns the star map so the bright heart of the Milky Way stands left of the ship and its band climbs over it. */
+function skyTurn() {
+  const map = (u: number, v: number) => { const a = (u - 0.5) * Math.PI * 2, b = (v - 0.5) * Math.PI; return new THREE.Vector3(-Math.sin(a) * Math.cos(b), Math.sin(b), Math.cos(a) * Math.cos(b)); }; // the map shows the sky from inside, so x runs the other way
+  const frame = (a: THREE.Vector3, b: THREE.Vector3) => { const z = a.clone().cross(b).normalize(); return new THREE.Matrix4().makeBasis(a, z.clone().cross(a), z); };
+  const here = frame(new THREE.Vector3(...toward(-32, 24)), new THREE.Vector3(...toward(12, 58))), there = frame(map(0.757, 0.36), map(0.625, 0.81));
+  return new THREE.Matrix3().setFromMatrix4(there.multiply(here.transpose()));
+}
+/** Real imagery replaces the painted sky and giant as soon as it has arrived; if it never does, the painted ones stay. */
+function loadReal(mats: { dome: THREE.ShaderMaterial; giant: THREE.ShaderMaterial }) {
+  const got: THREE.Texture[] = []; let on = true;
+  const load = (file: string, use: (t: THREE.Texture) => void, mips: boolean) => new THREE.TextureLoader().load(file, (t) => {
+    if (!on) return t.dispose();
+    t.wrapS = THREE.RepeatWrapping; t.generateMipmaps = mips; t.minFilter = mips ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter; got.push(t); use(t);
+  }, undefined, () => {});
+  load('/space/real/jupiter.webp', (t) => { mats.giant.uniforms.map.value = t; mats.giant.uniforms.real.value = 1; }, false);
+  load('/space/real/starmap.webp', (t) => { mats.dome.uniforms.stars.value = t; mats.dome.uniforms.sky.value = 1; }, false);
+  return () => { on = false; got.forEach((t) => t.dispose()); };
+}
+
 function build() {
   const time = { value: 40 }, dpr = { value: 1 }, sun = new THREE.Vector3(...SUN);
   const grain = data(grainPixels(), 256, 256, THREE.RepeatWrapping, false), ring = data(ringPixels(), 1024, 1, THREE.ClampToEdgeWrapping, true);
@@ -27,10 +46,10 @@ function build() {
   const giantM = facing(GIANT_AT), holeM = facing(HOLE_AT), moonM = facing(MOON_AT);
   const sky = (fragmentShader: string, uniforms: Record<string, THREE.IUniform>, vertexShader = VERT) => new THREE.ShaderMaterial({ vertexShader, fragmentShader, uniforms, transparent: true, premultipliedAlpha: true, depthWrite: false, fog: false, toneMapped: false, side: THREE.DoubleSide });
   const mats = {
-    dome: sky(DOME, { map: { value: nebula.texture }, sun: { value: sun }, horizon: { value: new THREE.Color().setStyle(HORIZON, THREE.LinearSRGBColorSpace) } }),
+    dome: sky(DOME, { map: { value: nebula.texture }, sun: { value: sun }, horizon: { value: new THREE.Color().setStyle(HORIZON, THREE.LinearSRGBColorSpace) }, stars: { value: null }, turn: { value: skyTurn() }, sky: { value: 0 } }),
     stars: sky(STAR, { time, dpr }, STAR_VERT),
     aurora: sky(AURORA, { grain: { value: grain }, time }),
-    giant: sky(GIANT, { map: { value: clouds.texture }, ring: { value: ring }, sun: { value: sunIn(giantM) }, size: { value: giantSize }, tilt: { value: tiltOf(GIANT_AT.tilt) }, time }),
+    giant: sky(GIANT, { map: { value: clouds.texture }, ring: { value: ring }, sun: { value: sunIn(giantM) }, size: { value: giantSize }, tilt: { value: tiltOf(GIANT_AT.tilt) }, time, real: { value: 0 } }),
     hole: sky(HOLE, { lens: { value: lens.texture }, grain: { value: grain }, size: { value: holeSize }, time }),
     moon: sky(MOON, { grain: { value: grain }, sun: { value: sunIn(moonM) }, tint: { value: new THREE.Vector3(1, 0.86, 0.78) }, seed: { value: 0.2 } }),
     shepherd: sky(MOON, { grain: { value: grain }, sun: { value: sunIn(giantM) }, tint: { value: new THREE.Vector3(0.82, 0.93, 1) }, seed: { value: 0.63 } }),
@@ -74,8 +93,8 @@ export default function Cosmos() {
   const own = useMemo(() => ({ rnd: random(909), t: 0, next: 5, from: new THREE.Vector3(), to: new THREE.Vector3(), x: new THREE.Vector3(), y: new THREE.Vector3(), z: new THREE.Vector3(), size: new THREE.Vector3(), m: new THREE.Matrix4() }), []);
   useEffect(() => {
     const canvas = gl.domElement, again = () => sky.bake(gl);
-    again(); canvas.addEventListener('webglcontextrestored', again);
-    return () => { canvas.removeEventListener('webglcontextrestored', again); sky.dispose(); };
+    again(); const drop = loadReal(sky.mats); canvas.addEventListener('webglcontextrestored', again);
+    return () => { canvas.removeEventListener('webglcontextrestored', again); drop(); sky.dispose(); };
   }, [gl, sky]);
   useEffect(() => { const q = window.matchMedia('(prefers-reduced-motion: reduce)'), set = () => { still.current = q.matches; }; set(); q.addEventListener('change', set); return () => q.removeEventListener('change', set); }, []);
 

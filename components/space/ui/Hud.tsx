@@ -2,8 +2,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { AnimatePresence, motion, MotionConfig } from 'framer-motion';
-import type { Place } from '../world';
-import { activateFocused, getState, onCue, pose, setState, useSpace } from '../store';
+import { stops, type Place } from '../world';
+import { activateFocused, getState, onCue, pose, setState, usables, useSpace } from '../store';
 import Compass from './Compass';
 import { Btn, drift, Key, placeInfo, useCoarse } from './kit';
 import MissionLog from './MissionLog';
@@ -13,7 +13,9 @@ import TitleScreen, { Controls } from './TitleScreen';
 import TouchPad from './TouchPad';
 
 const toSurface = () => setState({ phase: 'play' });
-const flipView = () => setState({ view: getState().view === 'orbit' ? 'walk' : 'orbit' });
+const flipView = () => setState({ view: getState().view === 'orbit' ? 'tour' : 'orbit' });
+const step = (by: number) => setState({ stop: stops[(stops.indexOf(getState().stop) + by + stops.length) % stops.length] });
+const walkOrTour = () => { const s = getState(); if (s.view === 'walk') setState({ view: 'tour', stop: s.place === 'wilds' ? 'crash' : s.place }); else setState({ view: 'walk', travel: s.stop }); };
 
 export default function Hud({ loading }: { loading: boolean }) {
   const phase = useSpace((s) => s.phase);
@@ -42,7 +44,8 @@ export default function Hud({ loading }: { loading: boolean }) {
       else if (k === 'h' || k === '?') { if (!e.repeat) setHelp((h) => !h); }
       else if (k === 'v') { if (!e.repeat) flipView(); }
       else if (k === 'escape' && ui.current.help) setHelp(false);
-      else if (k === 'escape' && s.view === 'orbit') setState({ view: 'walk' });
+      else if (s.view === 'tour' && (k === 'arrowleft' || k === 'arrowright')) { if (!e.repeat) step(k === 'arrowleft' ? -1 : 1); }
+      else if (k === 'escape' && s.view === 'orbit') setState({ view: 'tour' });
       else return;
       e.preventDefault(); e.stopImmediatePropagation();
     };
@@ -96,28 +99,31 @@ function Descent() {
 }
 
 function Surface({ log, setLog, help, setHelp }: { log: boolean; setLog: (v: boolean) => void; help: boolean; setHelp: (f: (v: boolean) => boolean) => void }) {
-  const reading = useSpace((s) => s.panel !== null), orbit = useSpace((s) => s.view === 'orbit'), music = useSpace((s) => s.music);
-  const clear = !reading && !log;
+  const reading = useSpace((s) => s.panel !== null), view = useSpace((s) => s.view), music = useSpace((s) => s.music);
+  const clear = !reading && !log, orbit = view === 'orbit', walk = view === 'walk';
   return (
     <motion.div className="sw-layer sw-surface" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 1.4 }}>
       {/* the rim of the visor */}
-      <svg aria-hidden viewBox="0 0 100 100" preserveAspectRatio="none" className="sw-rim"><path d="M2.2 20 Q.6 50 2.2 80" /><path d="M97.8 20 Q99.4 50 97.8 80" /><path className="sw-ember" d="M2.2 80 Q2.7 88 4.6 94" /><path className="sw-ember" d="M97.8 80 Q97.3 88 95.4 94" /></svg>
+      {walk && <svg aria-hidden viewBox="0 0 100 100" preserveAspectRatio="none" className="sw-rim"><path d="M2.2 20 Q.6 50 2.2 80" /><path d="M97.8 20 Q99.4 50 97.8 80" /><path className="sw-ember" d="M2.2 80 Q2.7 88 4.6 94" /><path className="sw-ember" d="M97.8 80 Q97.3 88 95.4 94" /></svg>}
 
-      {!orbit && <Compass />}
-      <nav aria-label="Planet" className="sw-corner sw-tl"><Link href="/explore/" className="sw-text sw-on"><span aria-hidden>←</span> Leave the planet</Link></nav>
+      {walk && <Compass />}
+      <nav aria-label="Site" className="sw-corner sw-tl"><Link href="/" className="sw-text sw-on"><span aria-hidden>←</span> <span>Back<span className="sw-long"> to the site</span></span></Link></nav>
       <div className="sw-corner sw-tr">
-        <Icon label="Mission log" k="M" expanded={log} onClick={() => { setHelp(() => false); setLog(true); }}><circle cx="13" cy="13" r="8.5" /><path d="M13 2 V7 M13 19 V24 M2 13 H7 M19 13 H24" /><circle cx="13" cy="13" r="1" /></Icon>
-        <Icon label={orbit ? 'Back to the ground' : 'View from orbit'} k="V" pressed={orbit} onClick={flipView}><circle cx="13" cy="13" r="5" /><ellipse cx="13" cy="13" rx="11.5" ry="4" transform="rotate(-24 13 13)" /></Icon>
+        <Btn onClick={walkOrTour} className="sw-label sw-on">{walk ? 'Back to the tour' : 'Walk around'}</Btn>
+        <Icon label="Places" k="M" expanded={log} onClick={() => { setHelp(() => false); setLog(true); }}><circle cx="13" cy="13" r="8.5" /><path d="M13 2 V7 M13 19 V24 M2 13 H7 M19 13 H24" /><circle cx="13" cy="13" r="1" /></Icon>
+        <Icon label={orbit ? 'Back to the tour' : 'View from above'} k="V" pressed={orbit} onClick={flipView}><circle cx="13" cy="13" r="5" /><ellipse cx="13" cy="13" rx="11.5" ry="4" transform="rotate(-24 13 13)" /></Icon>
         <Icon label="Sound" pressed={music} onClick={() => setState({ music: !music })}>{music ? <path d="M3 11 V15 M8 7 V19 M13 3 V23 M18 8 V18 M23 11 V15" /> : <path d="M3 13 H23" />}</Icon>
         <Icon label="Controls" k="H" expanded={help} onClick={() => setHelp((h) => !h)}><path d="M9 9.5 C 9 4.8, 17 4.8, 17 9.5 C 17 12.6, 13 12.6, 13 16 M13 20 v.6" /></Icon>
         <AnimatePresence>
-          {help && <motion.div key="help" role="region" aria-label="Controls" className="sw-help" initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} transition={{ duration: 0.2 }}><Controls /></motion.div>}
+          {help && <motion.div key="help" role="region" aria-label="Controls" className="sw-help" initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} transition={{ duration: 0.2 }}><Controls />{/* a full page load on purpose: ?plan is read once */}<a href="/space/?plan#credits" className="sw-text">Picture and model credits</a></motion.div>}
         </AnimatePresence>
       </div>
 
-      <Arrival quiet={!clear || orbit} />
-      {clear && !orbit && <Readouts />}
-      {clear && <><Prompt orbit={orbit} /><TouchPad /></>}
+      {walk && <Arrival quiet={!clear} />}
+      {view === 'tour' && <Tour hidden={!clear} />}
+      {clear && walk && <Readouts />}
+      {clear && view !== 'tour' && <Prompt orbit={orbit} />}
+      {clear && walk && <TouchPad />}
       <AnimatePresence>{log && <MissionLog key="log" onClose={() => setLog(false)} />}</AnimatePresence>
       <ReadingPanel />
     </motion.div>
@@ -129,6 +135,36 @@ function Icon({ label, k, onClick, pressed, expanded, children }: { label: strin
     <Btn aria-label={label} title={k ? `${label} (${k})` : label} aria-pressed={pressed} aria-expanded={expanded} aria-keyshortcuts={k} onClick={onClick} className="sw-icon sw-on">
       <svg aria-hidden width="26" height="26" viewBox="0 0 26 26">{children}</svg>
     </Btn>
+  );
+}
+
+/** The tour's caption: where this is, what there is to open, and the way to the next place. */
+function Tour({ hidden }: { hidden: boolean }) {
+  const stop = useSpace((s) => s.stop), focus = useSpace((s) => s.focus?.id);
+  const [things, setThings] = useState<{ id: string; label: string }[]>([]);
+  useEffect(() => { setThings([...usables.values()].filter((u) => u.id.startsWith(`${stop}/`) && !u.id.startsWith('ship/star-')).map(({ id, label }) => ({ id, label }))); }, [stop]);
+  const [all, setAll] = useState(false);
+  useEffect(() => setAll(false), [stop]);
+  const was = useRef(stop), dark = (stop === 'ship') !== (was.current === 'ship') ? stop : null;
+  useEffect(() => { was.current = stop; }, [stop]);
+  const p = placeInfo(stop);
+  return (
+    <>
+      {dark && <motion.div key={dark} aria-hidden className="sw-cut" initial={{ opacity: 1 }} animate={{ opacity: 0 }} transition={{ duration: 0.9 }} />}
+      {!hidden && (
+        <section aria-label="Tour" className="sw-tour" style={{ ['--place' as string]: p.color }}>
+          <div>
+            <div role="status"><h2>{p.name}</h2><p className="sw-tour-blurb">{p.blurb}</p></div>
+            {things.length > 0 && <div className="sw-things sw-on">{(all || things.length <= 6 ? things : things.slice(0, 5)).map((t) => <Btn key={t.id} data-on={focus === t.id || undefined} onClick={() => usables.get(t.id)?.activate()} className="sw-thing">{t.label}</Btn>)}{!all && things.length > 6 && <Btn onClick={() => setAll(true)} className="sw-thing">{things.length - 5} more</Btn>}</div>}
+          </div>
+          <div className="sw-steps sw-on">
+            <Btn aria-label="Previous place" onClick={() => step(-1)} className="sw-step"><svg aria-hidden width="22" height="22" viewBox="0 0 22 22"><path d="M13.5 4.5 L7 11 L13.5 17.5" /></svg></Btn>
+            <span>{stops.indexOf(stop) + 1} of {stops.length}</span>
+            <Btn aria-label="Next place" onClick={() => step(1)} className="sw-step"><svg aria-hidden width="22" height="22" viewBox="0 0 22 22"><path d="M8.5 4.5 L15 11 L8.5 17.5" /></svg></Btn>
+          </div>
+        </section>
+      )}
+    </>
   );
 }
 
@@ -191,7 +227,7 @@ function Readouts() {
 /** What E would do right now. On touch it is a button above the jump key, clear of the stick. */
 function Prompt({ orbit }: { orbit: boolean }) {
   const focus = useSpace((s) => s.focus), carrying = useSpace((s) => s.carrying), coarse = useCoarse();
-  const act = orbit ? { id: 'orbit', label: 'Back to the ground', key: 'V', run: flipView } : focus && { id: focus.id, label: focus.label, key: 'E', run: activateFocused };
+  const act = orbit ? { id: 'orbit', label: 'Back to the tour', key: 'V', run: flipView } : focus && { id: focus.id, label: focus.label, key: 'E', run: activateFocused };
   return (
     <div className="sw-prompt" data-coarse={coarse || undefined}>
       <span role="status" className="sr-only">{act ? `${act.label}${coarse ? '' : `, press ${act.key}`}` : ''}</span>

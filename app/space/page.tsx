@@ -8,8 +8,8 @@ const display = localFont({ src: '../fonts/michroma.woff2', weight: '400', displ
 const body = localFont({ src: '../fonts/saira.woff2', weight: '400 700', display: 'swap' });
 
 export const metadata: Metadata = {
-  title: 'Nyenyedzi',
-  description: 'A starship has crashed on an alien planet. Walk out in low gravity and explore Tinevimbo’s research, machines, prizes, library and life, with real physics to play with.',
+  title: 'Starfall',
+  description: 'A starship has crashed on an alien planet. Move from place to place in 3D and see Tinevimbo’s research, machines, prizes, library and life.',
   alternates: { canonical: '/space/' },
 };
 

@@ -1,5 +1,17 @@
 // Copy for the home-page story. Edit freely: components only read from here.
 
+/** The short version, told in four steps on the home page. */
+export const story = [
+  { id: 'origins', when: '2023', title: 'It started with a flood warning', photo: 'isef-poster', crop: 'object-top', alt: 'Tinevimbo at Regeneron ISEF 2023 with the flood forecasting poster and finalist certificate',
+    text: 'Before LLM tools, and before any formal computer science, I built an AI gadget to warn rural communities that a flood was coming. It took me to Regeneron ISEF as a finalist for Zimbabwe.' },
+  { id: 'keeper', when: '2025', title: 'Then a startup, Latentia', photo: 'talk-cloud-symposium', crop: 'object-[50%_30%]', alt: 'Tinevimbo speaking at a cloud computing symposium',
+    text: 'We built Keeper, an AI financial analyst whose numbers are calculated and traced to their source, not guessed. We didn’t raise the funding to scale it, but Keeper is still live, and it taught me what makes people trust an AI.', href: 'keeper', link: 'Try Keeper' },
+  { id: 'research', when: '2026', title: 'Into research, at TPU scale', photo: 'poster-session', crop: 'object-[50%_88%]', alt: 'A student research poster session in a glass pavilion',
+    text: 'I moved deeper into how models think: teaching one when to reason and when to just answer, steering models in batches, and running reinforcement learning on a 64-chip TPU cluster.', href: 'kwtfsBlog', link: 'Read the latest write-up' },
+  { id: 'victories', when: 'Dec 2026', title: 'Third place at Econet E-Novate', photo: 'econet-prize', crop: 'object-[50%_30%]', alt: 'The Swimming Elephants team with the third-prize cheque at Econet E-Novate 2026',
+    text: 'Three rounds, three agents, with team Swimming Elephants. We finished with MusikaAI, a voice store where AI agents negotiate for you, and won US$3,000 in the University Category.' },
+] as const;
+
 export const roadmap = [
   { stop: 'Now', title: 'Weight-space programming', note: 'Agents that read and edit network weights with interpretability tools. Results, then a paper.' },
   { stop: '2027', title: 'Research residency', note: 'Working inside a frontier lab on reasoning, interpretability and efficient inference.', placeholder: true },

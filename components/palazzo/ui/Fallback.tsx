@@ -8,9 +8,9 @@ export const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
 const links: Record<RoomId, { href: string; label: string }> = {
   origins: { href: '/#origins', label: 'Read how it began' },
   research: { href: '/research/', label: 'See the research' },
-  engines: { href: '/workshop/', label: 'Visit the workshop' },
+  engines: { href: '/workshop/', label: 'See the projects' },
   observatory: { href: site.links.dimensional, label: 'Open Dimensional Dynamics' },
-  victories: { href: '/#victories', label: 'See the victories' },
+  victories: { href: '/#victories', label: 'See the awards' },
   library: { href: '/library/', label: 'Browse the library' },
   life: { href: '/life/', label: 'Look through the photos' },
 };
@@ -91,7 +91,7 @@ export default function Fallback() {
           <p className="mt-6 max-w-xl text-lg text-ink-soft md:text-xl">
             I drew a colosseum with one room for each part of my work and life. This is its plan. Come in through the bronze gate at the foot of the drawing, cross the open arena, and pick any of the seven doors.
           </p>
-          <p className="mt-6"><Link href="/explore/" className="ink-link inline-block py-2">← Back to the map of the codex</Link></p>
+          <p className="mt-6"><Link href="/explore/" className="ink-link inline-block py-2">← Back to the site</Link></p>
         </div>
         <Plan className="mx-auto w-full max-w-[26rem]" />
       </header>
