@@ -93,14 +93,14 @@ export const projects: Project[] = [
   {
     slug: 'dimensional-dynamics',
     title: 'Dimensional Dynamics: does time stretch space?',
-    novelty: 'A physics side quest: could the passage of time itself drive the expansion of empty space? Explore 45 journal entries.',
+    novelty: 'A physics side quest: could the passage of time itself drive the expansion of empty space? Explore 48 journal entries.',
     summary:
       'Six interactive models introduce the question. Follow the research through cosmic voids, galaxy growth and microwave lensing, including tests that failed.',
     themes: ['physics'],
     kind: 'research',
     sketch: 'orbit',
     when: '2026-12',
-    links: [{ label: 'Explore the experiments', href: '/dimentional-dynamics/' }],
+    links: [{ label: 'Explore all 48 experiments', href: '/dimentional-dynamics/' }],
     featured: true,
   },
   {

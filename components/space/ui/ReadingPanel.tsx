@@ -34,6 +34,13 @@ function Leaf({ panel }: { panel: Panel }) {
           {panel.image && <img src={panel.image} alt={panel.title} />}
           {panel.body.split(/\n+/).map((t, i) => <p key={i}>{t}</p>)}
           {panel.href && <a href={panel.href} target="_blank" rel="noopener noreferrer" className="sw-cta">{panel.hrefLabel ?? 'Read more'} <span aria-hidden>↗</span><span className="sr-only"> (opens in a new tab)</span></a>}
+          {panel.href?.startsWith('/dimentional-dynamics/') && panel.href.endsWith('.html') && (
+            <div className="mt-4">
+              <a href="/dimentional-dynamics/#experiments" target="_blank" rel="noopener noreferrer" className="sw-cta">
+                All 48 experiments <span aria-hidden>↗</span><span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          )}
           {panel.credit && <p className="sw-credit">{panel.credit}</p>}
         </div>
       </motion.div>

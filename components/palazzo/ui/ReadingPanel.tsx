@@ -103,6 +103,13 @@ function Leaf({ panel }: { panel: Panel }) {
               {panel.hrefLabel ?? 'Read more'} <span aria-hidden>↗</span><span className="sr-only">(opens in a new tab)</span>
             </a>
           )}
+          {panel.href?.startsWith('/dimentional-dynamics/') && panel.href.endsWith('.html') && (
+            <div className="mt-4">
+              <a href="/dimentional-dynamics/#experiments" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-chalk underline underline-offset-4">
+                All 48 experiments <span aria-hidden>↗</span><span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          )}
           {panel.credit && <p className="mt-5 text-sm italic text-ink-soft">{panel.credit}</p>}
         </div>
       </motion.div>

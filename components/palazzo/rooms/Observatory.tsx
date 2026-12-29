@@ -282,10 +282,10 @@ export default function Observatory() {
       <mesh geometry={g.timber} material={wood()} />
       <mesh geometry={g.stone} material={marble()} />
 
-      <Exhibit id="observatory/orrery" label="Read about Dimensional Dynamics" position={[0, 0, CZ]} anchor={[0, 1.4, -2.3]} radius={2.2} panel={{
+      <Exhibit id="observatory/orrery" label="Dimensional Dynamics · All 48 experiments" position={[0, 0, CZ]} anchor={[0, 1.4, -2.3]} radius={2.2} panel={{
         title: 'Does time stretch space?', kicker: 'Dimensional Dynamics · a physics side quest',
-        body: 'What if the passage of time drives the expansion of empty space? The six interactive experiments here introduce a journal of 45 entries, from supernova distances to microwave lensing. It is an idea being tested, not a result: these are exploratory, AI-assisted notes awaiting independent review. Above you, the lattice stretches by the same fraction at every tick of the pendulum, which is where the first experiment begins.',
-        href: '/dimentional-dynamics/', hrefLabel: 'Explore the experiments',
+        body: 'What if the passage of time drives the expansion of empty space? The six interactive experiments here introduce a journal of 48 entries, from supernova distances to microwave lensing. It is an idea being tested, not a result: these are exploratory, AI-assisted notes awaiting independent review. Above you, the lattice stretches by the same fraction at every tick of the pendulum, which is where the first experiment begins.',
+        href: '/dimentional-dynamics/', hrefLabel: 'Explore all 48 experiments',
       }}>
         <group position={[0, CY, 0]}>
           <group rotation={[0, 0, 0.41]}><mesh ref={outer} geometry={g.outer} material={bronze()} /></group>
@@ -298,7 +298,7 @@ export default function Observatory() {
         <mesh ref={pend} geometry={g.pendulum} material={gold()} position={[0, 2.4, 0]} />
         <group position={[0, DIAL, -0.28]} rotation={[0, Math.PI, 0]}><mesh ref={hand} geometry={g.hand} material={flat('#2a1a10')} /></group>
         <group position={[0, 1.004, -2.222]} rotation={[0, Math.PI, 0]}>
-          <TextPanel width={1.4} height={0.5} rotation={[-Math.PI / 2 + 0.75, 0, 0]} lines={[{ text: 'Does time stretch space?', size: 2.9, font: 'display' }, { text: '45 journal entries · 6 interactive models', size: 1.6, italic: true }]} />
+          <TextPanel width={1.4} height={0.5} rotation={[-Math.PI / 2 + 0.75, 0, 0]} lines={[{ text: 'Does time stretch space?', size: 2.9, font: 'display' }, { text: '48 journal entries · 6 interactive models', size: 1.6, italic: true }]} />
         </group>
       </Exhibit>
 

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does polarization allow the extra scattering? · Dimensional Dynamics</title><meta name="description" content="The 13.9% power increase gained 6.70 on temperature but cost 47.04 on Planck lowE. The original clock and ΛCDM had nearly equal lowE scores.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="47">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>29 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 47</b><span>Observations</span></div><h1>Does polarization allow the extra scattering?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#why-count-each-angular-scale">Why count each angular scale?</a><a href="#observations-and-scoring">Observations and scoring</a><a href="#results">Results</a><a href="#scope">Scope</a></aside><article><p><strong>Extra scattering failed this test.</strong> At the proposed 13.9% increase in initial power, the polarization penalty far outweighed the temperature improvement. The original clock remains close to ΛCDM on polarization alone.</p>
+<h2 id="why-count-each-angular-scale">Why count each angular scale?</h2>
+<p><a href="46-depth.html">Entry 46</a> found a way to improve the rolling clock's temperature fit. Stronger primordial ripples make gravitational lensing stronger. Extra electrons scatter photons, partly concealing those ripples in temperature. But they also polarize the light. The largest proposed increase generated 4.53 times the original large-angle polarization variance. Two skies can have the same variance with power at very different angles. Planck constrains those angles differently, so we regenerated every multipole.</p>
+<p>We froze the <a href="33-refit.html">1.10 clock</a> and its temperature-fitted parameters, except for the planned changes in dimensionless primordial power ratio <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> and scattering optical depth <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">r=1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><mn>0.0544</mn></mrow><annotation encoding="application/x-tex">\tau=0.0544</annotation></semantics></math> we recover the original clock. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>1.03239</mn></mrow><annotation encoding="application/x-tex">r=1.03239</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><mn>0.0678</mn></mrow><annotation encoding="application/x-tex">\tau=0.0678</annotation></semantics></math> we reach the corner of the approximate two-width screen. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>1.13904</mn></mrow><annotation encoding="application/x-tex">r=1.13904</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><mn>0.11949</mn></mrow><annotation encoding="application/x-tex">\tau=0.11949</annotation></semantics></math> the approximate temperature multiplier <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>exp</mo><mrow><mo form="prefix" stretchy="true">[</mo><mi>−</mi><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mi>τ</mi><mo>−</mo><mn>0.0544</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">r\exp[-2(\tau-0.0544)]</annotation></semantics></math> returns to unity. This last point tests the full proposed lensing compensation. The <a href="26-temperature-fit.html">project ΛCDM control</a> keeps its own temperature fit. All use tanh reionization and linear lensing.</p>
+<h2 id="observations-and-scoring">Observations and scoring</h2>
+<p><a href="https://arxiv.org/abs/1907.12875">Planck 2018 V</a> describes SimAll, a simulation-calibrated likelihood for the observed 100 × 143 GHz E-mode cross-spectrum. We used the <a href="https://github.com/CobayaSampler/planck_native_data/releases/tag/v1">released table</a> and <a href="https://github.com/CobayaSampler/cobaya/blob/b76b6fed2a6c8c5594c6f92d5058bef10079746a/cobaya/likelihoods/planck_2018_lowl/EE.py">Cobaya's indexing rule</a>. For lensed power <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mo>ℓ</mo></msub><mo>=</mo><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><msubsup><mi>C</mi><mo>ℓ</mo><mrow><mi>E</mi><mi>E</mi></mrow></msubsup><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>π</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_\ell=\ell(\ell+1)C_\ell^{EE}/(2\pi)</annotation></semantics></math> in square microkelvin and unit calibration,</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>−</mi><mn>2</mn><munderover><mo>∑</mo><mrow><mo>ℓ</mo><mo>=</mo><mn>2</mn></mrow><mn>29</mn></munderover><mi>L</mi><mrow><mo form="prefix" stretchy="true">[</mo><mo form="prefix" stretchy="false">⌊</mo><msub><mi>D</mi><mo>ℓ</mo></msub><mi>/</mi><mn>0.0001</mn><mo form="postfix" stretchy="false">⌋</mo><mo>,</mo><mo>ℓ</mo><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="true">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+S=-2\sum_{\ell=2}^{29} L[\lfloor D_\ell/0.0001\rfloor,\ell-2].
+</annotation></semantics></math></span></p>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> tabulates log likelihoods. Lower scores fit better. Differences carry information, while the absolute zero is arbitrary. The table encodes observational uncertainty and treats multipoles separately. We retain its discrete steps and reject inputs outside the table. No Gaussian optical-depth penalty is added. That would reuse the same polarization information.</p>
+<p><strong>Validation.</strong> At the <a href="https://github.com/CobayaSampler/cobaya/blob/b76b6fed2a6c8c5594c6f92d5058bef10079746a/tests/test_cosmo_planck_2018.py#L470-L491">Cobaya regression point</a> with its own calibration of 1.00044, our CAMB 1.6.6 calculation gave 396.031 against 396.04 (tolerance 0.11). This checks the units, normalization and table lookup. It is separate from the project ΛCDM comparison.</p>
+<h2 id="results">Results</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Frozen case</th>
+<th style="text-align: right;">lowE extra precision</th>
+<th style="text-align: right;">lowE refined</th>
+<th style="text-align: right;">Change in lowE vs original, extra</th>
+<th style="text-align: right;">Temperature χ², extra</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original clock</td>
+<td style="text-align: right;">395.98</td>
+<td style="text-align: right;">395.99</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">167.67</td>
+</tr>
+<tr class="even">
+<td>Corner</td>
+<td style="text-align: right;">400.60</td>
+<td style="text-align: right;">400.61</td>
+<td style="text-align: right;">+4.62</td>
+<td style="text-align: right;">172.91</td>
+</tr>
+<tr class="odd">
+<td>Cancellation</td>
+<td style="text-align: right;">443.02</td>
+<td style="text-align: right;">443.05</td>
+<td style="text-align: right;">+47.04</td>
+<td style="text-align: right;">160.97</td>
+</tr>
+<tr class="even">
+<td>Project ΛCDM</td>
+<td style="text-align: right;">396.06</td>
+<td style="text-align: right;">396.07</td>
+<td style="text-align: right;">+0.08</td>
+<td style="text-align: right;">159.50</td>
+</tr>
+</tbody>
+</table></div>
+<p>The temperature column comes from <a href="46-depth.html">entry 46</a>. The high-depth cancellation gains 6.70 on temperature but costs <strong>47.04 on polarization</strong>. The second resolution gives a cost of 47.06. All eight spectra stayed inside the table. The largest numerical score change was 0.026, a sensitivity check on solver settings only.</p>
+<p>Both planned predictions held. The corner worsens both scores. The original clock and ΛCDM are effectively tied in lowE, while ΛCDM fits temperature better. That small lowE difference cannot establish a clock effect.</p>
+<p><strong>Next step.</strong> Retire the fixed high-depth compensation. Before opening reconstruction data, profile the primordial amplitude with optical depth, tilt, baryon density and Hubble rate free inside explicit bounds, using the same temperature and lowE likelihoods for both models. Test how much lensing power the resulting fits can supply without assuming the temperature proxy stays exact.</p>
+<h2 id="scope">Scope</h2>
+<p>The spectra are deterministic <a href="https://arxiv.org/abs/1104.2933">CLASS</a> predictions. The likelihood uses real sky data and Planck's own simulations. We generated no mock skies. The depth summary from this same data helped choose the corner in <a href="45-amplitude.html">entry 45</a>, and the original clock was selected after comparing multiple histories. These are correlated consistency checks. We report all points, assign no discovery significance and leave the lensing reconstruction unopened. No nuisance parameters were refitted.</p>
+<p>A physical scalar can source gravity in a spatially flat universe. Changing a homogeneous lapse only changes coordinates. Minkowski vacuum lacks the plasma needed for this test. The data constrain the proposed scattering history and initial power, without directly comparing the elapsed times of observers inside and outside voids.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="46-depth.html">← Experiment 46</a><a href="48-scan.html">Experiment 48 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

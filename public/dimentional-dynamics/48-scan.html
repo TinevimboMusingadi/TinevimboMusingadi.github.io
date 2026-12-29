@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can other parameters rescue extra scattering? · Dimensional Dynamics</title><meta name="description" content="Both grids preferred the original scattering depth. The clock trailed ΛCDM by 7.98 at refined precision. This was a limited search.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="48">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>29 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 48</b><span>Observations</span></div><h1>Can other parameters rescue extra scattering?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#why-let-several-things-move">Why let several things move?</a><a href="#how-the-comparison-works">How the comparison works</a><a href="#results-on-the-observed-sky">Results on the observed sky</a><a href="#what-this-leaves-open">What this leaves open</a></aside><article><h2 id="why-let-several-things-move">Why let several things move?</h2>
+<p><a href="47-lowe.html">Entry 47</a> held the expansion rate today, baryon density and initial spectral tilt fixed. Yet all three change the microwave peaks. A better temperature fit might offset some of the polarization cost of increasing the seed fluctuations. Here we let those parameters and the seed amplitude respond at each scattering depth in both the <a href="33-refit.html">1.10 scalar</a> and the project's flat ΛCDM control.</p>
+<p>We start each row from the corresponding temperature fit at optical depth <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>τ</mi><mn>0</mn></msub><mo>=</mo><mn>0.0544</mn></mrow><annotation encoding="application/x-tex">\tau_0=0.0544</annotation></semantics></math>. The small-scale damping approximation in <a href="https://arxiv.org/abs/1807.06209">Planck 2018 VI</a> suggests setting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>s</mi></msub><mi>/</mi><msub><mi>A</mi><mrow><mi>s</mi><mo>,</mo><mn>0</mn></mrow></msub><mo>=</mo><mo>exp</mo><mrow><mo form="prefix" stretchy="true">[</mo><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mi>τ</mi><mo>−</mo><msub><mi>τ</mi><mn>0</mn></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">A_s/A_{s,0}=\exp[2(\tau-\tau_0)]</annotation></semantics></math>. This recovers the reference at the original depth. A larger depth initially requires stronger fluctuations. Each solver call then computes the full lensed spectra using tanh reionization and linear lensing.</p>
+<h2 id="how-the-comparison-works">How the comparison works</h2>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>H</mi><mn>0</mn></msub><mo>,</mo><msub><mi>ω</mi><mi>b</mi></msub><mo>,</mo><mo>ln</mo><mrow><mo form="prefix" stretchy="true">(</mo><msup><mn>10</mn><mn>10</mn></msup><msub><mi>A</mi><mi>s</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><msub><mi>n</mi><mi>s</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">p=(H_0,\omega_b,\ln(10^{10} A_s),n_s)</annotation></semantics></math>. The entry 26 bounds are 60–76 km/s/Mpc, 0.019–0.026, 2.85–3.25 and 0.88–1.05 respectively. Only the first carries units. We hold each model's matter fraction prescription fixed. For seed temperature prediction <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>, data <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>, covariance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> and archived central derivatives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>J</mi><annotation encoding="application/x-tex">J</annotation></semantics></math> at the original solution, take one bounded step</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mo>arg</mo><munder><mo>min</mo><mrow><mi>p</mi><mo>+</mo><mi>u</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> in bounds</mtext></mrow></mrow></munder><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><mi>t</mi><mo>−</mo><mi>J</mi><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><mi>t</mi><mo>−</mo><mi>J</mi><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\delta=\arg\min_{p+u\text{ in bounds}}(y-t-Ju)^T C^{-1}(y-t-Ju).
+</annotation></semantics></math></span></p>
+<p>We rerun <a href="https://arxiv.org/abs/1104.2933">CLASS</a> and keep whichever of seed and trial fits temperature better. We then compare those seven candidates per model using <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><msubsup><mi>χ</mi><mrow><mi>T</mi><mi>T</mi></mrow><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mo>ln</mo><msub><mi>L</mi><mrow><mi>E</mi><mi>E</mi></mrow></msub></mrow><annotation encoding="application/x-tex">S=\chi^2_{TT}-2\ln L_{EE}</annotation></semantics></math>. Lower is better. We use <a href="https://arxiv.org/abs/1907.12875">Planck 2018 V</a> data through the pinned Plik-lite reader with 169 temperature bands over multipoles 30–1494 and SimAll lookup with 28 E-mode multipoles 2–29. Calibration is unity. This combines disjoint multipole ranges assuming negligible cross-covariance. It omits low-temperature multipoles, small-scale polarization and the lensing reconstruction.</p>
+<h2 id="results-on-the-observed-sky">Results on the observed sky</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Depth</th>
+<th style="text-align: right;">Clock TT</th>
+<th style="text-align: right;">Clock lowE</th>
+<th style="text-align: right;">Clock total</th>
+<th style="text-align: right;">ΛCDM TT</th>
+<th style="text-align: right;">ΛCDM lowE</th>
+<th style="text-align: right;">ΛCDM total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0.0400</td>
+<td style="text-align: right;">169.25</td>
+<td style="text-align: right;">397.73</td>
+<td style="text-align: right;">566.98</td>
+<td style="text-align: right;">160.74</td>
+<td style="text-align: right;">397.36</td>
+<td style="text-align: right;">558.10</td>
+</tr>
+<tr class="even">
+<td>0.0480</td>
+<td style="text-align: right;">168.08</td>
+<td style="text-align: right;">395.94</td>
+<td style="text-align: right;">564.02</td>
+<td style="text-align: right;">159.95</td>
+<td style="text-align: right;">395.76</td>
+<td style="text-align: right;">555.72</td>
+</tr>
+<tr class="odd">
+<td>0.0544</td>
+<td style="text-align: right;">167.17</td>
+<td style="text-align: right;">395.98</td>
+<td style="text-align: right;"><strong>563.14</strong></td>
+<td style="text-align: right;">159.40</td>
+<td style="text-align: right;">396.06</td>
+<td style="text-align: right;"><strong>555.47</strong></td>
+</tr>
+<tr class="even">
+<td>0.0600</td>
+<td style="text-align: right;">166.39</td>
+<td style="text-align: right;">397.26</td>
+<td style="text-align: right;">563.65</td>
+<td style="text-align: right;">158.98</td>
+<td style="text-align: right;">397.61</td>
+<td style="text-align: right;">556.59</td>
+</tr>
+<tr class="odd">
+<td>0.0680</td>
+<td style="text-align: right;">165.34</td>
+<td style="text-align: right;">400.63</td>
+<td style="text-align: right;">565.96</td>
+<td style="text-align: right;">158.42</td>
+<td style="text-align: right;">401.30</td>
+<td style="text-align: right;">559.73</td>
+</tr>
+<tr class="even">
+<td>0.0800</td>
+<td style="text-align: right;">163.93</td>
+<td style="text-align: right;">407.90</td>
+<td style="text-align: right;">571.83</td>
+<td style="text-align: right;">157.77</td>
+<td style="text-align: right;">408.96</td>
+<td style="text-align: right;">566.73</td>
+</tr>
+<tr class="odd">
+<td>0.11949</td>
+<td style="text-align: right;">160.19</td>
+<td style="text-align: right;">442.49</td>
+<td style="text-align: right;">602.68</td>
+<td style="text-align: right;">157.07</td>
+<td style="text-align: right;">444.42</td>
+<td style="text-align: right;">601.50</td>
+</tr>
+</tbody>
+</table></div>
+<p>All three predictions held. Both grids preferred 0.0544, with initial power within 0.01% of each original value. Only ΛCDM at 0.048 retained its seed. At the largest depth the clock still needed 13.9% more primordial power along this search path. The step improved its combined score from 603.80 to 602.68. It remained <strong>39.54 units worse</strong> than its best grid point. Extra scattering helped temperature but cost much more in polarization.</p>
+<p>The clock trailed by 7.68 at default precision and 7.98 when rerunning the winners (563.55 versus 555.57). Their individual shifts of 0.41 and 0.10 are appreciable beside the gaps to the nearest competitors (0.51 and 0.25). We cannot pin down the optimum depth from these runs. Only the winners received the extra check. A single step with fixed derivatives can miss better solutions, especially far from the starting depth. Selecting by temperature within each row also leaves possible polarization improvements unexplored.</p>
+<h2 id="what-this-leaves-open">What this leaves open</h2>
+<p>We reused data that helped select both the clock and the grid. The fourteen rows share observations and the smaller of several scores benefits from selection. We give no detection significance or confidence interval. The full temperature covariance and simulation-calibrated polarization likelihood carry observational uncertainties. Repeating the winners tests numerical sensitivity only. There were no new simulated skies.</p>
+<p>A homogeneous lapse is a time-coordinate choice. The scalar supplies physical stress on flat spatial slices. Minkowski vacuum contains no microwave scattering plasma. None of these scores measures elapsed time differences between observers in galaxies and voids.</p>
+<p><strong>Next.</strong> At fixed primordial amplitudes near the original solution, minimize the combined score over optical depth and the other three parameters. Recompute derivatives away from the original point and resolve the small differences near the minimum before assigning any amplitude range. Propagate those solutions to lensing with the reconstruction still blinded.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="47-lowe.html">← Experiment 47</a><a href="index.html#experiments">All experiments →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

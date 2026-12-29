@@ -34,7 +34,7 @@ if(filters.length){
   });
   search.oninput=refresh;
   sort.onchange=()=>{
-    grid.append(...(sort.value==='desc' ? [...cards].reverse() : cards));
+    grid.append(...(sort.value==='asc' ? [...cards].reverse() : cards));
   };
   window.addEventListener('pageshow',()=>{sort.onchange();refresh()});
 }

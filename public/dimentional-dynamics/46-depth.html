@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can extra scattering keep the microwave sky unchanged? · Dimensional Dynamics</title><meta name="description" content="The high-depth case improved temperature χ² by 6.70 but predicted 4.53 times the original large-scale polarization variance. The lowE test remains open.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="46">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>29 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 46</b><span>Observations</span></div><h1>Can extra scattering keep the microwave sky unchanged?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#why-try-this">Why try this?</a><a href="#temperature-observations">Temperature observations</a><a href="#polarization-predictions">Polarization predictions</a><a href="#interpretation-and-next-step">Interpretation and next step</a></aside><article><h2 id="why-try-this">Why try this?</h2>
+<p>The <a href="33-refit.html">1.10 rolling scalar</a> predicts weaker gravitational lensing than our standard model. Increasing the initial power could help. Extra free electrons scatter microwave photons and could hide that increase in temperature. But gravity also smooths acoustic peaks by bending light, and scattering generates polarization. Neither effect has to cancel.</p>
+<p><a href="https://arxiv.org/abs/1807.06209">Planck 2018 VI, discussion around Eq. 85</a> motivates a simple small-scale power multiplier</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>r</mi><mo>exp</mo><mrow><mo form="prefix" stretchy="true">[</mo><mi>−</mi><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mi>τ</mi><mo>−</mo><mn>0.0544</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>r</mi><mo>=</mo><msub><mi>A</mi><mi>s</mi></msub><mi>/</mi><msub><mi>A</mi><mrow><mi>s</mi><mo>,</mo><mn>0</mn></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+F=r\exp[-2(\tau-0.0544)],\qquad r=A_s/A_{s,0}.
+</annotation></semantics></math></span></p>
+<p>Both optical depth and the primordial power amplitude are dimensionless. At fixed depth the proxy scales linearly with power. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><mn>0.0544</mn><mo>+</mo><mo>ln</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\tau=0.0544+\ln(r)/2</annotation></semantics></math> the proxy predicts the original temperature spectrum exactly.</p>
+<p>We kept the <a href="45-amplitude.html">entry 45</a> points. The corner uses the upper bounds on depth and damped log amplitude together. The cancellation case uses the <a href="44-clustering.html">entry 44</a> lensing target, outside the depth screen. We fixed all other parameters, including the scalar potential prescription, spectral tilt and matter fractions. We used the same tanh reionization prescription and linear lensing potential in <a href="https://arxiv.org/abs/1104.2933">CLASS</a> throughout.</p>
+<h2 id="temperature-observations">Temperature observations</h2>
+<p>We compared lensed temperature power <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> with <a href="https://arxiv.org/abs/1907.12875">Planck 2018 Plik-lite</a> data <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> using the same 169 windows as entry 33. With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> the full temperature block, write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="postfix" stretchy="false">∥</mo><mi>x</mi><msubsup><mo form="postfix" stretchy="false">∥</mo><mi>C</mi><mn>2</mn></msubsup><mo>=</mo><msup><mi>x</mi><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>x</mi></mrow><annotation encoding="application/x-tex">\|x\|_C^2=x^T C^{-1}x</annotation></semantics></math>. The score is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="postfix" stretchy="false">∥</mo><mi>y</mi><mo>−</mo><mi>t</mi><msubsup><mo form="postfix" stretchy="false">∥</mo><mi>C</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\|y-t\|_C^2</annotation></semantics></math>. Displacement measures <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="postfix" stretchy="false">∥</mo><mi>t</mi><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub><msub><mo form="postfix" stretchy="false">∥</mo><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">\|t-t_0\|_C</annotation></semantics></math> from the original model. Proxy error measures <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="postfix" stretchy="false">∥</mo><mi>t</mi><mo>−</mo><mi>F</mi><msub><mi>t</mi><mn>0</mn></msub><msub><mo form="postfix" stretchy="false">∥</mo><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">\|t-Ft_0\|_C</annotation></semantics></math>. A large displacement need not worsen the score if it points toward the data.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Setting</th>
+<th style="text-align: right;">r</th>
+<th style="text-align: right;">Depth</th>
+<th style="text-align: right;">Proxy χ²</th>
+<th style="text-align: right;">Full χ²</th>
+<th style="text-align: right;">Displacement</th>
+<th style="text-align: right;">Proxy error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.0544</td>
+<td style="text-align: right;">167.67</td>
+<td style="text-align: right;">167.67</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Corner</td>
+<td style="text-align: right;">1.03239</td>
+<td style="text-align: right;">0.0678</td>
+<td style="text-align: right;">175.04</td>
+<td style="text-align: right;">172.91</td>
+<td style="text-align: right;">2.693</td>
+<td style="text-align: right;">0.395</td>
+</tr>
+<tr class="odd">
+<td>Cancellation</td>
+<td style="text-align: right;">1.13904</td>
+<td style="text-align: right;">0.11949</td>
+<td style="text-align: right;">167.67</td>
+<td style="text-align: right;">160.97</td>
+<td style="text-align: right;">1.799</td>
+<td style="text-align: right;">1.799</td>
+</tr>
+</tbody>
+</table></div>
+<p>At the higher resolution, over multipoles 30–1494, the corner worsens the score as predicted. Cancellation leaves more than one covariance unit of change as expected. Surprisingly that change <strong>improves</strong> the temperature score by 6.70, leaving it 1.47 above the archived ΛCDM reference of 159.50 at matching precision. The simple scaling misses this improvement. We cannot attribute it solely to lensing without separately switching off that contribution.</p>
+<p>At the other resolution the three full scores were 167.56, 172.87 and 160.94 in order. The cancellation displacement was 1.802. Both resolutions reproduced the corresponding archived original to within 0.001 covariance units.</p>
+<h2 id="polarization-predictions">Polarization predictions</h2>
+<p>For lensed E-mode power in microkelvin squared, sum the expected sky variance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msubsup><mo>∑</mo><mrow><mo>ℓ</mo><mo>=</mo><mn>2</mn></mrow><mn>29</mn></msubsup><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><msubsup><mi>C</mi><mo>ℓ</mo><mrow><mi>E</mi><mi>E</mi></mrow></msubsup><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><mi>π</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">V=\sum_{\ell=2}^{29}(2\ell+1)C_\ell^{EE}/(4\pi)</annotation></semantics></math>. CLASS supplies <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mo>ℓ</mo></msub><mo>=</mo><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>C</mi><mo>ℓ</mo></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>π</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_\ell=\ell(\ell+1)C_\ell/(2\pi)</annotation></semantics></math> after conversion to temperature units. The three values were <strong>0.04418, 0.06617 and 0.20015</strong> square microkelvin. Both resolutions give ratios of 1, 1.498 and 4.530, confirming the predicted rise. These are ensemble means. A single observed sky has cosmic variance, foregrounds, masking and instrument noise. This sum cannot replace a polarization likelihood.</p>
+<h2 id="interpretation-and-next-step">Interpretation and next step</h2>
+<p>These are correlated checks of a model selected on previously examined data. All three settings and both resolutions are reported. The resolution change estimates numerical sensitivity only. We assign no discovery significance to the score differences. The <a href="https://arxiv.org/abs/1907.12875">Planck lowE</a> conditional depth estimate of 0.0506 ± 0.0086 motivated the earlier screen. We have neither fitted those low-multipole measurements nor opened the nine lensing reconstruction values. No mock skies were generated.</p>
+<p>This scalar carries stress-energy on spatially flat slices. Changing a homogeneous lapse would leave physical spectra invariant. Minkowski vacuum contains no scattering plasma, and the spectra do not measure elapsed time between void and galaxy observers.</p>
+<p>Next, evaluate the low-multipole polarization likelihood for these frozen spectra before varying other parameters. Keep temperature and lowE scores separate and validate the likelihood against a published reference model.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="45-amplitude.html">← Experiment 45</a><a href="47-lowe.html">Experiment 47 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

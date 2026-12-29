@@ -9,7 +9,7 @@ const links: Record<RoomId, { href: string; label: string }> = {
   origins: { href: '/#origins', label: 'Read how it began' },
   research: { href: '/research/', label: 'See the research' },
   engines: { href: '/workshop/', label: 'See the projects' },
-  observatory: { href: site.links.dimensional, label: 'Open Dimensional Dynamics' },
+  observatory: { href: site.links.dimensional, label: 'Dimensional Dynamics · All 48 experiments' },
   victories: { href: '/#victories', label: 'See the awards' },
   library: { href: '/library/', label: 'Browse the library' },
   life: { href: '/life/', label: 'Look through the photos' },

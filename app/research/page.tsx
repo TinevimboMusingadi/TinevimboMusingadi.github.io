@@ -17,7 +17,7 @@ const writeups = [
   { title: 'Compaction Index', href: site.links.agentMemory, note: 'Memory for coding agents: summarise the prompt, but keep everything searchable.' },
   { title: 'Future Compute as Currency', href: site.links.computeCurrency, note: 'AI agents trade with hours of future inference instead of dollars.' },
   { title: 'AfriVish-Bench', href: site.links.afrivish, note: 'A proposed benchmark for detecting AI voice scams aimed at mobile money in Africa.' },
-  { title: 'Dimensional Dynamics', href: site.links.dimensional, note: 'Does time stretch space? Explore 45 journal entries, including six interactive experiments.' },
+  { title: 'Dimensional Dynamics', href: site.links.dimensional, note: 'Does time stretch space? Explore 48 journal entries, including six interactive experiments.' },
 ];
 
 const questions = [
