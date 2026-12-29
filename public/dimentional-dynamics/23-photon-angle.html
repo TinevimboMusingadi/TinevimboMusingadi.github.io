@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can the same ruler explain the microwave sky and galaxy distances? · Dimensional Dynamics</title><meta name="description" content="The dust-like angle is 0.056% above Planck and the tracker is 0.682% below. Cancelling the common ruler calibration leaves just 0.0057% between the clock predictions.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="23">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>19 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 23</b><span>Observations</span></div><h1>Can the same ruler explain the microwave sky and galaxy distances?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#why-there-are-two-rulers">Why there are two rulers</a><a href="#does-the-scale-preferred-by-desi-work-for-planck">Does the scale preferred by DESI work for Planck?</a><a href="#calculation-and-checks">Calculation and checks</a></aside><article><p><strong>The dust-like clock comes closest to Planck's acoustic angle. All three fixed predictions fall outside Planck's quoted 68% interval.</strong> The dust-like prediction is 0.056% high and the radiation tracker is 0.682% low. Once we cancel a shared uncertainty in ruler length, the two clocks give almost the same answer. That makes the agreement a poor way to tell which early history occurred.</p>
+<p><img alt="Fixed angles relative to Planck and the fractional changes in ruler length required by the microwave and galaxy measurements. The two surveys prefer similar changes within each clock model." src="assets/photon_angle.png"/></p>
+<p><em>Left, zero marks Planck's central estimate. Right, zero keeps the original rulers. Each point shows how far both rulers would need to move together to match one survey, holding the expansion history fixed. Bars show the effect of one quoted error from that survey.</em></p>
+<h2 id="why-there-are-two-rulers">Why there are two rulers</h2>
+<p>Sound travelled through a mixture of light and ordinary matter in the early universe. Photons began to travel freely before they stopped transferring appreciable momentum to matter. The microwave sky therefore records a slightly shorter sound horizon <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mo>*</mo></msub><annotation encoding="application/x-tex">r_*</annotation></semantics></math> than the galaxy ruler <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>d</mi></msub><annotation encoding="application/x-tex">r_d</annotation></semantics></math> in <a href="22-absolute-bao.html">entry 22</a>. Substituting the galaxy ruler in the microwave angle would inflate it by about <strong>1.75%</strong>, larger than any discrepancy here.</p>
+<p><a href="https://arxiv.org/abs/1807.06209v4">Planck 2018 VI, §3.1, Eq. 9</a> reports <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>100</mn><msub><mi>θ</mi><mo>*</mo></msub><mo>=</mo><mn>1.04109</mn><mo>±</mo><mn>0.00030</mn></mrow><annotation encoding="application/x-tex">Q=100\theta_*=1.04109\pm0.00030</annotation></semantics></math> from temperature and polarization (TT,TE,EE+lowE). We used the <a href="https://github.com/lesgourg/class_public/blob/5668031a8021bdc399e380ecf58f7a8e37a2a5e4/source/thermodynamics.c#L3846-L3873">unit Thomson optical depth epoch</a> without late reionization. Using the visibility maximum would raise our angles by 0.061–0.064%, enough to matter for the closest prediction.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Fixed history</th>
+<th style="text-align: right;">Photon redshift</th>
+<th style="text-align: right;">Photon horizon (Mpc)</th>
+<th style="text-align: right;">Comoving distance (Mpc)</th>
+<th style="text-align: right;">Predicted <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math></th>
+<th style="text-align: right;">Relative to Planck</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Flat ΛCDM</td>
+<td style="text-align: right;">1091.24</td>
+<td style="text-align: right;">144.670</td>
+<td style="text-align: right;">13,936.2</td>
+<td style="text-align: right;">1.038088</td>
+<td style="text-align: right;">−0.288%</td>
+</tr>
+<tr class="even">
+<td>Dust-like clock</td>
+<td style="text-align: right;">1091.37</td>
+<td style="text-align: right;">144.285</td>
+<td style="text-align: right;">13,851.3</td>
+<td style="text-align: right;">1.041675</td>
+<td style="text-align: right;">+0.056%</td>
+</tr>
+<tr class="odd">
+<td>Tracker</td>
+<td style="text-align: right;">1091.47</td>
+<td style="text-align: right;">143.201</td>
+<td style="text-align: right;">13,849.4</td>
+<td style="text-align: right;">1.033986</td>
+<td style="text-align: right;">−0.682%</td>
+</tr>
+</tbody>
+</table></div>
+<p>As predicted, the tracker gives a smaller angle than the dust-like field. The photon horizons differ by 1.08 Mpc while the distances differ by only 1.87 Mpc over nearly 14,000 Mpc. Only the dust-like model cleared the planned 0.1% tolerance. Its offset still amounts to 1.95 times the published error.</p>
+<h2 id="does-the-scale-preferred-by-desi-work-for-planck">Does the scale preferred by DESI work for Planck?</h2>
+<p>An overall change in ruler length stretches the angle and shrinks the galaxy distance ratios. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>c</mi><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>H</mi><mn>0</mn></msub><msub><mi>r</mi><mi>d</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=c/(H_0r_d)</annotation></semantics></math> be the scale multiplying the galaxy distances in the DESI fit. For fixed geometry the two effects cancel in</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>Q</mi><mi>A</mi><mo>=</mo><mfrac><mn>100</mn><msub><mi>χ</mi><mo>*</mo></msub></mfrac><mfrac><msub><mi>r</mi><mo>*</mo></msub><msub><mi>r</mi><mi>d</mi></msub></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>χ</mi><mo>*</mo></msub><mo>=</mo><mfrac><mrow><msub><mi>H</mi><mn>0</mn></msub><msub><mi>D</mi><mi>M</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>z</mi><mo>*</mo></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mi>c</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+P=QA=\frac{100}{\chi_*}\frac{r_*}{r_d},\qquad
+\chi_*=\frac{H_0D_M(z_*)}{c}.
+</annotation></semantics></math></span></p>
+<p>Multiplying both rulers by any positive factor leaves <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> unchanged. If the two epochs coincided, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> would reduce to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><msub><mi>χ</mi><mo>*</mo></msub></mrow><annotation encoding="application/x-tex">100/\chi_*</annotation></semantics></math>. Physical changes to early expansion can move the two horizons differently, so this cancellation has limits.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>History</th>
+<th style="text-align: right;">Predicted <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math></th>
+<th style="text-align: right;">Planck × DESI</th>
+<th style="text-align: right;">Difference in conditional errors</th>
+<th style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> at DESI's best scale</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Flat ΛCDM</td>
+<td style="text-align: right;">31.091</td>
+<td style="text-align: right;">30.902 ± 0.086</td>
+<td style="text-align: right;">+2.19</td>
+<td style="text-align: right;">1.04745</td>
+</tr>
+<tr class="even">
+<td>Dust-like clock</td>
+<td style="text-align: right;">31.282</td>
+<td style="text-align: right;">31.201 ± 0.087</td>
+<td style="text-align: right;">+0.93</td>
+<td style="text-align: right;">1.04378</td>
+</tr>
+<tr class="odd">
+<td>Tracker</td>
+<td style="text-align: right;">31.284</td>
+<td style="text-align: right;">31.201 ± 0.087</td>
+<td style="text-align: right;">+0.95</td>
+<td style="text-align: right;">1.04383</td>
+</tr>
+</tbody>
+</table></div>
+<p>Taking DESI's best scale as exact would overshoot Planck in every row. But DESI's scale has about <strong>0.28% uncertainty</strong>, nearly ten times Planck's fractional error. Propagating both uncertainties puts each clock within one conditional error. Only the fixed reference crossed the two-error flag. The clock products differ by <strong>0.0057%</strong>, well within the planned 0.1%.</p>
+<p>We used each geometry's fitted <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>A</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat A</annotation></semantics></math> from the 13 correlated <a href="https://arxiv.org/abs/2503.14738">DESI DR2 measurements</a>. The last column is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>/</mi><mover><mi>A</mi><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">P/\hat A</annotation></semantics></math>. Assuming independent errors for the Planck summary <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mi>p</mi></msub><annotation encoding="application/x-tex">Q_p</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>A</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat A</annotation></semantics></math>, the variance of their product is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>A</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><msubsup><mi>σ</mi><mi>Q</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Q</mi><mi>p</mi><mn>2</mn></msubsup><msubsup><mi>σ</mi><mi>A</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>A</mi><mn>2</mn></msubsup><msubsup><mi>σ</mi><mi>Q</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\hat A^2\sigma_Q^2+Q_p^2\sigma_A^2+\sigma_A^2\sigma_Q^2</annotation></semantics></math>. This is a conditional comparison. The same DESI data helped select these backgrounds. The three rows share observations and the flags have no discovery significance.</p>
+<h2 id="calculation-and-checks">Calculation and checks</h2>
+<p>Keep the <a href="18-plasma.html">entry 18</a> histories and plasma, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">H_0=68</annotation></semantics></math> km/s/Mpc, spatial flatness, massless neutrinos and RECFAST recombination. With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a=1</annotation></semantics></math> today, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>H</mi><mi>/</mi><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">E=H/H_0</annotation></semantics></math> in proper time, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msup><mi>a</mi><mn>4</mn></msup><msup><mi>E</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F=a^4E^2</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mn>3</mn><msub><mi>Ω</mi><mi>b</mi></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>4</mn><msub><mi>Ω</mi><mi>γ</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L=3\Omega_b/(4\Omega_\gamma)</annotation></semantics></math>, the comoving distances in Mpc are</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mo>*</mo></msub><mo>=</mo><mfrac><mi>c</mi><msub><mi>H</mi><mn>0</mn></msub></mfrac><msubsup><mo>∫</mo><mn>0</mn><msub><mi>a</mi><mo>*</mo></msub></msubsup><mfrac><mrow><mi>d</mi><mi>a</mi></mrow><msqrt><mrow><mn>3</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>L</mi><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mi>M</mi></msub><mo>=</mo><mfrac><mi>c</mi><msub><mi>H</mi><mn>0</mn></msub></mfrac><msubsup><mo>∫</mo><msub><mi>a</mi><mo>*</mo></msub><mn>1</mn></msubsup><mfrac><mrow><mi>d</mi><mi>a</mi></mrow><msqrt><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>Q</mi><mo>=</mo><mn>100</mn><mspace width="0.167em"></mspace><msub><mi>r</mi><mo>*</mo></msub><mi>/</mi><msub><mi>D</mi><mi>M</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+r_*=\frac{c}{H_0}\int_0^{a_*}\frac{da}{\sqrt{3(1+La)F(a)}},\qquad
+D_M=\frac{c}{H_0}\int_{a_*}^1\frac{da}{\sqrt{F(a)}},\qquad
+Q=100\,r_*/D_M .
+</annotation></semantics></math></span></p>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mo>*</mo></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msub><mi>z</mi><mo>*</mo></msub><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">a_*=(1+z_*)^{-1}</annotation></semantics></math>. Radiation keeps <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> positive at the early endpoint. Integrating to the later drag epoch gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>d</mi></msub><annotation encoding="application/x-tex">r_d</annotation></semantics></math>. A homogeneous relabeling of time cannot change these ratios. Spatial flatness permits an expanding universe with scalar stress. Empty Minkowski space has no plasma ruler. We did not compare regional clocks.</p>
+<ul>
+<li>Independent quadrature at the CLASS epochs reproduced its printed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> within 0.000001 and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>d</mi></msub><annotation encoding="application/x-tex">r_d</annotation></semantics></math> within one part per million. Doubling the grid resolution and tightening the thermal integration tolerance changed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> by less than 0.000002%. <a href="https://arxiv.org/abs/astro-ph/9911177">CAMB</a> agreed within 0.00077% for ΛCDM. Both checks passed the 0.01% flag. CAMB did not check the scalar backgrounds.</li>
+<li>Switching to <a href="https://arxiv.org/abs/2007.14114">HyRec</a> changed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> by at most 0.0042% and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> by at most 0.0011%.</li>
+<li><strong>Exploratory temperature check.</strong> Our inherited radiation density implies 2.72063 K. Planck used 2.7255 K (<a href="https://arxiv.org/abs/0911.1955">Fixsen</a>). We rebuilt the solver once at that temperature, scaling radiation as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>T</mi><mn>4</mn></msup><annotation encoding="application/x-tex">T^4</annotation></semantics></math>, preserving its species fractions and the tracker's early share, and renormalizing the late component to keep space flat. We recomputed both horizons and the DESI fits. The angle offsets became −0.282%, +0.063% and −0.677% in table order. The product offsets became +2.11, +0.85 and +0.87 conditional errors. Full results preserve this check separately.</li>
+</ul>
+<p><strong>What remains unresolved.</strong> Planck inferred the angle under base ΛCDM. Our reference uses illustrative parameters. Extra early stress can change acoustic phases (<a href="https://arxiv.org/abs/astro-ph/0310198">Bashinsky &amp; Seljak</a>). Neither a fit to microwave spectra nor simulated skies entered this comparison. No result here rules out ΛCDM or establishes that time drives expansion.</p>
+<p><strong>Next test.</strong> Calculate the temperature and polarization peaks for all three histories. Compare their spacing and relative phases after matching the geometric angle. Validate the reference against an independent solver before interpreting a shift in the scalar spectra.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="22-absolute-bao.html">← Experiment 22</a><a href="24-peak-positions.html">Experiment 24 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

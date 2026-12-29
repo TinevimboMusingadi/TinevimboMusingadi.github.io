@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can calibration errors move both predictions together? · Dimensional Dynamics</title><meta name="description" content="Calibration uncertainty was 0.415 survey errors for ΛCDM and 0.358 for the clock. Their shared calibration changed the gap by only 0.057 RMS.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="39">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>27 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 39</b><span>Forecasts</span></div><h1>Can calibration errors move both predictions together?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#what-we-measured-and-what-we-calculated">What we measured and what we calculated</a><a href="#how-we-propagated-the-errors">How we propagated the errors</a><a href="#checks-and-interpretation">Checks and interpretation</a></aside><article><p><strong>Yes.</strong> Imagine learning that the most distant galaxies were farther away than we thought. Both theories would then predict a different lensing signal from those same galaxies. In this test calibration uncertainty moved each prediction by roughly <strong>0.4 times the survey noise</strong>, yet it changed the gap between them by only <strong>0.057</strong>. The gap can stay nearly fixed while both predictions slide toward or away from the measurement.</p>
+<h2 id="what-we-measured-and-what-we-calculated">What we measured and what we calculated</h2>
+<p>We recovered <strong>−0.608 ± 1.000</strong> from the same 227 <a href="https://github.com/CobayaSampler/des_data/tree/d85645dced20ca75b559d47db3da2e112846df9a">DES Year 1 correlations</a> with the <a href="37-shear.html">entry 37</a> selection, weights and noise covariance. Zero still denotes the original linear ΛCDM prediction. The 1.10 clock is the rolling scalar with 1.10 times the minimum smooth share. We kept both microwave fits fixed.</p>
+<p>The table gives theoretical predictions at the calibration prior centers and first-order standard deviations (SD) in survey noise units. The last two columns are alternative assumptions. No sky simulations or new observations enter this calculation.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th style="text-align: right;">At centers</th>
+<th style="text-align: right;">Shear SD</th>
+<th style="text-align: right;">Redshift SD</th>
+<th style="text-align: right;">Combined SD, independent bins</th>
+<th style="text-align: right;">Combined SD, coherent bins</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ΛCDM</td>
+<td style="text-align: right;">−0.154</td>
+<td style="text-align: right;">0.315</td>
+<td style="text-align: right;">0.270</td>
+<td style="text-align: right;">0.415</td>
+<td style="text-align: right;">0.416</td>
+</tr>
+<tr class="even">
+<td>1.10 clock</td>
+<td style="text-align: right;">+0.988</td>
+<td style="text-align: right;">0.271</td>
+<td style="text-align: right;">0.233</td>
+<td style="text-align: right;">0.358</td>
+<td style="text-align: right;">0.358</td>
+</tr>
+<tr class="odd">
+<td>Clock minus ΛCDM</td>
+<td style="text-align: right;">+1.142</td>
+<td style="text-align: right;">0.044</td>
+<td style="text-align: right;">0.037</td>
+<td style="text-align: right;">0.057</td>
+<td style="text-align: right;">0.058</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What failed.</strong> We predicted shear would contribute more variance than redshift, which held for both models. We also predicted that independent bin errors would bring each combined SD below 0.25. Both exceeded that threshold. Our prediction that the gap SD would stay below 0.10 held. The 0.25 benchmark here applies to a prior SD. Entry 37 used it for individual stress shifts, a different test.</p>
+<p>The signed redshift responses for ΛCDM were +0.129, +0.007, −0.140 and −0.191 per bin width. A coherent shift partly cancels the first and last contributions. Independent errors add in variance, giving 0.270 instead of the absolute value of the summed responses, 0.195. Shear shows the reverse pattern. That is why the two combined columns look so similar.</p>
+<h2 id="how-we-propagated-the-errors">How we propagated the errors</h2>
+<p>Following <a href="https://arxiv.org/abs/1708.01538">Troxel et al., Table II and Eq. 12</a>, take independent Gaussian calibration errors across four source bins. Each dimensionless shear bias has mean 0.012 and width 0.023. Redshift shifts have means <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.001</mn><mo>,</mo><mi>−</mi><mn>0.019</mn><mo>,</mo><mn>0.009</mn><mo>,</mo><mi>−</mi><mn>0.018</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.001,-0.019,0.009,-0.018)</annotation></semantics></math> and widths <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.016</mn><mo>,</mo><mn>0.013</mn><mo>,</mo><mn>0.011</mn><mo>,</mo><mn>0.022</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0.016,0.013,0.011,0.022)</annotation></semantics></math>. We use local Gaussian widths and ignore truncation at ±0.1. The published widths already allow for possible bin correlations. Perfect coherence within each family is a sensitivity check with those same widths. The two families remain independent.</p>
+<p>Use the linear lensing calculation in <a href="37-shear.html">entry 37</a>, without intrinsic alignments. Shift each normalized source histogram to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo>−</mo><mi>Δ</mi><msub><mi>z</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">n_i(z-\Delta z_i)</annotation></semantics></math>, rebin by overlap and renormalize on the lens grid. For a correlation between bins <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i,j</annotation></semantics></math> multiply the recomputed signal by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msub><mi>m</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msub><mi>m</mi><mi>j</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1+m_i)(1+m_j)</annotation></semantics></math>. Apply these factors once to theory and leave the released measurements fixed. The zero-center check covers the alternative of working with residual biases centered on zero.</p>
+<p>For model <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>a</mi></msub><mo>=</mo><msup><mi>w</mi><mi>T</mi></msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>ξ</mi><mi>a</mi></msub><mo>−</mo><msub><mi>ξ</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi></mrow></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">T_a=w^T(\xi_a-\xi_{\mathrm{ref}})</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi>T</mi></msup><mi>C</mi><mi>w</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w^TCw=1</annotation></semantics></math>. All quantities in this statistic are dimensionless. For standardized calibration offsets <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> about their means use</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>≃</mo><msub><mi>T</mi><mi>a</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><msubsup><mi>d</mi><mi>a</mi><mi>T</mi></msubsup><mi>u</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>V</mi><mi>a</mi></msub><mo>=</mo><msubsup><mi>d</mi><mi>a</mi><mi>T</mi></msubsup><mi>R</mi><msub><mi>d</mi><mi>a</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>V</mi><mrow><mi mathvariant="normal">g</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">p</mi></mrow></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>d</mi><mi>c</mi></msub><mo>−</mo><msub><mi>d</mi><mi>Λ</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup><mi>R</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>d</mi><mi>c</mi></msub><mo>−</mo><msub><mi>d</mi><mi>Λ</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+T_a(u)\simeq T_a(0)+d_a^Tu,\qquad
+V_a=d_a^TRd_a,\qquad
+V_{\mathrm{gap}}=(d_c-d_\Lambda)^TR(d_c-d_\Lambda).
+</annotation></semantics></math></span></p>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> is the identity for independent bins or two four-by-four blocks of ones for coherent errors. Identical derivatives give zero gap variance. Vanishing prior widths restore fixed predictions. The independent-bin variances are 0.17229 and 0.12799 with cross covariance 0.14850. Using separate random calibrations for the two predictions would incorrectly give a gap SD of 0.548. The same galaxies supply both predictions.</p>
+<h2 id="checks-and-interpretation">Checks and interpretation</h2>
+<ul>
+<li>Returning both prior centers to zero recovered 0 and +1.120, with calibration SDs 0.412 and 0.355. <a href="https://arxiv.org/abs/1708.01532">Hoyle et al., Table 2</a> give −0.001 for the first source shift where Troxel's table gives +0.001. Substituting that sign alone moved the gap from 1.142 to 1.144 and its SD by less than 0.00001.</li>
+<li>We checked analytical shear derivatives against symmetric shifts and used half-width central differences for redshift. Switching to full widths or halving 720 lens slices and the wavenumber panels changed any reported SD by less than 0.00013, below the planned 0.01 warning. The code also checks the design hash, pair projections at three shifts and the covariance identity.</li>
+<li>We knew the DES result before planning this analysis. Both models, both error assumptions and all sensitivity cases reuse it. There was no search over cuts, fit or significance test. A calibration SD excludes survey noise, cosmological parameter uncertainty and errors from linearizing the response. <a href="38-nonlinear.html">Entry 38</a> tested nonlinear ΛCDM alone. We cannot transfer that correction to the clock or infer a winner here.</li>
+</ul>
+<p>Spatial flatness allows matter and a dynamical field to gravitate. A homogeneous lapse relabels time. Minkowski vacuum lacks these lensing structures. The survey measures galaxy shapes, with no direct comparison of elapsed proper time between void and galaxy observers.</p>
+<p><strong>Next test.</strong> Before choosing another survey, forecast how much of the 1.12 separation remains if the filter removes all eight calibration derivatives for both models alongside the original nuisance templates. Check noise amplification and sensitivity to the projection grid. Reserve any redesigned statistic for fresh observations.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="38-nonlinear.html">← Experiment 38</a><a href="40-filter.html">Experiment 40 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

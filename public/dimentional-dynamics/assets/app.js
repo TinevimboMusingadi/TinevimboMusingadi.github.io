@@ -12,16 +12,32 @@ night.onclick = () => {
   try {localStorage.setItem('cosmos-mode',dark?'dark':'light')} catch {}
 };
 const filters = document.querySelectorAll('[data-filter]');
-filters.forEach(btn => btn.onclick = () => {
-  const category=btn.dataset.filter;
-  filters.forEach(item=>item.setAttribute('aria-pressed',item===btn?'true':'false'));
-  let n=0;
-  document.querySelectorAll('.card').forEach(card=>{
-    card.hidden=category!=='All' && card.dataset.cat!==category;
-    if(!card.hidden)n++;
+if(filters.length){
+  const search=$('.tools input'),sort=$('.tools select'),grid=$('.grid');
+  const cards=Array.from(grid.querySelectorAll('.card'));
+  function refresh(){
+    const cat=$('[data-filter][aria-pressed=true]').dataset.filter;
+    const terms=search.value.trim().toLowerCase().split(/\s+/);
+    let n=0;
+    for(const card of cards){
+      const title=card.textContent.toLowerCase();
+      card.hidden=(cat!=='All' && card.dataset.cat!==cat) ||
+        !terms.every(t=>title.includes(t));
+      if(!card.hidden)n++;
+    }
+    $('#count').textContent=String(n).padStart(2,'0');
+    $('#empty').hidden=n!==0;
+  }
+  filters.forEach(btn=>btn.onclick=()=>{
+    filters.forEach(item=>item.setAttribute('aria-pressed',item===btn?'true':'false'));
+    refresh();
   });
-  $('#count').textContent=String(n).padStart(2,'0');
-});
+  search.oninput=refresh;
+  sort.onchange=()=>{
+    grid.append(...(sort.value==='desc' ? [...cards].reverse() : cards));
+  };
+  window.addEventListener('pageshow',()=>{sort.onchange();refresh()});
+}
 
 const id=Number(document.body.dataset.study);
 const control=$('#control');
@@ -100,6 +116,8 @@ if(control){
   control.oninput=update;
   $('#reset').onclick=()=>{control.value=control.defaultValue;update()};
   update();
+}
+if($('dialog')){
   const dialog=$('dialog');
   document.querySelectorAll('article img').forEach(img=>{
     img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','Enlarge chart. '+img.alt);

@@ -8,7 +8,7 @@ const links: Record<SiteId, { href: string; label: string; more: string }> = {
   origins: { href: '/#origins', label: 'Read how it began', more: 'The first thing I built that travelled further than I had: a device to warn people that a flood is coming.' },
   research: { href: '/research/', label: 'See the research', more: 'Teaching a model when to think fast and when to think slowly, and using interpretability tools to read and edit its weights.' },
   engines: { href: '/workshop/', label: 'See the projects', more: 'The machines behind the ideas: training and steering on TPUs, faster decoding, and agents that do real work.' },
-  physics: { href: site.links.dimensional, label: 'Open Dimensional Dynamics', more: 'My physics side quest asks whether the passage of time itself could drive the expansion of empty space, in six interactive experiments.' },
+  physics: { href: site.links.dimensional, label: 'Open Dimensional Dynamics', more: 'My physics side quest asks whether the passage of time itself could drive the expansion of empty space, across 45 journal entries.' },
   victories: { href: '/#victories', label: 'See the awards', more: 'Third place at Econet E-Novate 2026, Champion of the POTRAZ AI4I Challenge 2026, third prize at the Cassava AI Hackathon, and a finalist for Zimbabwe at Regeneron ISEF 2023.' },
   library: { href: '/library/', label: 'Browse the library', more: 'The people I keep learning from, and the works I return to.' },
   life: { href: '/life/', label: 'Look through the photos', more: 'The people and places around the work.' },

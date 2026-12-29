@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does the angular pattern distinguish the clock? · Dimensional Dynamics</title><meta name="description" content="Only one of ten denominators passed. Fitting an amplitude per pair left less than 0.082 survey errors of shape separation.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="41">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>27 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 41</b><span>Forecasts</span></div><h1>Does the angular pattern distinguish the clock?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#forecast-with-no-new-sky-measurements">Forecast, with no new sky measurements</a><a href="#why-ordinary-ratios-failed-the-safety-check">Why ordinary ratios failed the safety check</a><a href="#a-check-that-avoids-dividing-by-noisy-data">A check that avoids dividing by noisy data</a><a href="#decision">Decision</a></aside><article><p><strong>Almost all the predicted difference is in the overall strength of lensing.</strong> The two linear models start 2.456 survey standard deviations apart. Allowing just one free multiplier for the whole signal leaves less than 0.09. Dividing out the amplitude would discard the main clue we hoped to measure.</p>
+<h2 id="forecast-with-no-new-sky-measurements">Forecast, with no new sky measurements</h2>
+<p>We used the <a href="https://github.com/CobayaSampler/des_data/tree/d85645dced20ca75b559d47db3da2e112846df9a">DES Year 1 release</a> for angular bins, cuts and the full selected covariance. We kept <a href="37-shear.html">entry 37's</a> 167 plus and 60 minus rows across ten pairs of galaxy source bins. We used its linear ΛCDM and 1.10 rolling scalar projections at zero residual calibration. We treated each prediction in turn as a noiseless sky and adjusted the other model. We never scored the measured correlations or simulated skies.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Allowed adjustment to the other prediction</th>
+<th style="text-align: right;">Assume ΛCDM sky</th>
+<th style="text-align: right;">Assume clock sky</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>None</td>
+<td style="text-align: right;">2.4556</td>
+<td style="text-align: right;">2.4556</td>
+</tr>
+<tr class="even">
+<td>One common amplitude, exploratory</td>
+<td style="text-align: right;">0.0879</td>
+<td style="text-align: right;">0.0752</td>
+</tr>
+<tr class="odd">
+<td>One amplitude per pair</td>
+<td style="text-align: right;">0.0815</td>
+<td style="text-align: right;">0.0697</td>
+</tr>
+<tr class="even">
+<td>Pair amplitudes and 24 nuisance patterns</td>
+<td style="text-align: right;">0.0568</td>
+<td style="text-align: right;">0.0494</td>
+</tr>
+</tbody>
+</table></div>
+<p>Distances use the fixed survey noise. The two directions differ because the adjusted template changes. Both planned bounds held, below 0.5 for pair amplitudes and below 0.1 with nuisance patterns. We added the one-amplitude check <strong>after</strong> seeing the pair results. Multiplying the clock by 1.1699 or ΛCDM by 0.8548 accounts for most of the difference. These freely fitted factors far exceed typical shear calibration changes in <a href="39-calibration.html">entry 39</a>. They show what a shape comparison discards. They supply no evidence that the instrument has such a bias.</p>
+<h2 id="why-ordinary-ratios-failed-the-safety-check">Why ordinary ratios failed the safety check</h2>
+<p>Each correlation in pair <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mi>j</mi></mrow><annotation encoding="application/x-tex">ij</annotation></semantics></math> carries the same factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msub><mi>m</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msub><mi>m</mi><mi>j</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1+m_i)(1+m_j)</annotation></semantics></math> under the angle-independent shear model of <a href="https://arxiv.org/abs/1708.01538">Troxel et al., Eq. 12</a>. A ratio of two predicted correlations cancels that factor, provided its denominator is nonzero. A noisy denominator can approach zero even when its prediction is positive. See <a href="https://arxiv.org/abs/0710.2024">Franz on ratio confidence limits</a>.</p>
+<p>For each pair we picked the row with the largest <strong>smaller</strong> absolute signal-to-noise across the two predictions. All chosen rows were plus correlations, positive under both models. We required at least five survey standard deviations in both. Only pair <strong>34</strong> passed. The table gives the smaller value for every pair.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Pair</th>
+<th style="text-align: right;">11</th>
+<th style="text-align: right;">12</th>
+<th style="text-align: right;">13</th>
+<th style="text-align: right;">14</th>
+<th style="text-align: right;">22</th>
+<th style="text-align: right;">23</th>
+<th style="text-align: right;">24</th>
+<th style="text-align: right;">33</th>
+<th style="text-align: right;">34</th>
+<th style="text-align: right;">44</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Signal/noise</td>
+<td style="text-align: right;">1.44</td>
+<td style="text-align: right;">2.33</td>
+<td style="text-align: right;">3.08</td>
+<td style="text-align: right;">2.39</td>
+<td style="text-align: right;">2.11</td>
+<td style="text-align: right;">4.12</td>
+<td style="text-align: right;">3.30</td>
+<td style="text-align: right;">4.76</td>
+<td style="text-align: right;">5.44</td>
+<td style="text-align: right;">3.55</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a Gaussian denominator with mean <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>s</mi><mi>r</mi></msub><annotation encoding="application/x-tex">s_r</annotation></semantics></math> and variance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mrow><mi>r</mi><mi>r</mi></mrow></msub><annotation encoding="application/x-tex">C_{rr}</annotation></semantics></math>, sign reversal has probability <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>−</mi><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>s</mi><mi>r</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow><mi>/</mi><msqrt><msub><mi>C</mi><mrow><mi>r</mi><mi>r</mi></mrow></msub></msqrt><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Phi(-|s_r|/\sqrt{C_{rr}})</annotation></semantics></math>. For pair 11 alone this is about 4.7% under ΛCDM and 7.5% under the clock. Summing marginal risks gives upper bounds of 6.04% and 11.27% for any reversal, allowing correlations. The five-SD screen is a diagnostic. We kept all pairs for the division-free calculation.</p>
+<p>For completeness, differencing ratios of predicted means and propagating covariance with the ratio Jacobian at the fitted model's <strong>unscaled</strong> prediction gave 0.0699 and 0.0812 in table order. This local approximation has no reliable interpretation as a detection significance, even though changing to the runner-up denominators moved it by less than 0.00003.</p>
+<h2 id="a-check-that-avoids-dividing-by-noisy-data">A check that avoids dividing by noisy data</h2>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> be the assumed sky, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> the other model and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> the ten columns formed by restricting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> to each pair in turn. With covariance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> and optional nuisance columns <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> compute</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><munder><mo>min</mo><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow></munder><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><mi>X</mi><mi>a</mi><mo>−</mo><mi>B</mi><mi>b</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><mi>X</mi><mi>a</mi><mo>−</mo><mi>B</mi><mi>b</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+D^2=\min_{a,b}(y-Xa-Bb)^T C^{-1}(y-Xa-Bb).
+</annotation></semantics></math></span></p>
+<p>The amplitudes are unrestricted real numbers shared across signs and angles in a pair. All fitted amplitudes were positive. This gives more freedom than the four physical shear errors. The optional columns are the same fixed short-scale and intrinsic alignment changes as in entry 37, with no priors. Correlations, amplitudes and distances in survey units are dimensionless.</p>
+<p>For each non-anchor row <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> with pair anchor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>, form <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>H</mi><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>i</mi></msub><mo>=</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>m</mi><mi>i</mi></msub><mi>/</mi><msub><mi>m</mi><mi>r</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>y</mi><mi>r</mi></msub></mrow><annotation encoding="application/x-tex">(Hy)_i=y_i-(m_i/m_r)y_r</annotation></semantics></math>. Only the known template is divided. Then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>X</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">HX=0</annotation></semantics></math>, and the 217 independent rows of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> remove exactly the ten amplitude directions. For any fixed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, whitening by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> and projecting away <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> gives the same squared length as weighting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><mi>B</mi><mi>b</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">H(y-Bb)</annotation></semantics></math> by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>H</mi><mi>C</mi><msup><mi>H</mi><mi>T</mi></msup><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">(HCH^T)^{-1}</annotation></semantics></math>. Both calculations vanish for proportional predictions within every pair. If a template anchor vanishes we need a different anchor or the direct fit.</p>
+<p>The code checks both routes, full rank, nested distances and a second anchor choice. Primary distances agreed within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>12</mn></mrow></msup><annotation encoding="application/x-tex">10^{-12}</annotation></semantics></math> on the fine grid. Halving the lens slices and wavenumber panels changed distances by at most 0.00025, below 0.01. <a href="40-filter.html">Entry 40</a> removed the amplitude directions of both models simultaneously. Here only the model being adjusted supplies the amplitude columns, allowing a small shape residual.</p>
+<h2 id="decision">Decision</h2>
+<p>Stop optimizing ratios on these rows. These forecasts share a previously explored selection and covariance. No independent trials, confidence levels or model preference follow. Nonlinear scalar growth, source redshift errors and cosmological parameter uncertainty remain open. Spatially flat gravity permits a scalar stress source. A uniform lapse relabels time, and Minkowski vacuum lacks the structures that lens galaxies. This comparison cannot measure regional differences in elapsed proper time.</p>
+<p><strong>Next test.</strong> Check the surviving amplitude prediction with an independent tracer. Forecast CMB lensing band powers from the frozen microwave temperature fits, with published window functions and covariance. Quantify sensitivity to nonlinear scales and overlap with the temperature fit before opening a new measurement.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="40-filter.html">← Experiment 40</a><a href="42-geometry.html">Experiment 42 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

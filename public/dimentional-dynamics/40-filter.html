@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can we cancel calibration errors and keep the clock signal? · Dimensional Dynamics</title><meta name="description" content="Exact shear rejection at both models erased their difference. Rejecting the average derivative left only 0.055 survey errors.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="40">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>27 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 40</b><span>Theory</span></div><h1>Can we cancel calibration errors and keep the clock signal?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#forecast-using-des-survey-noise">Forecast using DES survey noise</a><a href="#why-the-joint-test-fails">Why the joint test fails</a><a href="#a-finite-penalty-and-checks">A finite penalty and checks</a></aside><article><p><strong>Exact cancellation loses the entire signal for this linear test.</strong> Imagine turning up the calibration of every galaxy shape by the same fraction. Each shape correlation uses two galaxies, so its predicted amplitude changes twice as fast to first order. A weighted sum that ignores this change must give zero weight in total to that model's predicted pattern. Require that for both models and their difference disappears too.</p>
+<p><a href="39-calibration.html">Entry 39</a> found that calibration moved both predictions together. Why does removing the effect cost so much? A small uncertainty in the <strong>size</strong> of a shift can still point along the very direction we need to measure. Requiring zero sensitivity throws away that direction even when the uncertainty is tiny.</p>
+<h2 id="forecast-using-des-survey-noise">Forecast using DES survey noise</h2>
+<p>We kept the 227 selected rows and covariance of <a href="https://github.com/CobayaSampler/des_data/tree/d85645dced20ca75b559d47db3da2e112846df9a">DES Year 1</a>, the linear ΛCDM and 1.10 rolling clock predictions, and the 24 clustering and alignment patterns from <a href="37-shear.html">entry 37</a>. We kept its zero calibration centers to compare directly with its 1.120 forecast. We did not apply new weights to the measured correlations or generate mock skies.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>How we handle shear calibration</th>
+<th style="text-align: right;">Gap in survey SDs</th>
+<th style="text-align: right;">Noise at equal response</th>
+<th style="text-align: right;">Shear SD for ΛCDM / clock</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original weights</td>
+<td style="text-align: right;">1.1201</td>
+<td style="text-align: right;">1.00×</td>
+<td style="text-align: right;">0.314 / 0.270</td>
+</tr>
+<tr class="even">
+<td>Reject at ΛCDM alone</td>
+<td style="text-align: right;">0.0514</td>
+<td style="text-align: right;">21.81×</td>
+<td style="text-align: right;">0 / 0.00177</td>
+</tr>
+<tr class="odd">
+<td>Reject the average derivative</td>
+<td style="text-align: right;">0.0552</td>
+<td style="text-align: right;">20.29×</td>
+<td style="text-align: right;">0.00095 / 0.00095</td>
+</tr>
+<tr class="even">
+<td>Penalize using published widths</td>
+<td style="text-align: right;">1.1195</td>
+<td style="text-align: right;">1.0006×</td>
+<td style="text-align: right;">0.309 / 0.266</td>
+</tr>
+<tr class="odd">
+<td>Reject at both models</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">Impossible</td>
+<td style="text-align: right;">0 / 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each usable statistic has unit survey noise. The third column shows how much noise we would have after rescaling each statistic to recover the original response. The last column assumes independent shear errors in four source bins. It excludes redshift uncertainty. The midpoint row uses the average of the two derivative matrices, without fitting an intermediate cosmology.</p>
+<p>All three planned predictions held. The joint residual was below <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>9</mn></mrow></msup><annotation encoding="application/x-tex">10^{-9}</annotation></semantics></math>, midpoint rejection left less than 0.5, and finite penalties retained over 90% of the original separation. <strong>The attempted remedy failed.</strong> Even the finite penalty leaves both shear SDs above the 0.25 benchmark from entry 39. These related forecasts use a previously examined sample design. They provide no independent model selection or significance.</p>
+<h2 id="why-the-joint-test-fails">Why the joint test fails</h2>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>s</mi><mi>a</mi></msub><annotation encoding="application/x-tex">s_a</annotation></semantics></math> denote the predicted correlation vector for model <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, before subtracting the fixed reference. Each component for source bins <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i,j</annotation></semantics></math> includes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msub><mi>m</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msub><mi>m</mi><mi>j</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1+m_i)(1+m_j)</annotation></semantics></math> from <a href="https://arxiv.org/abs/1708.01538">Troxel et al., Eq. 12 and Table II</a>. Take <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>i</mi></msub><mo>=</mo><mover><mi>m</mi><mo accent="true">‾</mo></mover><mo>+</mo><mi>σ</mi><msub><mi>u</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">m_i=\bar m+\sigma u_i</annotation></semantics></math>, where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>0.023</mn></mrow><annotation encoding="application/x-tex">\sigma=0.023</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>i</mi></msub><annotation encoding="application/x-tex">u_i</annotation></semantics></math> has unit width. Define <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>a</mi></msub><annotation encoding="application/x-tex">D_a</annotation></semantics></math> as the four columns of derivatives with respect to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>i</mi></msub><annotation encoding="application/x-tex">u_i</annotation></semantics></math> at zero. These quantities, the shears and the correlations are dimensionless.</p>
+<p>Every row has two factors, including two copies for a same-bin pair. For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>m</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\bar m&gt;-1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sigma&gt;0</annotation></semantics></math>,</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>a</mi></msub><mn>𝟏</mn><mo>=</mo><mfrac><mrow><mn>2</mn><mi>σ</mi></mrow><mrow><mn>1</mn><mo>+</mo><mover><mi>m</mi><mo accent="true">‾</mo></mover></mrow></mfrac><msub><mi>s</mi><mi>a</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><mi>δ</mi><mo>=</mo><msub><mi>s</mi><mi>c</mi></msub><mo>−</mo><msub><mi>s</mi><mi>Λ</mi></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mover><mi>m</mi><mo accent="true">‾</mo></mover></mrow><mrow><mn>2</mn><mi>σ</mi></mrow></mfrac><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mi>c</mi></msub><mo>−</mo><msub><mi>D</mi><mi>Λ</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mn>𝟏</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+D_a\mathbf{1}=\frac{2\sigma}{1+\bar m}s_a,\qquad
+\delta=s_c-s_\Lambda
+=\frac{1+\bar m}{2\sigma}(D_c-D_\Lambda)\mathbf{1}.
+</annotation></semantics></math></span></p>
+<p>Thus <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi>T</mi></msup><msub><mi>D</mi><mi>c</mi></msub><mo>=</mo><msup><mi>w</mi><mi>T</mi></msup><msub><mi>D</mi><mi>Λ</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w^TD_c=w^TD_\Lambda=0</annotation></semantics></math> implies <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi>T</mi></msup><mi>δ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w^T\delta=0</annotation></semantics></math>. The fixed reference cancels. Adding the eight redshift columns across the two models cannot restore the lost response, so no numerical redshift projection is needed for this conclusion. The same argument holds at shifted redshift centers. Using the saved derivatives at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>m</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>0.012</mn></mrow><annotation encoding="application/x-tex">\bar m=0.012</annotation></semantics></math> recovers entry 39's gap of 1.142246.</p>
+<p>This restriction applies to a <strong>single fixed linear combination</strong>, with the full modeled signal multiplied by the calibration factors. Shape ratios, external calibration or additional observables need separate tests. If calibration is known exactly there is no uncertain direction to remove. For arbitrarily small positive widths the exact constraint is still just as restrictive.</p>
+<h2 id="a-finite-penalty-and-checks">A finite penalty and checks</h2>
+<p>For covariance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mi>L</mi><msup><mi>L</mi><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">C=LL^T</annotation></semantics></math> we whiten by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">L^{-1}</annotation></semantics></math> and project away the selected nuisance columns, following the approach in entry 37. See <a href="https://arxiv.org/abs/1903.01473">Alsing &amp; Wandelt</a> for related work on reducing sensitivity to nuisance parameters. The residual length is the largest attainable gap at unit noise. We normalize template columns before using a relative singular value cutoff of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>7</mn></mrow></msup><annotation encoding="application/x-tex">10^{-7}</annotation></semantics></math>. The joint matrix had rank 32 and left a length below <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>14</mn></mrow></msup></mrow><annotation encoding="application/x-tex">2\times10^{-14}</annotation></semantics></math> on both grids. Normalizing that numerical remainder would give meaningless weights.</p>
+<p>The finite alternative keeps the original 24 constraints and minimizes variance at fixed response using</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mo>*</mo></msub><mo>=</mo><mi>C</mi><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mi>Λ</mi></msub><msubsup><mi>D</mi><mi>Λ</mi><mi>T</mi></msubsup><mo>+</mo><msub><mi>D</mi><mi>c</mi></msub><msubsup><mi>D</mi><mi>c</mi><mi>T</mi></msubsup><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>2</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+C_* = C + (D_\Lambda D_\Lambda^T + D_c D_c^T)/2.
+</annotation></semantics></math></span></p>
+<p>This equally weights the two models' individual calibration variances for design. The uncertainty in their difference uses the shared derivatives from entry 39 instead. With the penalty included in the noise, the optimized gap rises only from 1.0750 to 1.0757 compared with the original weights. As the widths approach zero, this design returns continuously to the original filter.</p>
+<p>The code checks finite differences, the derivative identity, the original weights and their shear responses. Rebuilding from 360 rather than 720 lens slices with half the wavenumber panels moved every surviving gap by less than 0.00078, below 0.01. Noise correlations between grid versions exceeded 0.993. These checks cannot validate nonlinear growth for the scalar.</p>
+<p><strong>Next test.</strong> Stop pursuing exact joint rejection with linear weights. Forecast a shape comparison using ratios of angular bins within a source pair, where the same shear factor cancels. Check denominator noise and sign changes before interpreting ratios, and compare with a likelihood that profiles one amplitude per pair. Reserve any new scoring for untouched data.</p>
+<p>The clock is a physical scalar in spatially flat gravity. A homogeneous lapse relabels time, and Minkowski vacuum has no lensing structures. This forecast measures neither elapsed proper time nor clock differences between voids and galaxies.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="39-calibration.html">← Experiment 39</a><a href="41-shape.html">Experiment 41 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

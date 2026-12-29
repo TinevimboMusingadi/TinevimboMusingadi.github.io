@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does a shorter sound horizon explain the tracker’s remaining ripples? · Dimensional Dynamics</title><meta name="description" content="On 131 scales the predicted ruler shift reduces the tracker’s worst mismatch from 0.678% to 0.398% with running. With constant tilt it increases from 1.000% to 1.066%.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="21">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>19 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 21</b><span>Simulations</span></div><h1>Does a shorter sound horizon explain the tracker’s remaining ripples?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#why-move-the-ruler">Why move the ruler?</a><a href="#how-well-did-the-predictions-hold">How well did the predictions hold?</a><a href="#calculation-and-checks">Calculation and checks</a></aside><article><p><strong>Matching the rulers narrows the gap if the initial spectrum can bend.</strong> <a href="20-dense-shape.html">Entry 20</a> found alternating peaks and dips when comparing the radiation tracker with standard cosmology (ΛCDM). Accounting for the shorter distance travelled by sound in the tracker brings the largest power mismatch on 131 scales down from <strong>0.678% to 0.398%</strong> when the initial spectral slope can vary with scale. Holding that slope constant changes the answer from <strong>1.000% to 1.066%</strong>. The ruler adjustment alone makes the fit worse.</p>
+<p><img alt="With running, both curves dip below 0.5 percent near the predicted shifts. The tracker still shows alternating differences after moving the ruler." src="assets/ruler.png"/></p>
+<p><em>Left, the largest difference after refitting the initial spectrum on 67 scales. Circles mark the predictions from sound propagation. The dotted line marks our 0.5% tolerance. Right, signed tracker differences after refitting on 131 scales. Both panels allow running, the change of slope with log wave number.</em></p>
+<h2 id="why-move-the-ruler">Why move the ruler?</h2>
+<p>Before neutral atoms formed, light and ordinary matter supported sound waves. Those waves left a characteristic spacing in the distribution of matter (<a href="https://arxiv.org/abs/astro-ph/9709112">Eisenstein &amp; Hu</a>). A faster early expansion gives sound less time to travel. In the <a href="18-plasma.html">two fixed histories</a>, the scalar field's early share of the energy approaches zero for the dust-like clock and 2.90% for the tracker.</p>
+<p>We used <a href="https://github.com/lesgourg/class_public/blob/5668031a8021bdc399e380ecf58f7a8e37a2a5e4/source/thermodynamics.c#L3881-L3923">CLASS at baryon drag</a> to calculate the comoving sound horizon <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>d</mi></msub><mo>=</mo><msubsup><mo>∫</mo><msub><mi>z</mi><mi>d</mi></msub><mi>∞</mi></msubsup><msub><mi>c</mi><mi>s</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>z</mi><mi>/</mi><mi>H</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_d=\int_{z_d}^{\infty} c_s(z)\,dz/H(z)</annotation></semantics></math>, where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>s</mi></msub><annotation encoding="application/x-tex">c_s</annotation></semantics></math> is the sound speed of the photon and baryon mixture. The drag optical depth reaches unity at redshift <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mi>d</mi></msub><annotation encoding="application/x-tex">z_d</annotation></semantics></math>.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>History</th>
+<th style="text-align: right;">Drag redshift</th>
+<th style="text-align: right;">Sound horizon (Mpc)</th>
+<th style="text-align: right;">Predicted change in reference wave number</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ΛCDM</td>
+<td style="text-align: right;">1062.673</td>
+<td style="text-align: right;">147.202</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Dust-like clock</td>
+<td style="text-align: right;">1062.780</td>
+<td style="text-align: right;">146.808</td>
+<td style="text-align: right;">−0.267%</td>
+</tr>
+<tr class="odd">
+<td>Tracker</td>
+<td style="text-align: right;">1062.857</td>
+<td style="text-align: right;">145.716</td>
+<td style="text-align: right;">−1.009%</td>
+</tr>
+</tbody>
+</table></div>
+<p>To match the acoustic phase at wave number <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>, evaluate ΛCDM at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">\beta k</annotation></semantics></math> so that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mi>k</mi><msub><mi>r</mi><mrow><mi>d</mi><mo>,</mo><mi>Λ</mi></mrow></msub><mo>=</mo><mi>k</mi><msub><mi>r</mi><mrow><mi>d</mi><mo>,</mo><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">k</mi></mrow></mrow></msub></mrow><annotation encoding="application/x-tex">\beta k r_{d,\Lambda}=k r_{d,\mathrm{clock}}</annotation></semantics></math>. This fixes the sign and size of the shift before fitting. It moves the <strong>whole spectrum</strong>, including the broad shape. We cannot attribute all the improvement to acoustic oscillations. Galaxy surveys such as <a href="https://arxiv.org/abs/1312.4877">BOSS</a> and <a href="https://arxiv.org/abs/2404.03000">DESI</a> also depend on distances and the conversion from redshift and angle. Our <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> is a template comparison at fixed coordinates.</p>
+<h2 id="how-well-did-the-predictions-hold">How well did the predictions hold?</h2>
+<p>Each cell gives the smallest achievable maximum absolute fractional power mismatch on <strong>67 / 131 scales</strong>, in percent. Each fit can change the initial amplitude and slope. The last two rows also allow running.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>History and spectrum</th>
+<th style="text-align: right;">Original ruler</th>
+<th style="text-align: right;">Predicted shift</th>
+<th style="text-align: right;">Best shift within ±3%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dust-like, constant slope</td>
+<td style="text-align: right;">0.910 / 0.910</td>
+<td style="text-align: right;">0.933 / 0.933</td>
+<td style="text-align: right;">0.905 / 0.906</td>
+</tr>
+<tr class="even">
+<td>Tracker, constant slope</td>
+<td style="text-align: right;">1.000 / 1.000</td>
+<td style="text-align: right;">1.066 / 1.066</td>
+<td style="text-align: right;">0.995 / 0.995</td>
+</tr>
+<tr class="odd">
+<td>Dust-like, running</td>
+<td style="text-align: right;">0.276 / 0.276</td>
+<td style="text-align: right;">0.255 / 0.256</td>
+<td style="text-align: right;">0.253 / 0.254</td>
+</tr>
+<tr class="even">
+<td>Tracker, running</td>
+<td style="text-align: right;">0.657 / 0.678</td>
+<td style="text-align: right;">0.397 / 0.398</td>
+<td style="text-align: right;">0.362 / 0.364</td>
+</tr>
+</tbody>
+</table></div>
+<p>With running, the predicted shift brought the tracker below the planned 0.5% tolerance. Freeing the shift helped the tracker more than the dust-like clock, as predicted. On 131 scales the best shifts were −0.642% and −0.228% respectively. The tracker with the predicted shift required an effective tilt difference of +0.03761 and running difference of −0.01413. We imposed no microwave background constraints.</p>
+<p><strong>A consequence for the earlier test.</strong> Reusing the exact four weights selected in <a href="20-dense-shape.html">entry 20</a>, the tracker's log power contrast falls from +0.006573 to +0.000850 with the predicted shift. The weights cancel running but remain sensitive to the ruler. This follow-up was exploratory.</p>
+<h2 id="calculation-and-checks">Calculation and checks</h2>
+<p>We kept spatially flat general relativity, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">H_0=68</annotation></semantics></math> km/s/Mpc and the entry 18 plasma settings. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> be today's dimensionless linear cold matter plus baryon contrast per unit initial curvature in the cold matter frame. Use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>≤</mo><mi>c</mi><mi>k</mi><mi>/</mi><msub><mi>H</mi><mn>0</mn></msub><mo>≤</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">30\le ck/H_0\le600</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mo>ln</mo><mrow><mo form="prefix" stretchy="true">[</mo><mi>k</mi><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.05</mn><mspace width="0.167em"></mspace><msup><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">x=\ln[k/(0.05\,\mathrm{Mpc}^{-1})]</annotation></semantics></math>. The dimensionless log power ratio is</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mo>ln</mo><mrow><mo form="prefix" stretchy="true">|</mo><mfrac><mrow><msub><mi>D</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">k</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><msub><mi>D</mi><mi>Λ</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>β</mi><mi>k</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mfrac><mo form="postfix" stretchy="true">|</mo></mrow><mo>+</mo><mo>ln</mo><mi>C</mi><mo>+</mo><mi>Δ</mi><msub><mi>n</mi><mi>s</mi></msub><mi>x</mi><mo>+</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mi>Δ</mi><msub><mi>α</mi><mi>s</mi></msub><msup><mi>x</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+r(k)=2\ln\left|\frac{D_{\mathrm{clock}}(k)}{D_\Lambda(\beta k)}\right|
++\ln C+\Delta n_s x+\tfrac12\Delta\alpha_s x^2 .
+</annotation></semantics></math></span></p>
+<p>The smooth terms absorb constant volume and pivot changes. We allow <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">C&gt;0</annotation></semantics></math>, real <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>n</mi><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">\Delta n_s</annotation></semantics></math> and either zero or real <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>α</mi><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">\Delta\alpha_s</annotation></semantics></math>. Setting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta=1</annotation></semantics></math> recovers entry 20. A pure power law for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>Λ</mi></msub><annotation encoding="application/x-tex">D_\Lambda</annotation></semantics></math> would make any shift indistinguishable from changing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>.</p>
+<ul>
+<li>At fixed shift the linear program minimizes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mo>max</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>r</mi><mo form="postfix" stretchy="true">|</mo></mrow></mrow><annotation encoding="application/x-tex">E=\max|r|</annotation></semantics></math>. Balancing the intercept gives a fractional error of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>tanh</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\tanh E</annotation></semantics></math>. The search samples 241 shifts from 0.97 to 1.03 and refines every interior local minimum. It includes both endpoints and the physical prediction.</li>
+<li>For the free shifts we interpolate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>D</mi><mi>Λ</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow></mrow><annotation encoding="application/x-tex">\ln|D_\Lambda|</annotation></semantics></math> against <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">\ln k</annotation></semantics></math> with a cubic spline over 269 nodes, including 138 new points. We bound the search error using the polynomial-cancelling contrasts of adjacent fits. Each contrast bounds the optimal log error from below at any shift. Across a step <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\ln\beta</annotation></semantics></math>, subtracting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>max</mo><mrow><mo form="prefix" stretchy="true">|</mo><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">e</mi></mrow><mi>″</mi><mo form="postfix" stretchy="true">|</mo></mrow></mrow><annotation encoding="application/x-tex">h^2\max|\mathrm{spline}''|</annotation></semantics></math> from each endpoint tangent covers its Taylor remainder. The largest gap to the resulting lower bound was under 0.00010 percentage points for the interpolated spectra.</li>
+<li>We used direct solver values for both predicted shifts, excluded them from the spline and found interpolation errors below 0.000013% in power. At both best 131-point shifts with running, stock CLASS agreed with the interpolated reference within 0.000025%. A synthetic shift of 1.0123 was recovered as 1.012299.</li>
+<li>Freezing the 67-point fits with running and the predicted shift gave worst errors of 0.257% and 0.400% on the 64 known midpoints for dust and tracker. Refitting all 131 changed any table result by at most 0.0206 percentage points. Neither numerical flag in the plan fired.</li>
+</ul>
+<p>These are deterministic theory comparisons. The grids and fits overlap, the midpoints were already known and the tolerance has no statistical significance. No sky data or simulated skies entered. Unsampled extrema and common solver errors remain possible. Stock CLASS checked only the reference. A uniform change of time coordinate cannot shift this ruler. Spatial flatness allows an expanding universe with physical scalar stress. Empty Minkowski spacetime supplies no matter spectrum here. We measured no difference between regional clocks.</p>
+<p><strong>Next test.</strong> Use each predicted <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><msub><mi>r</mi><mi>d</mi></msub></mrow><annotation encoding="application/x-tex">H_0r_d</annotation></semantics></math> in the existing correlated acoustic distance likelihood. Compare with the earlier fit that allowed a free ruler normalization. Keep track of prior use of these data before interpreting any loss of fit.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="20-dense-shape.html">← Experiment 20</a><a href="22-absolute-bao.html">Experiment 22 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

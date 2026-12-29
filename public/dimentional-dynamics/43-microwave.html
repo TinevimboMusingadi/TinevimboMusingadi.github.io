@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Would the clock bend microwave light less? · Dimensional Dynamics</title><meta name="description" content="The clock predicts 10.5–14.6% less lensing power. The three highest Planck bands failed the small-scale test. We kept measured band powers unopened.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="43">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>28 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 43</b><span>Forecasts</span></div><h1>Would the clock bend microwave light less?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#what-we-tested">What we tested</a><a href="#from-potential-to-forecast">From potential to forecast</a><a href="#failures-and-independent-checks">Failures and independent checks</a></aside><article><p><strong>The rolling clock predicts 10.5% less lensing power in the first Planck band and 14.6% less in the last.</strong> That is a potentially measurable difference. The three highest bands also failed our test of sensitivity to small structures. We have no reliable verdict on which model the sky favors from this forecast.</p>
+<p><img alt="All nine clock predictions are lower. Doubling high-wavenumber power moves both predictions by over 5% in the last three bands." src="assets/pp43.png"/></p>
+<h2 id="what-we-tested">What we tested</h2>
+<p><a href="41-shape.html">Galaxy shapes</a> suggested that most of the difference between the models lies in amplitude. The cosmic microwave background supplies a more distant light source. Intervening gravity distorts its pattern, letting us predict a second measure of amplitude without galaxy shear calibration.</p>
+<p>We froze <a href="33-refit.html">entry 33's temperature fits</a> for spatially flat ΛCDM and the rolling scalar at 1.10 times the minimum smooth share. Both use baryons, cold dark matter, massless radiation and linear perturbations. The scalar contributes physical stress. Relabeling time with a homogeneous lapse cannot produce this effect. Minkowski vacuum has no such lensing structures. This test does not compare the elapsed proper times of observers in voids and galaxies.</p>
+<p><strong>Forecast only.</strong> We used the <a href="https://github.com/CobayaSampler/planck_supp_data_and_covmats/tree/621f4c5db33b08f4d28527e3459a922476f49618/lensing/2018">Planck 2018 minimum-variance release</a> with the primary CMB spectra marginalized. We read its window functions, response corrections and covariance. The published aggregate amplitude was known. We kept the nine measured band powers unopened and generated no mock skies.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Lensing multipoles</th>
+<th style="text-align: right;">ΛCDM</th>
+<th style="text-align: right;">Clock</th>
+<th style="text-align: right;">Survey SD</th>
+<th style="text-align: right;">Clock change</th>
+<th style="text-align: right;">Doubling test ΛCDM</th>
+<th style="text-align: right;">Doubling test clock</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>8–40</td>
+<td style="text-align: right;">13.730</td>
+<td style="text-align: right;">12.290</td>
+<td style="text-align: right;">1.337</td>
+<td style="text-align: right;">−10.49%</td>
+<td style="text-align: right;">0.30%</td>
+<td style="text-align: right;">0.30%</td>
+</tr>
+<tr class="even">
+<td>41–84</td>
+<td style="text-align: right;">12.494</td>
+<td style="text-align: right;">11.111</td>
+<td style="text-align: right;">0.702</td>
+<td style="text-align: right;">−11.07%</td>
+<td style="text-align: right;">0.38%</td>
+<td style="text-align: right;">0.37%</td>
+</tr>
+<tr class="odd">
+<td>85–129</td>
+<td style="text-align: right;">9.665</td>
+<td style="text-align: right;">8.551</td>
+<td style="text-align: right;">0.516</td>
+<td style="text-align: right;">−11.53%</td>
+<td style="text-align: right;">0.77%</td>
+<td style="text-align: right;">0.75%</td>
+</tr>
+<tr class="even">
+<td>130–174</td>
+<td style="text-align: right;">7.367</td>
+<td style="text-align: right;">6.490</td>
+<td style="text-align: right;">0.466</td>
+<td style="text-align: right;">−11.90%</td>
+<td style="text-align: right;">1.42%</td>
+<td style="text-align: right;">1.39%</td>
+</tr>
+<tr class="odd">
+<td>175–219</td>
+<td style="text-align: right;">5.752</td>
+<td style="text-align: right;">5.048</td>
+<td style="text-align: right;">0.460</td>
+<td style="text-align: right;">−12.24%</td>
+<td style="text-align: right;">2.41%</td>
+<td style="text-align: right;">2.38%</td>
+</tr>
+<tr class="even">
+<td>220–264</td>
+<td style="text-align: right;">4.610</td>
+<td style="text-align: right;">4.024</td>
+<td style="text-align: right;">0.490</td>
+<td style="text-align: right;">−12.72%</td>
+<td style="text-align: right;">3.88%</td>
+<td style="text-align: right;">3.85%</td>
+</tr>
+<tr class="odd">
+<td>265–309</td>
+<td style="text-align: right;">3.774</td>
+<td style="text-align: right;">3.267</td>
+<td style="text-align: right;">0.442</td>
+<td style="text-align: right;">−13.44%</td>
+<td style="text-align: right;"><strong>5.84%</strong></td>
+<td style="text-align: right;"><strong>5.86%</strong></td>
+</tr>
+<tr class="even">
+<td>310–354</td>
+<td style="text-align: right;">3.144</td>
+<td style="text-align: right;">2.698</td>
+<td style="text-align: right;">0.468</td>
+<td style="text-align: right;">−14.19%</td>
+<td style="text-align: right;"><strong>8.06%</strong></td>
+<td style="text-align: right;"><strong>8.16%</strong></td>
+</tr>
+<tr class="odd">
+<td>355–400</td>
+<td style="text-align: right;">2.655</td>
+<td style="text-align: right;">2.268</td>
+<td style="text-align: right;">0.450</td>
+<td style="text-align: right;">−14.56%</td>
+<td style="text-align: right;"><strong>10.31%</strong></td>
+<td style="text-align: right;"><strong>10.49%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The first three numeric columns give dimensionless corrected powers and marginal survey standard deviations in units of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup><annotation encoding="application/x-tex">10^{-8}</annotation></semantics></math>. We predicted lower clock power in the first band and less than 5% movement everywhere under the doubling test. Only the first prediction held. We kept all nine bands.</p>
+<h2 id="from-potential-to-forecast">From potential to forecast</h2>
+<p>For multipole <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>, put <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">q=L(L+1)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>L</mi></msub><mo>=</mo><msup><mi>q</mi><mn>2</mn></msup><msubsup><mi>C</mi><mi>L</mi><mrow><mi>ϕ</mi><mi>ϕ</mi></mrow></msubsup><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>π</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P_L=q^2 C_L^{\phi\phi}/(2\pi)</annotation></semantics></math>, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> the lensing potential. From <a href="42-geometry.html">entry 42</a>, multiply CLASS native phiphi by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> once. Following <a href="https://arxiv.org/abs/1807.06210">Planck VIII, Eqs. 29–35</a> and the <a href="https://github.com/CobayaSampler/cobaya/blob/b76b6fed2a6c8c5594c6f92d5058bef10079746a/cobaya/likelihoods/base_classes/cmblikes.py">Cobaya implementation</a>, use</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>W</mi><mo>+</mo><mi>R</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>P</mi><mo>−</mo><mi>f</mi><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>D</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>b</mi><mi>c</mi></msub><mo>−</mo><msub><mi>b</mi><mi>Λ</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup><msup><mi>Σ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>b</mi><mi>c</mi></msub><mo>−</mo><msub><mi>b</mi><mi>Λ</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+b=(W+R)P-f,\qquad
+D^2=(b_c-b_\Lambda)^T\Sigma^{-1}(b_c-b_\Lambda).
+</annotation></semantics></math></span></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math> bins the spectrum without renormalizing the released weights. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> is the linear response to the potential spectrum and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> the supplied fiducial correction. Our first loader incorrectly expected a dense response. The release specifies only 37 multipoles from 2 through 2500. We assign each coefficient at its listed index and leave other entries zero. The constant offset cancels in the difference. Identical predictions give <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>.</p>
+<p>The single full-covariance distance is <strong>4.263 survey standard deviations</strong>. Omitting the corrections gives 4.101. This measures separation of fixed theoretical means. It cannot establish a detection or exclusion. It omits parameter uncertainty and theoretical error. The marginalized likelihood uses primary CMB information and the microwave temperature fits already use Planck. We have not estimated their cross covariance and do not add this distance to earlier fit scores.</p>
+<p>To test small scales we doubled the contribution to the potential auto spectrum for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0.2</mn><mspace width="0.167em"></mspace><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">k&gt;0.2\,h/\mathrm{Mpc}</annotation></semantics></math> in both the standard and Limber integration paths, using each model's <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><msub><mi>H</mi><mn>0</mn></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>100</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">s</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><msup><mi mathvariant="normal">c</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">h=H_0/(100\,\mathrm{km\,s^{-1}\,Mpc^{-1}})</annotation></semantics></math>. We recomputed the response as well as the ordinary bands. For example, the ΛCDM shift for 265–309 rises from 4.14% with the ordinary window alone to 5.84% including the response. The perturbation tests sensitivity. Actual nonlinear evolution varies with time and scale.</p>
+<h2 id="failures-and-independent-checks">Failures and independent checks</h2>
+<p>A trial requesting only lCl showed a jump near the Limber switch, a 17% first-band grid discrepancy for ΛCDM and negative corrected high bands. We discarded it. <a href="https://github.com/lesgourg/class_public/blob/5668031a8021bdc399e380ecf58f7a8e37a2a5e4/source/perturbations.c">CLASS source sampling</a> depends on whether temperature or polarization sources are requested. Restoring both as in the original fits resolved the discrepancy. We request the potential directly and skip remapping the primary spectra.</p>
+<ul>
+<li>Native and CAMB-format output from separate CLASS builds agreed within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>13</mn></mrow></msup></mrow><annotation encoding="application/x-tex">8\times10^{-13}</annotation></semantics></math> fractionally. This checks units.</li>
+<li>Finer sampling, moving the Limber switch from 10 to 30 and doubling the Limber wavenumber ceiling changed corrected bands by at most 0.53% and the distance by 0.0021. Doubling-test shifts changed by at most 0.11 percentage points.</li>
+<li>An independent <a href="https://arxiv.org/abs/astro-ph/9911177">CAMB</a> linear ΛCDM run agreed within 0.43% in all corrected bands. The scalar still has only the modified CLASS calculation. No numerical warning fired.</li>
+</ul>
+<p><strong>Next test.</strong> Before scoring the reconstruction, propagate a calibrated nonlinear ΛCDM spectrum and a physically justified range of scalar responses through these same nine windows. Quantify the projection of each change along the model difference. The failed bands prevent treating this linear forecast as a clean full-range comparison. Avoid selecting a subset based on its eventual score.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="42-geometry.html">← Experiment 42</a><a href="44-clustering.html">Experiment 44 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

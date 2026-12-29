@@ -93,9 +93,9 @@ export const projects: Project[] = [
   {
     slug: 'dimensional-dynamics',
     title: 'Dimensional Dynamics: does time stretch space?',
-    novelty: 'A physics side quest: could the passage of time itself drive the expansion of empty space? Tested in six experiments against data.',
+    novelty: 'A physics side quest: could the passage of time itself drive the expansion of empty space? Explore 45 journal entries.',
     summary:
-      'Six interactive experiments: equal ticks and equal stretches, how matter and empty space combine, whether the effect builds up with age, noise and stability, a density-dependent clock as a dark-energy alternative, and density response.',
+      'Six interactive models introduce the question. Follow the research through cosmic voids, galaxy growth and microwave lensing, including tests that failed.',
     themes: ['physics'],
     kind: 'research',
     sketch: 'orbit',

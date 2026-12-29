@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 448" font-family="sans-serif" font-size="16" fill="#192f47">
+<title>Peak field response rises near the rolling floor</title>
+<rect width="950" height="448" fill="white"/>
+<text x="35" y="33" font-size="21" font-weight="bold">Peak field response per unit disturbance</text>
+<text x="35" y="58" fill="#50627a">Largest over seven wavelengths, from the starting redshift to today</text>
+<path d="M94 346 H784" stroke="#dce4ea" stroke-dasharray="none"/>
+<text x="78" y="351" text-anchor="end">1×</text>
+<path d="M94 304.4578605983706 H784" stroke="#dce4ea" stroke-dasharray="none"/>
+<text x="78" y="309.4578605983706" text-anchor="end">2×</text>
+<path d="M94 249.5421394016294 H784" stroke="#dce4ea" stroke-dasharray="none"/>
+<text x="78" y="254.5421394016294" text-anchor="end">5×</text>
+<path d="M94 208 H784" stroke="#984824" stroke-dasharray="6 4"/>
+<text x="78" y="213" text-anchor="end">10×</text>
+<path d="M94 166.4578605983706 H784" stroke="#dce4ea" stroke-dasharray="none"/>
+<text x="78" y="171.4578605983706" text-anchor="end">20×</text>
+<path d="M94 111.54213940162941 H784" stroke="#dce4ea" stroke-dasharray="none"/>
+<text x="78" y="116.54213940162941" text-anchor="end">50×</text>
+<text x="796" y="213" fill="#984824">10× warning</text>
+<text x="94" y="377" text-anchor="middle">100%</text>
+<text x="324" y="377" text-anchor="middle">10%</text>
+<text x="554" y="377" text-anchor="middle">1%</text>
+<text x="784" y="377" text-anchor="middle">0.1%</text>
+<polyline points="94,346 163.2368990027157,346 232.47379800543135,343.8500781717137 323.9999999999999,309.24836489676557 393.2368990027156,285.3144855742938 484.7631009972842,255.7267048480503 553.9999999999999,234.237476250202 784.000000000011,164.77917731755576" stroke="#465993" stroke-width="3" fill="none"/>
+<rect x="89" y="341" width="10" height="10" fill="#465993"/>
+<rect x="158.2368990027157" y="341" width="10" height="10" fill="#465993"/>
+<rect x="227.47379800543135" y="338.8500781717137" width="10" height="10" fill="#465993"/>
+<rect x="318.9999999999999" y="304.24836489676557" width="10" height="10" fill="#465993"/>
+<rect x="388.2368990027156" y="280.3144855742938" width="10" height="10" fill="#465993"/>
+<rect x="479.7631009972842" y="250.7267048480503" width="10" height="10" fill="#465993"/>
+<rect x="548.9999999999999" y="229.237476250202" width="10" height="10" fill="#465993"/>
+<rect x="779.000000000011" y="159.77917731755576" width="10" height="10" fill="#465993"/>
+<text x="796" y="169.77917731755576" fill="#465993">Start at z = 4</text>
+<polyline points="94,341.30092053960084 163.2368990027157,312.8910631120708 232.47379800543135,284.68911914035016 323.9999999999999,249.68781476360562 393.2368990027156,225.22952878876242 484.7631009972842,194.9493457926773 553.9999999999999,173.04517685675938 784.000000000011,102.85387762442798" stroke="#00766a" stroke-width="3" fill="none"/>
+<circle cx="94" cy="341.30092053960084" r="5" fill="#00766a"/>
+<circle cx="163.2368990027157" cy="312.8910631120708" r="5" fill="#00766a"/>
+<circle cx="232.47379800543135" cy="284.68911914035016" r="5" fill="#00766a"/>
+<circle cx="323.9999999999999" cy="249.68781476360562" r="5" fill="#00766a"/>
+<circle cx="393.2368990027156" cy="225.22952878876242" r="5" fill="#00766a"/>
+<circle cx="484.7631009972842" cy="194.9493457926773" r="5" fill="#00766a"/>
+<circle cx="553.9999999999999" cy="173.04517685675938" r="5" fill="#00766a"/>
+<circle cx="784.000000000011" cy="102.85387762442798" r="5" fill="#00766a"/>
+<text x="796" y="107.85387762442798" fill="#00766a">Start at z = 2.33</text>
+<text x="439" y="419" font-size="18" text-anchor="middle">Smooth share above its minimum, moving closer to a stall →</text>
+</svg>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can measured galaxy shapes distinguish the clock from ΛCDM? · Dimensional Dynamics</title><meta name="description" content="DES was closer to ΛCDM on the fixed statistic. Calibration and clustering checks exceeded tolerance before scoring, leaving the result inconclusive.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="37">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>26 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 37</b><span>Observations</span></div><h1>Can measured galaxy shapes distinguish the clock from ΛCDM?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#what-changed-since-the-forecast">What changed since the forecast?</a><a href="#observations">Observations</a><a href="#what-the-filter-removed">What the filter removed</a><a href="#where-the-test-failed">Where the test failed</a><a href="#how-to-check-the-calculation">How to check the calculation</a></aside><article><p><strong>The measured value was closer to ΛCDM. Our test failed its reliability check before we read that value.</strong> We combined 227 Dark Energy Survey Year 1 correlations into one number. In units of the survey noise, DES gave <strong>−0.61 ± 1.00</strong>, compared with 0 for ΛCDM and +1.12 for the clock that best fit the microwave sky. Uncertainty about how matter clumps can move the prediction by enough to change the interpretation.</p>
+<p><img alt="Left, the observed DES statistic and two fixed predictions. Right, changes from the modeling checks compared with a tolerance of 0.25 survey errors." src="assets/shear37.png"/></p>
+<p>The zero is a reference point chosen for this calculation. A negative number means the measurement fell on the opposite side of ΛCDM from the clock. It does not mean that lensing power is negative.</p>
+<h2 id="what-changed-since-the-forecast">What changed since the forecast?</h2>
+<p><a href="36-weyl.html">Entry 36</a> predicted 14.2% less power for the 1.10 clock at one angular multipole for distant sources. DES measures pairs of galaxy shapes at different angular separations. Each measurement mixes structures of many sizes and distances. We needed to see how much of the predicted difference survived this mixing and how much could be mimicked by uncertain physics.</p>
+<p>We fixed the <a href="33-refit.html">five microwave solutions</a>. The numbers on the clocks are multiples of the minimum smooth field share that allows continued rolling. Less smooth energy allows more matter to clump. We selected 1.10 versus ΛCDM before looking at the shear values. We expected the minus correlation to be more sensitive to small structures and the filtered predictions to be less than two survey errors apart.</p>
+<h3 id="observations">Observations</h3>
+<p>We used the <a href="https://github.com/CobayaSampler/des_data/tree/d85645dced20ca75b559d47db3da2e112846df9a">pinned DES Year 1 release in CosmoMC format</a>. The two correlations sum or subtract products of the tangential and cross components of galaxy shapes. Following <a href="https://arxiv.org/abs/1708.01538">Troxel et al., sections IV–VII and Fig. 6</a>, we retained 167 plus and 60 minus values across ten source pairs. We took their full covariance submatrix before inversion. The score uses the released calibration of the measurements as supplied and a fixed covariance.</p>
+<p>The release provides average angles. We approximated each of the 20 logarithmic bins from 2.5 to 250 arcminutes with uniform pair density per unit area. The actual catalog pair weights vary with the mask. We separately evaluated the release angles. We used the survey geometry, covariance, cuts and row identifiers during design. We saved the weights and flags locally before evaluating the shear values. No measured bin was removed in response to the result.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Frozen solution</th>
+<th style="text-align: right;">Predicted statistic</th>
+<th style="text-align: right;">DES minus prediction</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ΛCDM</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">−0.61</td>
+</tr>
+<tr class="even">
+<td>1.10 clock</td>
+<td style="text-align: right;">1.12</td>
+<td style="text-align: right;">−1.73</td>
+</tr>
+<tr class="odd">
+<td>1.25 clock</td>
+<td style="text-align: right;">1.24</td>
+<td style="text-align: right;">−1.85</td>
+</tr>
+<tr class="even">
+<td>1.50 clock</td>
+<td style="text-align: right;">1.45</td>
+<td style="text-align: right;">−2.05</td>
+</tr>
+<tr class="odd">
+<td>2.00 clock (original)</td>
+<td style="text-align: right;">1.83</td>
+<td style="text-align: right;">−2.44</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the first two rows defined the filter. The other rows show where the alternatives land on that same axis. All rows use one observation. The survey error omits model and parameter uncertainty. None of the residuals is a calibrated exclusion significance. We generated no mock skies.</p>
+<h2 id="what-the-filter-removed">What the filter removed</h2>
+<p>We first doubled the linear matter power above <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.2</mn><mspace width="0.167em"></mspace><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">k=0.2\,h/\mathrm{Mpc}</annotation></semantics></math> in the calculation. Before filtering, the median absolute shift in units of each measurement's error was 0.28 for plus and 0.65 for minus under ΛCDM. For 1.10 the shifts were 0.24 and 0.57. Minus was more exposed in all five models, as expected.</p>
+<p>We then removed the ability of 24 specified changes to influence the model comparison. For each primary model we used ten changes to matter power and two contributions from intrinsic galaxy alignments. These are patterns across the 227 measurements. We retained the part of the predicted difference perpendicular to all of these patterns after accounting for correlated noise.</p>
+<p>The raw distance between the two linear predictions was 2.46 survey errors. This is an optimistic forecast because linear theory misses nonlinear clustering. Filtering reduced the distance to <strong>1.12</strong>, retaining 21% of its squared value. The filter rejected the patterns it was built to remove. It remained exposed to smooth changes within bands and to intermediate scales.</p>
+<h3 id="where-the-test-failed">Where the test failed</h3>
+<p>The plan made this a diagnostic if any primary prediction moved by more than 0.25 survey errors. The table reports the largest absolute shift for each check. The changes are stress tests, not probabilities or independent errors to add in quadrature.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Modeling change</th>
+<th style="text-align: right;">ΛCDM</th>
+<th style="text-align: right;">1.10 clock</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Double power above 0.2</td>
+<td style="text-align: right;">&lt;0.001</td>
+<td style="text-align: right;">&lt;0.001</td>
+</tr>
+<tr class="even">
+<td>Double power from 0.1 to 0.2</td>
+<td style="text-align: right;"><strong>1.800</strong></td>
+<td style="text-align: right;"><strong>1.580</strong></td>
+</tr>
+<tr class="odd">
+<td>Smooth increase in power</td>
+<td style="text-align: right;"><strong>0.392</strong></td>
+<td style="text-align: right;"><strong>0.341</strong></td>
+</tr>
+<tr class="even">
+<td>Smooth increase with alignments</td>
+<td style="text-align: right;"><strong>0.407</strong></td>
+<td style="text-align: right;"><strong>0.354</strong></td>
+</tr>
+<tr class="odd">
+<td>Shift all shear calibrations by ±2.3%</td>
+<td style="text-align: right;"><strong>0.369</strong></td>
+<td style="text-align: right;"><strong>0.317</strong></td>
+</tr>
+<tr class="even">
+<td>Shift all source distributions by one width</td>
+<td style="text-align: right;">0.192</td>
+<td style="text-align: right;">0.166</td>
+</tr>
+<tr class="odd">
+<td>Evaluate at the reported mean angles</td>
+<td style="text-align: right;">0.004</td>
+<td style="text-align: right;">0.003</td>
+</tr>
+</tbody>
+</table></div>
+<p>Doubling the intermediate band is deliberately severe. Even setting that check aside, the smooth change and calibration each failed. For example, under ΛCDM increasing the shear calibration moved the predicted statistic from 0 to −0.37. That is a substantial fraction of the observed −0.61. This explains why we cannot use the ranking to settle the hypothesis.</p>
+<h2 id="how-to-check-the-calculation">How to check the calculation</h2>
+<p>Use the <a href="35-lensing.html">linear spectra and distances from entry 35</a>. In flat-sky Limber theory set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ℓ</mo><mo>=</mo><mi>k</mi><mi>χ</mi></mrow><annotation encoding="application/x-tex">\ell=k\chi</annotation></semantics></math>. Changing variables in the projection gives</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>ξ</mi><mrow><mi>±</mi><mo>,</mo><mi>b</mi></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msubsup><mo>=</mo><mo>∫</mo><mi>d</mi><mi>χ</mi><mspace width="0.167em"></mspace><msub><mi>Q</mi><mi>i</mi></msub><msub><mi>Q</mi><mi>j</mi></msub><mo>∫</mo><mfrac><mrow><mi>k</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>k</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><msub><mi>P</mi><mi>m</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo>,</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mspace width="0.167em"></mspace><msub><mover><mi>J</mi><mo accent="true">¯</mo></mover><mrow><mn>0</mn><mo>,</mo><mn>4</mn></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mi>χ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><msub><mover><mi>J</mi><mo accent="true">¯</mo></mover><mi>n</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mrow><mn>2</mn><msubsup><mo>∫</mo><msub><mi>θ</mi><mi>l</mi></msub><msub><mi>θ</mi><mi>h</mi></msub></msubsup><mi>θ</mi><msub><mi>J</mi><mi>n</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>u</mi><mi>θ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>θ</mi></mrow><mrow><msubsup><mi>θ</mi><mi>h</mi><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>θ</mi><mi>l</mi><mn>2</mn></msubsup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\xi^{ij}_{\pm,b}=\int d\chi\,Q_i Q_j
+\int \frac{k\,dk}{2\pi}P_m(k,z)\,\overline J_{0,4}(k\chi),
+\quad
+\overline J_n(u)=\frac{2\int_{\theta_l}^{\theta_h}\theta J_n(u\theta)\,d\theta}
+{\theta_h^2-\theta_l^2}.
+</annotation></semantics></math></span></p>
+<p>Use order 0 for plus and 4 for minus. In the narrow-bin limit the average approaches a single Bessel function. Oscillations can cancel, so a ratio of short-scale to total signal becomes unstable near a zero. We express the shift in survey errors instead. Angles are in radians, distance in Mpc/<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>, wavenumber in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">h/\mathrm{Mpc}</annotation></semantics></math> and power in cubed distance. Each <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> has inverse distance units and the correlations are dimensionless.</p>
+<p>For lensing alone <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mi>i</mi></msub><mo>=</mo><mn>3</mn><msub><mi>Ω</mi><mrow><mi>c</mi><mi>b</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>χ</mi><msub><mi>g</mi><mi>i</mi></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><msubsup><mi>D</mi><mi>H</mi><mn>2</mn></msubsup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q_i=3\Omega_{cb}(1+z)\chi g_i/(2D_H^2)</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>H</mi></msub><mo>=</mo><mi>c</mi><mi>/</mi><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">D_H=c/H_0</annotation></semantics></math> and the source efficiency <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>g</mi><mi>i</mi></msub><annotation encoding="application/x-tex">g_i</annotation></semantics></math> from entry 35. For a linear tidal alignment check we add <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>A</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.0134</mn><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>Ω</mi><mrow><mi>c</mi><mi>b</mi></mrow></msub><msub><mi>n</mi><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>χ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mi>D</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">-A(0.0134)\Omega_{cb}n_i(\chi)/D(z)</annotation></semantics></math> to this kernel. The source density integrates to one in distance. We use growth from the square root of the power ratio to today at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">k=0.05</annotation></semantics></math>, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>0</mn><mo>,</mo><mi>±</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">A=0,\pm1</annotation></semantics></math>. This implements a fixed redshift shape inspired by <a href="https://arxiv.org/abs/astro-ph/0406275">Hirata &amp; Seljak</a> and <a href="https://arxiv.org/abs/1708.01538">Troxel et al., Eq. 11</a>. The normalization sets the scale of the stress test. The product gives terms linear and quadratic in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> that the filter removes for the two primary models.</p>
+<p>The high-wavenumber templates use edges 0.2, 0.4, 0.8, 1.6, 3.2 and 10 with lenses split at redshift 0.5. The extra smooth test multiplies power by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>9</mn><msup><mi>k</mi><mn>2</mn></msup><mi>/</mi><mrow><mo form="prefix" stretchy="true">[</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msup><mi>k</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">1+9k^2/[(1+k^2)(1+z)^2]</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> expressed numerically in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">h/\mathrm{Mpc}</annotation></semantics></math>. This is a sensitivity curve, not a validated nonlinear prediction. We use unshifted redshift histograms centrally with <a href="35-lensing.html">entry 35 shifts</a> and zero residual calibration centrally with the common calibration stress from <a href="https://arxiv.org/abs/1708.01538">DES Eq. 12</a>. DES's own analysis uses nuisance priors and nonlinear theory. We do not reproduce its likelihood.</p>
+<p>For covariance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mi>L</mi><msup><mi>L</mi><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">C=LL^T</annotation></semantics></math>, model difference <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><msub><mi>m</mi><mn>1.10</mn></msub><mo>−</mo><msub><mi>m</mi><mi>Λ</mi></msub></mrow><annotation encoding="application/x-tex">\delta=m_{1.10}-m_\Lambda</annotation></semantics></math> and nuisance matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>, take <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math> to span the columns of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>L</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>B</mi></mrow><annotation encoding="application/x-tex">L^{-1}B</annotation></semantics></math>. We normalize columns before the singular value decomposition and retain singular values above <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>7</mn></mrow></msup><annotation encoding="application/x-tex">10^{-7}</annotation></semantics></math> times the largest. With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>I</mi><mo>−</mo><mi>U</mi><msup><mi>U</mi><mi>T</mi></msup><mo form="postfix" stretchy="true">)</mo></mrow><msup><mi>L</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>δ</mi></mrow><annotation encoding="application/x-tex">r=(I-UU^T)L^{-1}\delta</annotation></semantics></math>,</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><msup><mi>L</mi><mrow><mi>−</mi><mi>T</mi></mrow></msup><mi>r</mi><mi>/</mi><mo form="postfix" stretchy="false">∥</mo><mi>r</mi><mo form="postfix" stretchy="false">∥</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>T</mi><mo>=</mo><msup><mi>w</mi><mi>T</mi></msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><msub><mi>m</mi><mi>Λ</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+w=L^{-T}r/\|r\|,\qquad T=w^T(y-m_\Lambda).
+</annotation></semantics></math></span></p>
+<p>Thus <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi>T</mi></msup><mi>C</mi><mi>w</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w^TCw=1</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi>T</mi></msup><mi>B</mi><mo>≃</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w^TB\simeq0</annotation></semantics></math> and the clock predicts <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="postfix" stretchy="false">∥</mo><mi>r</mi><mo form="postfix" stretchy="false">∥</mo></mrow><annotation encoding="application/x-tex">\|r\|</annotation></semantics></math>. If the nuisance patterns span the whole difference, no discriminating direction remains. We check for that failure and test the filter against a two-variable example with duplicated nuisance columns and a second calculation by generalized least squares.</p>
+<p><strong>Numerics.</strong> We checked the analytic angular integrals against Gauss quadrature. Doubling the lens slices from 360 to 720 and doubling the wavenumber panels moved either central prediction by less than 0.00011 survey errors with fixed weights. Rebuilding the filter at lower resolution gave 1.121 separation and 0.99992 noise correlation with the final weights. Cutting the linear integral at 5 instead of 10 changed the statistic by less than 0.000003. These checks leave the unknown nonlinear tail, source alignments beyond the chosen form, low-multipole approximation and parameter uncertainty open.</p>
+<p><strong>Next test.</strong> Keep the weights fixed. Use a nonlinear ΛCDM calculation with the same primordial inputs to estimate the bias from projecting linear spectra through these windows. Separate changes below and above 0.2 and compare with the smooth stress test. Extending a ΛCDM calibration to the clock requires independent validation. Any redesigned statistic should be tested on an untouched sample.</p>
+<p>The scalar field is a physical stress source in spatially flat general relativity. A homogeneous lapse just changes coordinates. Unperturbed Minkowski vacuum gives no lensing fluctuations. This shear test does not compare elapsed time between void and galaxy observers.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="36-weyl.html">← Experiment 36</a><a href="38-nonlinear.html">Experiment 38 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

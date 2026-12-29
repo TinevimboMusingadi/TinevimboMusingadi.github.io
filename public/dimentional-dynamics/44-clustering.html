@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can small structures close the microwave lensing gap? · Dimensional Dynamics</title><meta name="description" content="Doubling small-scale clock power fell short. A uniform 13.9% increase matched the nonlinear ΛCDM forecast much better, but has no physical calibration here.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="44">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>28 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 44</b><span>Forecasts</span></div><h1>Can small structures close the microwave lensing gap?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#what-changed-since-entry-43">What changed since entry 43?</a><a href="#change-in-predicted-λcdm-power-relative-to-linear-theory">Change in predicted ΛCDM power relative to linear theory</a><a href="#how-much-change-would-the-clock-need">How much change would the clock need?</a><a href="#calculation-and-checks">Calculation and checks</a></aside><article><p><strong>Doubling the clock's contribution from small structures falls short.</strong> It adds most of its lensing signal at the high end of the multipole range. The two models differ most clearly, relative to survey noise, near the low end. Even letting the small-scale multiplier float freely cannot reconcile both ends at once.</p>
+<p><img alt="The model difference peaks in the second band. A small-scale boost peaks in the last band. A uniform boost tracks the difference much more closely." src="assets/pp44.png"/></p>
+<p>The bars show how much the linear clock forecast would have to rise to reach the nonlinear ΛCDM forecast. The lines are two mathematical adjustments chosen to match the bars as closely as possible across all nine bands. Neither is a calibrated prediction for the clock.</p>
+<h2 id="what-changed-since-entry-43">What changed since entry 43?</h2>
+<p><a href="43-microwave.html">Entry 43</a> predicted weaker microwave lensing for the 1.10 rolling scalar than for ΛCDM. Three bands were sensitive to nonlinear growth. We now have a calibrated calculation for the ΛCDM side. The scalar still needs its own nonlinear treatment.</p>
+<p>We froze <a href="33-refit.html">the temperature fits</a>, the linear CLASS spectra and all nine <a href="https://github.com/CobayaSampler/planck_supp_data_and_covmats/tree/621f4c5db33b08f4d28527e3459a922476f49618/lensing/2018">Planck 2018 conservative windows, response corrections and covariance</a>. The nine measured lensing powers remain unopened. This forecast uses calibration formulas derived from simulations in the literature. We ran no new structure simulations and made no fit to the sky.</p>
+<h3 id="change-in-predicted-λcdm-power-relative-to-linear-theory">Change in predicted ΛCDM power relative to linear theory</h3>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Multipoles</th>
+<th style="text-align: right;">HMcode 2020</th>
+<th style="text-align: right;">Takahashi Halofit</th>
+<th style="text-align: right;">HMcode with feedback</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>8–40</td>
+<td style="text-align: right;">−0.05%</td>
+<td style="text-align: right;">−0.33%</td>
+<td style="text-align: right;">−0.06%</td>
+</tr>
+<tr class="even">
+<td>41–84</td>
+<td style="text-align: right;">+0.09%</td>
+<td style="text-align: right;">−0.14%</td>
+<td style="text-align: right;">+0.07%</td>
+</tr>
+<tr class="odd">
+<td>85–129</td>
+<td style="text-align: right;">+0.42%</td>
+<td style="text-align: right;">+0.26%</td>
+<td style="text-align: right;">+0.38%</td>
+</tr>
+<tr class="even">
+<td>130–174</td>
+<td style="text-align: right;">+0.92%</td>
+<td style="text-align: right;">+0.83%</td>
+<td style="text-align: right;">+0.86%</td>
+</tr>
+<tr class="odd">
+<td>175–219</td>
+<td style="text-align: right;">+1.60%</td>
+<td style="text-align: right;">+1.57%</td>
+<td style="text-align: right;">+1.50%</td>
+</tr>
+<tr class="even">
+<td>220–264</td>
+<td style="text-align: right;">+2.45%</td>
+<td style="text-align: right;">+2.50%</td>
+<td style="text-align: right;">+2.31%</td>
+</tr>
+<tr class="odd">
+<td>265–309</td>
+<td style="text-align: right;">+3.47%</td>
+<td style="text-align: right;">+3.61%</td>
+<td style="text-align: right;">+3.28%</td>
+</tr>
+<tr class="even">
+<td>310–354</td>
+<td style="text-align: right;">+4.53%</td>
+<td style="text-align: right;">+4.76%</td>
+<td style="text-align: right;">+4.29%</td>
+</tr>
+<tr class="odd">
+<td>355–400</td>
+<td style="text-align: right;">+5.53%</td>
+<td style="text-align: right;">+5.84%</td>
+<td style="text-align: right;">+5.23%</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the direction separating the original predictions, HMcode raised the ΛCDM forecast by <strong>0.413 survey standard deviations</strong>, above our planned 0.25 threshold. Halofit gave 0.378, within the planned 0.10 of HMcode. The feedback case gave 0.386. The small negative shifts in the first band illustrate why a sharp doubling test cannot predict every sign.</p>
+<p><a href="https://arxiv.org/abs/2009.01858">Mead et al.</a> report 2.5% RMS for matter power over their tested cosmologies at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">z&lt;2</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>10</mn><mspace width="0.167em"></mspace><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">k&lt;10\,h/\mathrm{Mpc}</annotation></semantics></math>. <a href="https://arxiv.org/abs/1208.2701">Takahashi et al.</a> report 5% precision to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">k=1\,h/\mathrm{Mpc}</annotation></semantics></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>≤</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">z\le10</annotation></semantics></math> and 10% from 1 to 10 at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">z\le3</annotation></semantics></math>. These ranges cover only parts of the lensing integral. Their errors are not band-power uncertainties. We used <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>T</mi><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">G</mi><mi mathvariant="normal">N</mi></mrow></msub><mi>/</mi><mi mathvariant="normal">K</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>7.8</mn></mrow><annotation encoding="application/x-tex">\log_{10}(T_{\mathrm{AGN}}/\mathrm K)=7.8</annotation></semantics></math> for the feedback check. All cases reuse one cosmology and covariance. Their agreement does not establish the error on the rolling scalar.</p>
+<h2 id="how-much-change-would-the-clock-need">How much change would the clock need?</h2>
+<p>We tried a multiplier <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">1+\alpha</annotation></semantics></math> on either the part of the clock's potential power integral above <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.2</mn><mspace width="0.167em"></mspace><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">k=0.2\,h/\mathrm{Mpc}</annotation></semantics></math> or the entire integral. Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><msub><mi>H</mi><mn>0</mn></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>100</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">s</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><msup><mi mathvariant="normal">c</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">h=H_0/(100\,\mathrm{km\,s^{-1}\,Mpc^{-1}})</annotation></semantics></math>. The first uses the saved doubling run. The second tests a general amplitude degeneracy. Both are unrestricted algebraic comparisons with the same HMcode target.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Adjustment</th>
+<th style="text-align: right;">Multiplier canceling the original direction</th>
+<th style="text-align: right;">Multiplier minimizing all nine residuals</th>
+<th style="text-align: right;">Minimum distance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Small scales only</td>
+<td style="text-align: right;">8.480</td>
+<td style="text-align: right;">4.849</td>
+<td style="text-align: right;">3.108</td>
+</tr>
+<tr class="even">
+<td>All scales uniformly</td>
+<td style="text-align: right;">1.140</td>
+<td style="text-align: right;">1.139</td>
+<td style="text-align: right;">0.636</td>
+</tr>
+</tbody>
+</table></div>
+<p>The original linear distance was 4.263 in survey noise units. Changing only ΛCDM brings it to 4.697. Doubling small-scale clock power adds 0.625 along the original direction, leaving 4.050 there, as predicted qualitatively. Even multiplying that contribution by 8.480 leaves a distance of 4.549 perpendicular to the original direction. Matching one number can hide disagreement elsewhere.</p>
+<p><strong>Limits.</strong> The 13.9% uniform increase is the best rescaling of one prediction to another. We have no mechanism here that supplies it consistently with the earlier temperature fit. The large multipliers extrapolate a fixed linear response beyond its intended use. Neither the multipliers nor the distances are physical confidence limits or detection significances. Calibration, the scalar dynamics, cosmological parameter uncertainty and overlap with the Planck temperature fit remain open. We did not combine scores or select bands.</p>
+<h2 id="calculation-and-checks">Calculation and checks</h2>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>L</mi></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">[</mo><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>L</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow><mn>2</mn></msup><msubsup><mi>C</mi><mi>L</mi><mrow><mi>ϕ</mi><mi>ϕ</mi></mrow></msubsup><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>π</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P_L=[L(L+1)]^2 C_L^{\phi\phi}/(2\pi)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>P</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>W</mi><mo>+</mo><mi>R</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>P</mi><mo>−</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">b(P)=(W+R)P-f</annotation></semantics></math> as in <a href="https://arxiv.org/abs/1807.06210">Planck VIII, Eqs. 29–35</a>. All powers and responses here are dimensionless. Multiply the linear CLASS ΛCDM spectrum by the paired CAMB nonlinear-to-linear ratio at each multipole from 2 to 2500 before applying the window <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>, response <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> and fiducial subtraction <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>. A unit ratio restores entry 43. Using CAMB differences directly changes the primary projected shift by less than 0.0001.</p>
+<p>Write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><msup><mi>S</mi><mi>T</mi></msup><mo>=</mo><mi>Σ</mi></mrow><annotation encoding="application/x-tex">S S^T=\Sigma</annotation></semantics></math> for the released covariance and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><msup><mi>S</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>b</mi><mrow><mi>Λ</mi><mo>,</mo><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></mrow></msub><mo>−</mo><msub><mi>b</mi><mrow><mi>c</mi><mo>,</mo><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></mrow></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">g=S^{-1}(b_{\Lambda,\mathrm{lin}}-b_{c,\mathrm{lin}})</annotation></semantics></math>. Fix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>g</mi><mi>/</mi><mo form="postfix" stretchy="false">∥</mo><mi>g</mi><mo form="postfix" stretchy="false">∥</mo></mrow><annotation encoding="application/x-tex">u=g/\|g\|</annotation></semantics></math>. The nonlinear shift is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><msup><mi>S</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>b</mi><mrow><mi>Λ</mi><mo>,</mo><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">L</mi></mrow></mrow></msub><mo>−</mo><msub><mi>b</mi><mrow><mi>Λ</mi><mo>,</mo><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></mrow></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">s=S^{-1}(b_{\Lambda,\mathrm{NL}}-b_{\Lambda,\mathrm{lin}})</annotation></semantics></math>, with component <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>u</mi><mi>T</mi></msup><mi>s</mi></mrow><annotation encoding="application/x-tex">u^Ts</annotation></semantics></math> and orthogonal length 0.451 for HMcode. Set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>g</mi><mo>+</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">t=g+s</annotation></semantics></math>. For either clock power increment <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">\Delta P</annotation></semantics></math> define <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><msup><mi>S</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>W</mi><mo>+</mo><mi>R</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>Δ</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">v=S^{-1}(W+R)\Delta P</annotation></semantics></math>. The fiducial offset cancels. Then</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>α</mi><mo>∥</mo></msub><mo>=</mo><mfrac><mrow><msup><mi>u</mi><mi>T</mi></msup><mi>t</mi></mrow><mrow><msup><mi>u</mi><mi>T</mi></msup><mi>v</mi></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>α</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>v</mi><mi>T</mi></msup><mi>t</mi></mrow><mrow><msup><mi>v</mi><mi>T</mi></msup><mi>v</mi></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>D</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>α</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo form="postfix" stretchy="false">∥</mo><mi>t</mi><mo>−</mo><mi>α</mi><mi>v</mi><mo form="postfix" stretchy="false">∥</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\alpha_{\parallel}=\frac{u^Tt}{u^Tv},\qquad
+\alpha_{\mathrm{best}}=\frac{v^Tt}{v^Tv},\qquad
+D(\alpha)=\|t-\alpha v\|.
+</annotation></semantics></math></span></p>
+<p>Zero adjustment returns the original target distance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="postfix" stretchy="false">∥</mo><mi>t</mi><mo form="postfix" stretchy="false">∥</mo></mrow><annotation encoding="application/x-tex">\|t\|</annotation></semantics></math>. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>u</mi><mi>T</mi></msup><mi>v</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u^Tv=0</annotation></semantics></math>, the adjustment cannot remove a nonzero parallel difference. Both tested projections were positive. The code checks the optimum against least squares and verifies residual orthogonality, the saved linear predictions and the independent CAMB control. Raising CAMB lensing accuracy from 2 to 3 moved the primary projection by 0.0017, below the planned 0.05 warning. This checks numerical stability only.</p>
+<p>A physical scalar changes stress and growth on flat spatial slices. A homogeneous lapse simply relabels time. Minkowski vacuum supplies no lensing fluctuations. The comparison does not measure differences in observer proper time.</p>
+<p><strong>Next test.</strong> Assess whether a broad amplitude shift is compatible with the primary microwave spectra. Vary the primordial amplitude and reionization optical depth together, constrain them with low-multipole polarization and the temperature covariance, and recompute lensing before opening the reconstruction. Keep nonlinear scalar calibration as a separate requirement.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="43-microwave.html">← Experiment 43</a><a href="45-amplitude.html">Experiment 45 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

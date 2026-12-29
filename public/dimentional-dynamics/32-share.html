@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can more matter clump without changing how fast space expands? · Dimensional Dynamics</title><meta name="description" content="Moving energy into clumping matter raised predicted quasar growth from 0.341 to 0.358. The closest microwave score still trailed ΛCDM by 34.52 χ² points at frozen parameters.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="32">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>22 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 32</b><span>Observations</span></div><h1>Can more matter clump without changing how fast space expands?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#what-changed-and-what-stayed-fixed">What changed and what stayed fixed</a><a href="#what-the-observations-say">What the observations say</a><a href="#quasars-at-redshift-148">Quasars at redshift 1.48</a><a href="#microwave-background">Microwave background</a><a href="#numerical-tests-and-limits">Numerical tests and limits</a></aside><article><p><strong>Yes. The extra clumping helped both predictions, but ΛCDM still fit both measurements better.</strong> With the same expansion history, reducing the smooth share from 2.174% to 1.195% raised predicted quasar growth from 0.341 to 0.358. The measurement was 0.462 ± 0.045. The best microwave score among the four clocks improved by 20.10 χ² points over the original clock and still trailed ΛCDM by 34.52.</p>
+<p>In the figure and tables, 2.00 means the smooth share is twice the minimum needed to keep the clock rolling. At 1.10 it is just 10% above that minimum.</p>
+<p><img alt="Quasar growth and excess microwave χ² for the same four clocks and the project reference." src="assets/share.png"/></p>
+<p>The shading shows one marginal survey error. Smaller microwave scores mean a closer match to the sky. We scored the two measurements separately.</p>
+<h2 id="what-changed-and-what-stayed-fixed">What changed and what stayed fixed</h2>
+<p><a href="30-matter.html">Entry 30</a> changed the total amount of matter-like energy, which moved the peaks in the microwave sky. <a href="31-stall.html">Entry 31</a> kept that total fixed and allowed a larger fraction to clump. Its dust-only calculation left out the early plasma and the amplitude of primordial fluctuations. Here we include both. We use the growing adiabatic mode. The deliberately out-of-step field disturbances in entry 31 are a separate stability test.</p>
+<p>Use spatially flat general relativity, conserved pressureless matter, ordinary radiation and a canonical scalar clock with rest-frame sound speed equal to light speed. The background includes baryons in the matter term. In the perturbations they interact with photons before decoupling. Write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=1/(1+z)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mi>d</mi><mo>ln</mo><mi>a</mi><mi>/</mi><mi>d</mi><mi>τ</mi></mrow><annotation encoding="application/x-tex">H=d\ln a/d\tau</annotation></semantics></math> using comoving proper time. Densities are in units of today's critical density. With ordinary radiation fraction <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">q=1-R</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>0.30742385</mn></mrow><annotation encoding="application/x-tex">m=0.30742385</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mn>0</mn></msub><mo>=</mo><mn>0.62</mn></mrow><annotation encoding="application/x-tex">f_0=0.62</annotation></semantics></math>, define</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mi>a</mi><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><msub><mi>f</mi><mn>0</mn></msub><mo>+</mo><msub><mi>f</mi><mn>0</mn></msub><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mfrac><msup><mi>H</mi><mn>2</mn></msup><msubsup><mi>H</mi><mn>0</mn><mn>2</mn></msubsup></mfrac><mo>=</mo><mi>q</mi><mrow><mo form="prefix" stretchy="true">[</mo><mi>m</mi><msup><mi>a</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>m</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>U</mi><mo form="postfix" stretchy="true">]</mo></mrow><mo>+</mo><mi>R</mi><msup><mi>a</mi><mrow><mi>−</mi><mn>4</mn></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+U(a)=\frac{a}{(1-f_0+f_0a)^2},\qquad
+\frac{H^2}{H_0^2}=q[ma^{-3}+(1-m)U]+Ra^{-4}.
+</annotation></semantics></math></span></p>
+<p>Move a fraction <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> of the matter-like energy into the smooth field. The clustering baryon and cold matter fraction and the field density are</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Ω</mi><mrow><mi>c</mi><mi>b</mi></mrow></msub><mo>=</mo><mi>q</mi><mi>m</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>F</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mfrac><msub><mi>ρ</mi><mi>ϕ</mi></msub><msub><mi>ρ</mi><mrow><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi></mrow><mo>,</mo><mn>0</mn></mrow></msub></mfrac><mo>=</mo><mi>q</mi><mrow><mo form="prefix" stretchy="true">[</mo><mi>F</mi><mi>m</mi><msup><mi>a</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>m</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>U</mi><mo form="postfix" stretchy="true">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\Omega_{cb}=qm(1-F),\qquad
+\frac{\rho_\phi}{\rho_{\mathrm{crit},0}}=q[Fma^{-3}+(1-m)U].
+</annotation></semantics></math></span></p>
+<p>Adding the densities cancels <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> exactly. Each choice defines a different potential, with no energy exchange during evolution. From conservation, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>ϕ</mi><mo accent="true">̇</mo></mover><mn>2</mn></msup><mo>=</mo><mi>−</mi><mi>d</mi><msub><mi>ρ</mi><mi>ϕ</mi></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>3</mn><mspace width="0.167em"></mspace><mi>d</mi><mo>ln</mo><mi>a</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\dot\phi^2=-d\rho_\phi/(3\,d\ln a)</annotation></semantics></math>. The positive factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> preserves the <a href="11-clock-field.html">strict rolling floor</a> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mo>*</mo></msub><mo>=</mo><mn>0.01086787</mn></mrow><annotation encoding="application/x-tex">F_*=0.01086787</annotation></semantics></math>. At equality the field stalls. Simply setting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">F=0</annotation></semantics></math> would require negative kinetic energy during part of the evolution. ΛCDM also replaces the evolving response with a constant and uses its own fitted parameters.</p>
+<p><strong>Why growth should rise.</strong> During matter domination, well inside the sound horizon, the field resists clumping. The growing dust mode approximately follows <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>∝</mo><msup><mi>a</mi><mi>p</mi></msup></mrow><annotation encoding="application/x-tex">D\propto a^p</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><msqrt><mrow><mn>25</mn><mo>−</mo><mn>24</mn><mi>F</mi></mrow></msqrt><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">p=(\sqrt{25-24F}-1)/4</annotation></semantics></math>, approaching unity as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> vanishes. See <a href="https://arxiv.org/abs/astro-ph/9711102">Ferreira &amp; Joyce, Eqs. 47–48</a> for a related scaling solution. A small difference in growth rate can accumulate over many e-folds. The numerical predictions use the full linear equations.</p>
+<p>We fixed the <a href="26-temperature-fit.html">entry 26</a> clock values <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mn>67.83225</mn></mrow><annotation encoding="application/x-tex">H_0=67.83225</annotation></semantics></math> km/s/Mpc, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Ω</mi><mi>b</mi></msub><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><mn>0.02237849</mn></mrow><annotation encoding="application/x-tex">\Omega_b h^2=0.02237849</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mrow><mo form="prefix" stretchy="true">(</mo><msup><mn>10</mn><mn>10</mn></msup><msub><mi>A</mi><mi>s</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>3.025752</mn></mrow><annotation encoding="application/x-tex">\ln(10^{10}A_s)=3.025752</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mi>s</mi></msub><mo>=</mo><mn>0.980196</mn></mrow><annotation encoding="application/x-tex">n_s=0.980196</annotation></semantics></math>. We retained 2.7255 K photons, massless free-streaming species, helium mass fraction 0.245, RECFAST, optical depth 0.0544 and lensing from linear gravitational potentials. The <a href="https://arxiv.org/abs/1104.2933">CLASS</a> calculation used the full precision archived parameters with no rescaling.</p>
+<h2 id="what-the-observations-say">What the observations say</h2>
+<h3 id="quasars-at-redshift-148">Quasars at redshift 1.48</h3>
+<p>The <a href="https://arxiv.org/abs/2007.08999v2">eBOSS DR16 consensus</a> gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><msub><mi>σ</mi><mn>8</mn></msub><mo>=</mo><mn>0.462</mn><mo>±</mo><mn>0.045</mn></mrow><annotation encoding="application/x-tex">f\sigma_8=0.462\pm0.045</annotation></semantics></math> (Table 11). We used the marginal standard deviation 0.04494 from <a href="https://arxiv.org/abs/2007.08998v2">Hou et al., Eqs. 51–52</a>, including statistical and systematic errors. We let the two quasar distances vary freely. The pull is measured minus predicted growth divided by this survey error.</p>
+<p>For approximately scale-independent linear growth, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><msub><mi>σ</mi><mn>8</mn></msub><mo>=</mo><mi>d</mi><msub><mi>σ</mi><mn>8</mn></msub><mi>/</mi><mi>d</mi><mo>ln</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">f\sigma_8=d\sigma_8/d\ln a</annotation></semantics></math>. Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mn>8</mn></msub><annotation encoding="application/x-tex">\sigma_8</annotation></semantics></math> is the rms contrast of baryons and cold matter in comoving spheres of radius <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">8/h</annotation></semantics></math> Mpc, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><msub><mi>H</mi><mn>0</mn></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>100</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">s</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><msup><mi mathvariant="normal">c</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">h=H_0/(100\,\mathrm{km\,s^{-1}\,Mpc^{-1}})</annotation></semantics></math>. Only the first amplitude column refers to today.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>/</mi><msub><mi>F</mi><mo>*</mo></msub></mrow><annotation encoding="application/x-tex">F/F_*</annotation></semantics></math></th>
+<th style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mn>8</mn></msub><annotation encoding="application/x-tex">\sigma_8</annotation></semantics></math> today</th>
+<th style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mn>8</mn></msub><annotation encoding="application/x-tex">\sigma_8</annotation></semantics></math> at 1.48</th>
+<th style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> at 1.48</th>
+<th style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><msub><mi>σ</mi><mn>8</mn></msub></mrow><annotation encoding="application/x-tex">f\sigma_8</annotation></semantics></math> at 1.48</th>
+<th style="text-align: right;">Pull</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.00 (control)</td>
+<td style="text-align: right;">0.7332</td>
+<td style="text-align: right;">0.3734</td>
+<td style="text-align: right;">0.9142</td>
+<td style="text-align: right;">0.3413</td>
+<td style="text-align: right;">2.69</td>
+</tr>
+<tr class="even">
+<td>1.50</td>
+<td style="text-align: right;">0.7526</td>
+<td style="text-align: right;">0.3824</td>
+<td style="text-align: right;">0.9172</td>
+<td style="text-align: right;">0.3507</td>
+<td style="text-align: right;">2.48</td>
+</tr>
+<tr class="odd">
+<td>1.25</td>
+<td style="text-align: right;">0.7625</td>
+<td style="text-align: right;">0.3870</td>
+<td style="text-align: right;">0.9187</td>
+<td style="text-align: right;">0.3555</td>
+<td style="text-align: right;">2.37</td>
+</tr>
+<tr class="even">
+<td>1.10</td>
+<td style="text-align: right;">0.7684</td>
+<td style="text-align: right;">0.3897</td>
+<td style="text-align: right;">0.9196</td>
+<td style="text-align: right;">0.3584</td>
+<td style="text-align: right;">2.30</td>
+</tr>
+<tr class="odd">
+<td>ΛCDM</td>
+<td style="text-align: right;">0.8209</td>
+<td style="text-align: right;">0.4129</td>
+<td style="text-align: right;">0.9261</td>
+<td style="text-align: right;">0.3823</td>
+<td style="text-align: right;">1.77</td>
+</tr>
+</tbody>
+</table></div>
+<p>Growth increased monotonically, as predicted. All four values stayed below the one-error lower edge of 0.4171. <strong>Most of the gain came from the accumulated amplitude.</strong> At 1.10 the fluctuation amplitude at the quasar epoch rose 4.38% over the control, while the instantaneous rate rose 0.60%. Their product rose 5.01%. Even the highest clock prediction closes only about 14% of the original gap to the measured central value.</p>
+<h3 id="microwave-background">Microwave background</h3>
+<p><a href="https://arxiv.org/abs/1907.12875">Planck 2018 V, §3.5.2 and Eq. 57</a> describes Plik-lite and conditional spectra. We used <a href="https://github.com/heatherprince/planck-lite-py/tree/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_plik_lite">version 22</a> at unit calibration. TT measures temperature power, EE polarization power and TE their correlation. The 169 complete bands per spectrum span multipoles 30 through 1494. For residuals <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> in squared microkelvin and covariance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> in microkelvin to the fourth, we compute <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>χ</mi><mn>2</mn></msup><mo>=</mo><msup><mi>r</mi><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>r</mi></mrow><annotation encoding="application/x-tex">\chi^2=r^TC^{-1}r</annotation></semantics></math>. We <a href="27-cross-spectrum.html">condition</a> EE on TT, then TE on both to avoid counting the same information twice. Their three contributions sum to the full 507-band score.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>/</mi><msub><mi>F</mi><mo>*</mo></msub></mrow><annotation encoding="application/x-tex">F/F_*</annotation></semantics></math></th>
+<th style="text-align: right;">TT</th>
+<th style="text-align: right;">EE given TT</th>
+<th style="text-align: right;">TE given TT and EE</th>
+<th style="text-align: right;">Joint χ²</th>
+<th style="text-align: right;">Joint minus ΛCDM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.00 (control)</td>
+<td style="text-align: right;">177.68</td>
+<td style="text-align: right;">169.04</td>
+<td style="text-align: right;">184.60</td>
+<td style="text-align: right;">531.33</td>
+<td style="text-align: right;">54.61</td>
+</tr>
+<tr class="even">
+<td>1.50</td>
+<td style="text-align: right;">175.82</td>
+<td style="text-align: right;">161.13</td>
+<td style="text-align: right;">176.94</td>
+<td style="text-align: right;">513.89</td>
+<td style="text-align: right;">37.18</td>
+</tr>
+<tr class="odd">
+<td>1.25</td>
+<td style="text-align: right;">178.84</td>
+<td style="text-align: right;">158.57</td>
+<td style="text-align: right;">173.82</td>
+<td style="text-align: right;">511.23</td>
+<td style="text-align: right;">34.52</td>
+</tr>
+<tr class="even">
+<td>1.10</td>
+<td style="text-align: right;">181.88</td>
+<td style="text-align: right;">157.49</td>
+<td style="text-align: right;">172.18</td>
+<td style="text-align: right;">511.54</td>
+<td style="text-align: right;">34.83</td>
+</tr>
+<tr class="odd">
+<td>ΛCDM</td>
+<td style="text-align: right;">159.41</td>
+<td style="text-align: right;">152.06</td>
+<td style="text-align: right;">165.24</td>
+<td style="text-align: right;">476.71</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 1.10 clock remained behind ΛCDM as predicted. Compared with the original clock it lost 4.19 points in temperature but gained 11.55 in conditional polarization and 12.42 in the cross-spectrum. <strong>The temperature fit stopped improving before the polarization fit did.</strong></p>
+<p>The 1.25 and 1.10 scores are too close to identify a preferred split. In an exploratory comparison their joint predictions differ by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><msqrt><mrow><mi>Δ</mi><msup><mi>m</mi><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>Δ</mi><mi>m</mi></mrow></msqrt><mo>=</mo><mn>0.850</mn></mrow><annotation encoding="application/x-tex">D=\sqrt{\Delta m^T C^{-1}\Delta m}=0.850</annotation></semantics></math> in noise units, where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">\Delta m</annotation></semantics></math> denotes the difference in predicted band powers. For fixed Gaussian predictions the score difference has noise standard deviation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>D</mi><mo>=</mo><mn>1.70</mn></mrow><annotation encoding="application/x-tex">2D=1.70</annotation></semantics></math>, compared with the observed gap of 0.31. This diagnostic ignores parameter fitting and the choice of pair.</p>
+<h2 id="numerical-tests-and-limits">Numerical tests and limits</h2>
+<p>All four clocks gave <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><msub><mi>θ</mi><mo>*</mo></msub><mo>=</mo><mn>1.044580</mn></mrow><annotation encoding="application/x-tex">100\theta_*=1.044580</annotation></semantics></math> to printed precision. Their clustering fractions ranged from 0.30071 to 0.30372. Across the tabulated histories the largest relative errors against the analytic expansion and field density were below <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.0</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup></mrow><annotation encoding="application/x-tex">6.0\times10^{-8}</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.8</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>7</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.8\times10^{-7}</annotation></semantics></math> respectively. The absolute continuity residual in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>ln</mo><msub><mi>ρ</mi><mi>ϕ</mi></msub><mi>/</mi><mi>d</mi><mo>ln</mo><mi>a</mi><mo>+</mo><mn>3</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msub><mi>w</mi><mi>ϕ</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">d\ln\rho_\phi/d\ln a+3(1+w_\phi)</annotation></semantics></math> stayed below <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>7</mn></mrow></msup></mrow><annotation encoding="application/x-tex">5.1\times10^{-7}</annotation></semantics></math>. The minimum sampled <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><msub><mi>w</mi><mi>ϕ</mi></msub></mrow><annotation encoding="application/x-tex">1+w_\phi</annotation></semantics></math> was 0.00469. A separate Node replay reproduced entry 31's archived field gains and growth rates.</p>
+<p>We halved the derivative step in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">\ln a</annotation></semantics></math> from 0.01 to 0.005 and doubled the power integration cutoff from 5 to 10 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>/Mpc with finer sampling. Growth shifted by less than 0.002%. The spread in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> over 0.02 to 0.2 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>/Mpc was below 0.0001. The default clock and ΛCDM controls recovered <a href="29-quasars.html">entry 29</a> growth within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup><annotation encoding="application/x-tex">10^{-6}</annotation></semantics></math> fractionally and <a href="27-cross-spectrum.html">entry 27</a> joint scores within 0.003.</p>
+<p><strong>Precision warning.</strong> All four clock scores shifted by more than one point at the first refinement. The difference between ΛCDM and the control moved by 1.23. The changes in each clock's difference from the control stayed below 0.67. We therefore checked a third resolution with denser sampling and more lensing multipoles, retaining the planned original scores above.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th style="text-align: right;">Original χ²</th>
+<th style="text-align: right;">Finer χ²</th>
+<th style="text-align: right;">Finest χ²</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.00 (control)</td>
+<td style="text-align: right;">531.33</td>
+<td style="text-align: right;">533.36</td>
+<td style="text-align: right;">533.59</td>
+</tr>
+<tr class="even">
+<td>1.50</td>
+<td style="text-align: right;">513.89</td>
+<td style="text-align: right;">515.56</td>
+<td style="text-align: right;">515.81</td>
+</tr>
+<tr class="odd">
+<td>1.25</td>
+<td style="text-align: right;">511.23</td>
+<td style="text-align: right;">512.71</td>
+<td style="text-align: right;">512.97</td>
+</tr>
+<tr class="even">
+<td>1.10</td>
+<td style="text-align: right;">511.54</td>
+<td style="text-align: right;">512.91</td>
+<td style="text-align: right;">513.17</td>
+</tr>
+<tr class="odd">
+<td>ΛCDM</td>
+<td style="text-align: right;">476.71</td>
+<td style="text-align: right;">477.51</td>
+<td style="text-align: right;">477.57</td>
+</tr>
+</tbody>
+</table></div>
+<p>No score changed by more than 0.27 between the last two resolutions. All rankings held, including the small gap between 1.25 and 1.10. The checks also recover a known correlated three-channel example, the perfect-prediction limit and the full joint score independently of the conditional sum.</p>
+<p>No new survey simulations or parameter fits were performed. These are deterministic model predictions scored against observations. The four cases were specified in advance after seeing earlier survey results. They share a fitted background and the same sky. The clock control and ΛCDM each inherited a temperature fit, while the other three clocks retained the control parameters. These differences test changing the split alone. They cannot establish the best available fit of each model. We assign no discovery significance to the best of several correlated trials. The published quasar compression may also respond to the assumed spectrum shape, as <a href="29-quasars.html">entry 29</a> discusses.</p>
+<p>Spatial flatness allows the field to carry stress. Relabeling time with a homogeneous lapse cannot change these observables. Empty Minkowski spacetime has neither the plasma nor a population of galaxies. This calculation makes no direct measurement of relative clock rates between voids and galaxies.</p>
+<p><strong>Next test.</strong> Stop narrowing the share grid. The two low-share predictions are close in the microwave data, and <a href="31-stall.html">entry 31</a> shows stronger amplification near the floor. Instead give each planned share the same four-parameter temperature fit as ΛCDM. Freeze those fits before scoring polarization and quasars again. That will show whether the apparent polarization improvement persists after temperature has selected a spectrum for each split.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="31-stall.html">← Experiment 31</a><a href="33-refit.html">Experiment 33 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

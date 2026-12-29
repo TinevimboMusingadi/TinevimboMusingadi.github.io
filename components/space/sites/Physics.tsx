@@ -288,7 +288,7 @@ export default function Physics() {
 
       <Exhibit id="physics/grid" label="Read about Dimensional Dynamics" position={[GRID.x, 0, GRID.z]} anchor={[0, 1.4, 1.6]} radius={2.4} panel={{
         title: 'Does time stretch space?', kicker: 'Dimensional Dynamics · a physics side quest',
-        body: 'What if the passage of time drives the expansion of empty space? I turned that question into six small experiments and compared some of them with real distance measurements. It is an idea being tested, not a result: these are exploratory, AI-assisted notes awaiting independent review. The grid in front of you stretches by the same fraction at every tick, which is where the first experiment begins, and then winds back to start again.',
+        body: 'What if the passage of time drives the expansion of empty space? The six interactive experiments here introduce a journal of 45 entries, from supernova distances to microwave lensing. It is an idea being tested, not a result: these are exploratory, AI-assisted notes awaiting independent review. The grid in front of you stretches by the same fraction at every tick, which is where the first experiment begins, and then winds back to start again.',
         href: '/dimentional-dynamics/', hrefLabel: 'Explore the experiments',
       }}>
         <mesh ref={lattice} geometry={g.lattice} material={glow('#4fae86', 0.9)} position={[0, GRID.y, 0]} />

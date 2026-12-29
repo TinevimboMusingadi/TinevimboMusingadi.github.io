@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can microwave peaks tell the two clocks apart? · Dimensional Dynamics</title><meta name="description" content="Matching the acoustic angle leaves a 1.71 multipole RMS shift across ten theoretical peaks. The gap between temperature and polarization peaks changes by at most 0.47.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="24">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>20 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 24</b><span>Observations</span></div><h1>Can microwave peaks tell the two clocks apart?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#why-look-beyond-one-angle">Why look beyond one angle?</a><a href="#what-moved">What moved?</a><a href="#what-if-the-angular-scale-is-uncertain">What if the angular scale is uncertain?</a><a href="#calculation-and-numerical-uncertainty">Calculation and numerical uncertainty</a></aside><article><p><strong>The models predict a small difference even after matching their acoustic angles.</strong> Across ten peaks, the root mean square separation falls from 4.93 to <strong>1.71 multipoles</strong>. The tracker moves every matched peak toward larger angular scales. Temperature and polarization move together closely enough that the gap between their corresponding peaks changes by at most <strong>0.47 multipoles</strong>.</p>
+<p>These are theoretical predictions. We used no measured sky spectra or random sky realizations. We do not yet know whether observations can resolve the difference.</p>
+<p><img alt="The first five temperature and polarization peaks of the dust-like model and each peak's displacement in the tracker after matching angles. All ten displacements are negative." src="assets/peak_positions.png"/></p>
+<p><em>The left panel scales each curve to its own maximum for visibility. The right panel compares peak locations. Zero would mean identical positions. The third temperature and polarization peaks shift by almost exactly the same amount.</em></p>
+<h2 id="why-look-beyond-one-angle">Why look beyond one angle?</h2>
+<p><a href="23-photon-angle.html">Entry 23</a> compared the apparent size of a sound wave at last scattering with the galaxy ruler. Cancelling a shared length calibration left the two clock predictions just 0.0057% apart. But a wave's final position also depends on the gravitational forces acting while it oscillates.</p>
+<p>In the tracker, a scalar field carries 2.90% of the energy deep in the radiation era. The dust-like field's share tends to zero then. Both fields support disturbances at light speed, faster than sound in the photon and baryon mixture. This can affect the timing of the oscillations (<a href="https://arxiv.org/abs/astro-ph/0310198">Bashinsky &amp; Seljak</a>, <a href="https://arxiv.org/abs/1508.06342">Baumann et al.</a>). Peak locations also respond to projection, damping and the varying heights of neighboring features. A displacement alone cannot identify its cause.</p>
+<h2 id="what-moved">What moved?</h2>
+<p>The multipole <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>ℓ</mo><annotation encoding="application/x-tex">\ell</annotation></semantics></math> labels angular scale. Higher values mean finer features. TT measures temperature power and EE measures E-mode polarization power. The first three numeric columns give the peak positions as calculated. The last column compares the clocks <strong>after</strong> matching the angles to the same flat ΛCDM reference.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Peak</th>
+<th style="text-align: right;">ΛCDM</th>
+<th style="text-align: right;">Dust-like clock</th>
+<th style="text-align: right;">Tracker</th>
+<th style="text-align: right;">Matched tracker minus dust</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TT 1</td>
+<td style="text-align: right;">221.02</td>
+<td style="text-align: right;">219.18</td>
+<td style="text-align: right;">219.64</td>
+<td style="text-align: right;">−1.17</td>
+</tr>
+<tr class="even">
+<td>TT 2</td>
+<td style="text-align: right;">538.46</td>
+<td style="text-align: right;">535.95</td>
+<td style="text-align: right;">537.95</td>
+<td style="text-align: right;">−1.98</td>
+</tr>
+<tr class="odd">
+<td>TT 3</td>
+<td style="text-align: right;">817.10</td>
+<td style="text-align: right;">814.17</td>
+<td style="text-align: right;">818.52</td>
+<td style="text-align: right;">−1.71</td>
+</tr>
+<tr class="even">
+<td>TT 4</td>
+<td style="text-align: right;">1133.08</td>
+<td style="text-align: right;">1128.87</td>
+<td style="text-align: right;">1135.19</td>
+<td style="text-align: right;">−2.07</td>
+</tr>
+<tr class="odd">
+<td>TT 5</td>
+<td style="text-align: right;">1431.64</td>
+<td style="text-align: right;">1426.60</td>
+<td style="text-align: right;">1435.26</td>
+<td style="text-align: right;">−1.95</td>
+</tr>
+<tr class="even">
+<td>EE 1</td>
+<td style="text-align: right;">140.24</td>
+<td style="text-align: right;">139.17</td>
+<td style="text-align: right;">139.34</td>
+<td style="text-align: right;">−0.87</td>
+</tr>
+<tr class="odd">
+<td>EE 2</td>
+<td style="text-align: right;">395.97</td>
+<td style="text-align: right;">394.10</td>
+<td style="text-align: right;">395.51</td>
+<td style="text-align: right;">−1.52</td>
+</tr>
+<tr class="even">
+<td>EE 3</td>
+<td style="text-align: right;">690.33</td>
+<td style="text-align: right;">687.76</td>
+<td style="text-align: right;">691.17</td>
+<td style="text-align: right;">−1.70</td>
+</tr>
+<tr class="odd">
+<td>EE 4</td>
+<td style="text-align: right;">993.81</td>
+<td style="text-align: right;">990.20</td>
+<td style="text-align: right;">995.74</td>
+<td style="text-align: right;">−1.82</td>
+</tr>
+<tr class="even">
+<td>EE 5</td>
+<td style="text-align: right;">1303.60</td>
+<td style="text-align: right;">1298.96</td>
+<td style="text-align: right;">1306.72</td>
+<td style="text-align: right;">−1.89</td>
+</tr>
+</tbody>
+</table></div>
+<p>The sign reverses because the tracker predicts a smaller acoustic angle. This moves the unadjusted peaks to higher multipoles. Correcting for that effect moves them past the dust-like peaks.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Pair</th>
+<th style="text-align: right;">Raw RMS</th>
+<th style="text-align: right;">Matched RMS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tracker versus dust-like</td>
+<td style="text-align: right;">4.925</td>
+<td style="text-align: right;">1.706</td>
+</tr>
+<tr class="even">
+<td>Dust-like versus ΛCDM</td>
+<td style="text-align: right;">3.275</td>
+<td style="text-align: right;">0.493</td>
+</tr>
+<tr class="odd">
+<td>Tracker versus ΛCDM</td>
+<td style="text-align: right;">1.921</td>
+<td style="text-align: right;">2.079</td>
+</tr>
+</tbody>
+</table></div>
+<p>The primary prediction held. The matched clock separation exceeded one multipole and the dust-like model's separation from ΛCDM. Matching actually increased the tracker’s distance from ΛCDM.</p>
+<p><strong>The relative positions gave a weaker test.</strong> For the two clocks, the largest change in adjacent peak spacing fell from 2.35 to 0.81 multipoles for TT and from 2.22 to 0.65 for EE. The largest change in the TT minus EE gap fell from 0.93 to 0.47. No matched gap met the planned one-multipole threshold. These are design comparisons across correlated features, with no statistical significance assigned to the largest.</p>
+<h2 id="what-if-the-angular-scale-is-uncertain">What if the angular scale is uncertain?</h2>
+<p>As an exploratory check, allow one common stretch of the tracker positions to match the dust-like ones. With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><msub><mo>ℓ</mo><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">k</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">r</mi></mrow></msub><mo>+</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">x=\ell_{\mathrm{tracker}}+1/2</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><msub><mo>ℓ</mo><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>+</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">y=\ell_{\mathrm{dust}}+1/2</annotation></semantics></math>, the least-squares stretch is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mo>∑</mo><mi>x</mi><mi>y</mi><mi>/</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">b=\sum xy/\sum x^2</annotation></semantics></math>. The ten peaks give <strong>0.994434</strong>, compared with <strong>0.992618</strong> from the predicted angles. That 0.18% relative adjustment reduces the RMS separation to <strong>0.591</strong> in dust-like multipoles.</p>
+<p>Fitting the stretch to temperature alone leaves a polarization RMS of 0.534. Reversing the roles leaves 0.644 in temperature. These are cross-checks on the same theoretical models. The freedom to adjust the scale absorbs much of the apparent distinction.</p>
+<h2 id="calculation-and-numerical-uncertainty">Calculation and numerical uncertainty</h2>
+<p>We used entry 18's scalar implementation and entry 23's primary setup with spatially flat general relativity, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">H_0=68</annotation></semantics></math> km/s/Mpc, RECFAST, massless neutrinos, no late reionization and the original 2.72063 K plasma. The primordial curvature spectrum is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>9</mn></mrow></msup><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mi>/</mi><msub><mi>k</mi><mo>*</mo></msub><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mi>−</mi><mn>0.035</mn></mrow></msup></mrow><annotation encoding="application/x-tex">2.1\times10^{-9}(k/k_*)^{-0.035}</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mo>*</mo></msub><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">k_*=0.05</annotation></semantics></math> per Mpc. We kept adiabatic scalar modes and omitted gravitational lensing. These illustrative settings keep the comparison consistent with the original angle calculation. The fields supply stress. A uniform relabeling of time has no effect on the spectra. Spatial flatness permits expansion. Minkowski vacuum contains no oscillating plasma, and no observer clocks in voids were compared.</p>
+<p>We evaluated dimensionless <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mo>ℓ</mo></msub><mo>=</mo><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>C</mi><mo>ℓ</mo></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mi>π</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_\ell=\ell(\ell+1)C_\ell/(2\pi)</annotation></semantics></math> through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ℓ</mo><mo>=</mo><mn>1700</mn></mrow><annotation encoding="application/x-tex">\ell=1700</annotation></semantics></math>. In each fixed interval we fitted a quartic over 49 samples centered on the highest integer point and required a unique interior maximum. Fractional positions describe the interpolated spectrum. We used the calculated photon angles <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>θ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\theta_i</annotation></semantics></math> in radians to map the peaks into reference coordinates.</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mo>ℓ</mo><mi>i</mi></msub><mo>+</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mfrac><msub><mi>θ</mi><mi>i</mi></msub><msub><mi>θ</mi><mi>Λ</mi></msub></mfrac><mo>−</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>S</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msqrt><mrow><mfrac><mn>1</mn><mn>10</mn></mfrac><munderover><mo>∑</mo><mrow><mi>p</mi><mo>=</mo><mn>1</mn></mrow><mn>10</mn></munderover><msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>L</mi><mrow><mi>i</mi><mo>,</mo><mi>p</mi></mrow></msub><mo>−</mo><msub><mi>L</mi><mrow><mi>j</mi><mo>,</mo><mi>p</mi></mrow></msub><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><mi>.</mi></mrow><annotation encoding="application/x-tex">
+L_i=(\ell_i+1/2)\frac{\theta_i}{\theta_\Lambda}-1/2,\qquad
+S_{ij}=\sqrt{\frac{1}{10}\sum_{p=1}^{10}(L_{i,p}-L_{j,p})^2}.
+</annotation></semantics></math></span></p>
+<p>This uses the approximate projection <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><msub><mi>D</mi><mi>M</mi></msub><mo>≃</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">k D_M\simeq\ell+1/2</annotation></semantics></math>. Pure inverse-angle scaling gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">S=0</annotation></semantics></math>. Equal angles leave the original positions unchanged.</p>
+<ul>
+<li><a href="https://arxiv.org/abs/1104.2933">CLASS</a> and <a href="https://arxiv.org/abs/astro-ph/9911177">CAMB</a> agreed within 0.045 multipoles on all ten ΛCDM peaks. The independent solver checked only the reference.</li>
+<li>Refining CLASS sampling and perturbation accuracy changed individual positions by at most 0.013. Changing the fit half-width from 24 to 16 or 32 moved them by at most 0.028. Across these tests the primary RMS ranged from 1.7059 to 1.7070. No numerical flag fired.</li>
+<li>A synthetic dilation was removed to within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup><annotation encoding="application/x-tex">10^{-8}</annotation></semantics></math> multipoles and tripling spectral power preserved peak positions. These checks address numerical sensitivity. They do not cover foregrounds, sky variance, beam errors, model selection or the inherited plasma assumptions.</li>
+</ul>
+<p><strong>Next test.</strong> Add lensing and a physical reionization history, verify the reference again, and predict shifts after averaging through survey band windows. Before using measured peak positions, fix a likelihood with covariance and specify which calibration and primordial parameters may vary. <a href="https://arxiv.org/abs/1503.07863">Follin et al.</a> illustrate why a measured phase requires a dedicated analysis.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="23-photon-angle.html">← Experiment 23</a><a href="25-lensed-bands.html">Experiment 25 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

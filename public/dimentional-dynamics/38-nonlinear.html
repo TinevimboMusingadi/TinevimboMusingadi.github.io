@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How much does matter clumping change the DES prediction? · Dimensional Dynamics</title><meta name="description" content="Two nonlinear calculations shifted ΛCDM by only −0.064 and −0.056 survey errors. Different scales partly canceled. The rolling clock still needs its own calibration.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="38">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>27 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 38</b><span>Observations</span></div><h1>How much does matter clumping change the DES prediction?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#what-did-des-measure">What did DES measure?</a><a href="#why-did-the-old-stress-test-overshoot">Why did the old stress test overshoot?</a><a href="#model-calculations">Model calculations</a><a href="#sensitivity-and-failures">Sensitivity and failures</a><a href="#what-remains-open">What remains open?</a></aside><article><p><strong>Less than we predicted.</strong> Gravity concentrates matter into dense structures. Accounting for that process moved the standard cosmology's prediction by <strong>−0.064 survey errors</strong> in our primary calculation and <strong>−0.056</strong> in a second calculation. Our earlier smooth increase in clumping moved it by −0.392. The difference matters because we had set a warning level at 0.25.</p>
+<p><img alt="The two largest-scale bands partly cancel in Halofit and both HMcode cases. In the old smooth test all three bands contribute negatively." src="assets/nonlinear38.png"/></p>
+<p>Each row uses the same weights on galaxy shapes. Read across the first three columns and add the signed contributions to get the last column, up to rounding. Smaller wavenumbers mean larger structures. A positive bar raises the statistic. The statistic includes negative weights, so a bar's sign alone cannot tell us whether matter clumped more.</p>
+<h2 id="what-did-des-measure">What did DES measure?</h2>
+<p>We replayed <a href="37-shear.html">entry 37</a> on the <a href="https://github.com/CobayaSampler/des_data/tree/d85645dced20ca75b559d47db3da2e112846df9a">same DES Year 1 data</a>. We kept 167 plus and 60 minus shear correlations, their covariance, ten source pairs, approximate angular windows and every weight fixed. DES gave <strong>−0.608 ± 1.000</strong> on an axis where linear ΛCDM is zero and the 1.10 rolling clock is +1.120. The error represents survey noise under that covariance. It excludes uncertainty in the cosmological parameters and theory.</p>
+<p>The plan came after seeing DES and before computing the nonlinear spectra. We made three predictions. We kept all results and fitted no parameters.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Prediction</th>
+<th>Result in survey error units</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Halofit moves toward DES by more than 0.25</td>
+<td>−0.0638</td>
+<td>Direction right, size wrong</td>
+</tr>
+<tr class="even">
+<td>The net effect below 0.2 exceeds that above in magnitude</td>
+<td>−0.0280 below versus −0.0358 above</td>
+<td>Failed</td>
+</tr>
+<tr class="odd">
+<td>Gravity-only methods agree within 0.10</td>
+<td>Difference 0.0079</td>
+<td>Passed</td>
+</tr>
+</tbody>
+</table></div>
+<p>The measured value minus the Halofit prediction is −0.544. This reuse of a selected statistic provides one diagnostic. The three checks and several related prescriptions give no independent trials or discovery significance. No new sky simulations were run.</p>
+<h2 id="why-did-the-old-stress-test-overshoot">Why did the old stress test overshoot?</h2>
+<p>The filter removes constant fractional power changes within ten short-scale boxes in wavenumber and lens redshift. It leaves changes <strong>within</strong> a box and all scales below 0.2 exposed. The old smooth increase gave −0.113 below 0.1 and −0.202 from 0.1 to 0.2. With Halofit the first contribution changed sign to +0.057 and the second shrank to −0.085. The intermediate band still gave the largest individual response. Its neighbor canceled much of it. This explains how the low-wavenumber sum lost to the high-wavenumber sum.</p>
+<h3 id="model-calculations">Model calculations</h3>
+<p>Keep the <a href="33-refit.html">microwave fit</a> with flat spatial slices, baryons, cold dark matter, massless radiation and a cosmological constant. We used <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.682157</mn></mrow><annotation encoding="application/x-tex">h=0.682157</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Ω</mi><mi>m</mi></msub><mo>=</mo><mn>0.304187</mn></mrow><annotation encoding="application/x-tex">\Omega_m=0.304187</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>s</mi></msub><mo>=</mo><mn>2.09425</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>9</mn></mrow></msup></mrow><annotation encoding="application/x-tex">A_s=2.09425\times10^{-9}</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mi>s</mi></msub><mo>=</mo><mn>0.964600</mn></mrow><annotation encoding="application/x-tex">n_s=0.964600</annotation></semantics></math> at pivot <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.05</mn><mspace width="0.167em"></mspace><msup><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">0.05\,\mathrm{Mpc}^{-1}</annotation></semantics></math>. With the <a href="32-share.html">entry 32 build</a> of CLASS v3.3.1 we ran only its ΛCDM branch. We paired each nonlinear spectrum with its own linear output and applied their ratio <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><msub><mi>P</mi><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">L</mi></mrow></msub><mi>/</mi><msub><mi>P</mi><mi mathvariant="normal">L</mi></msub></mrow><annotation encoding="application/x-tex">R=P_{\mathrm{NL}}/P_{\mathrm L}</annotation></semantics></math> to the <a href="35-lensing.html">saved linear spectrum</a>.</p>
+<p>Write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><msup><mi>w</mi><mi>T</mi></msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><msub><mi>m</mi><mi mathvariant="normal">L</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">T=w^T(y-m_{\mathrm L})</annotation></semantics></math>, with observed correlations <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>, linear ΛCDM reference <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mi mathvariant="normal">L</mi></msub><annotation encoding="application/x-tex">m_{\mathrm L}</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi>T</mi></msup><mi>C</mi><mi>w</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w^TCw=1</annotation></semantics></math>. In the same flat-sky Limber approximation as entry 37, the predicted shift from lensing alone is</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>T</mi><mo>=</mo><munder><mo>∑</mo><mrow><mi>s</mi><mo>,</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo>,</mo><mi>b</mi></mrow></munder><msub><mi>w</mi><mrow><mi>s</mi><mi>i</mi><mi>j</mi><mi>b</mi></mrow></msub><mo>∫</mo><mi>d</mi><mi>χ</mi><mspace width="0.167em"></mspace><msub><mi>Q</mi><mi>i</mi></msub><msub><mi>Q</mi><mi>j</mi></msub><mo>∫</mo><mfrac><mrow><mi>k</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>k</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mspace width="0.167em"></mspace><msub><mi>P</mi><mi mathvariant="normal">L</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo>,</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mo form="prefix" stretchy="true">[</mo><mi>R</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo>,</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">]</mo></mrow><mspace width="0.167em"></mspace><msub><mover><mi>J</mi><mo accent="true">¯</mo></mover><mrow><msub><mi>ν</mi><mi>s</mi></msub><mo>,</mo><mi>b</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mi>χ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\Delta T=\sum_{s,i,j,b} w_{sijb}
+\int d\chi\, Q_i Q_j
+\int \frac{k\,dk}{2\pi}\,P_{\mathrm L}(k,z)
+[R(k,z)-1]\,\overline J_{\nu_s,b}(k\chi).
+</annotation></semantics></math></span></p>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> denotes plus or minus, with Bessel orders <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mo>+</mo></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\nu_+=0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mo>−</mo></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\nu_-=4</annotation></semantics></math> respectively. The bar averages over angular bin <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> with area weighting. For source bin <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mi>i</mi></msub><mo>=</mo><mn>3</mn><msub><mi>Ω</mi><mi>m</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>χ</mi><msub><mi>g</mi><mi>i</mi></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><msubsup><mi>D</mi><mi>H</mi><mn>2</mn></msubsup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q_i=3\Omega_m(1+z)\chi g_i/(2D_H^2)</annotation></semantics></math>, with dimensionless lensing efficiency <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>g</mi><mi>i</mi></msub><annotation encoding="application/x-tex">g_i</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>H</mi></msub><mo>=</mo><mi>c</mi><mi>/</mi><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">D_H=c/H_0</annotation></semantics></math>. Distances are in Mpc/<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>, power in cubed distance, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> in inverse distance. The shift is dimensionless and vanishes for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R=1</annotation></semantics></math>. The earlier stress used <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mi>/</mi><mrow><mo form="prefix" stretchy="true">[</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">)</mo></mrow><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">R=1+9x^2/[(1+x^2)(1+z)^2]</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>k</mi><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mspace width="0.167em"></mspace><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=k/(1\,h/\mathrm{Mpc})</annotation></semantics></math>.</p>
+<p><a href="https://arxiv.org/abs/1208.2701">Takahashi et al.</a> report about 5% precision for revised Halofit up to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>≤</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">z\le10</annotation></semantics></math> and 10% for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">1\le x\le10</annotation></semantics></math> at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">z\le3</annotation></semantics></math>. <a href="https://arxiv.org/abs/2009.01858">Mead et al.</a> report 2.5% RMS for HMcode 2020 over their calibration samples at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x&lt;10</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">z&lt;2</annotation></semantics></math>. These benchmarks describe simulated power spectra. They give no direct uncertainty for a sum with cancellations. The signed contribution from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">z\ge2</annotation></semantics></math> was below <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup><annotation encoding="application/x-tex">10^{-8}</annotation></semantics></math> in magnitude in every case. This checks the net contribution only.</p>
+<h3 id="sensitivity-and-failures">Sensitivity and failures</h3>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Calculation</th>
+<th style="text-align: right;">Cut at 5</th>
+<th style="text-align: right;">Main cut at 10</th>
+<th style="text-align: right;">Cut at 20</th>
+<th style="text-align: right;">Alignment −1</th>
+<th style="text-align: right;">Alignment +1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Halofit</td>
+<td style="text-align: right;">−0.06385</td>
+<td style="text-align: right;">−0.06379</td>
+<td style="text-align: right;">−0.06395</td>
+<td style="text-align: right;">−0.08265</td>
+<td style="text-align: right;">−0.04728</td>
+</tr>
+<tr class="even">
+<td>HMcode 2020</td>
+<td style="text-align: right;">−0.05597</td>
+<td style="text-align: right;">−0.05591</td>
+<td style="text-align: right;">−0.05609</td>
+<td style="text-align: right;">−0.07365</td>
+<td style="text-align: right;">−0.04061</td>
+</tr>
+<tr class="odd">
+<td>HMcode with feedback</td>
+<td style="text-align: right;">−0.04053</td>
+<td style="text-align: right;">−0.04048</td>
+<td style="text-align: right;">−0.04063</td>
+<td style="text-align: right;">−0.05727</td>
+<td style="text-align: right;">−0.02603</td>
+</tr>
+<tr class="even">
+<td>Smooth stress</td>
+<td style="text-align: right;">−0.39182</td>
+<td style="text-align: right;">−0.39180</td>
+<td style="text-align: right;">−0.39184</td>
+<td style="text-align: right;">−0.40735</td>
+<td style="text-align: right;">−0.37732</td>
+</tr>
+</tbody>
+</table></div>
+<p>The main integral runs from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0.0001</mn></mrow><annotation encoding="application/x-tex">x=0.0001</annotation></semantics></math> to 10. Varying its upper end leaves the linear reference at 10. The extension to 20 only tests the tail. Fixing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>T</mi><mrow><mi mathvariant="normal">h</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">t</mi></mrow></msub><mi>/</mi><mi mathvariant="normal">K</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>7.8</mn></mrow><annotation encoding="application/x-tex">\log_{10}(T_{\mathrm{heat}}/\mathrm K)=7.8</annotation></semantics></math> moved HMcode by +0.0154. The entire feedback calculation below <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0.01</mn></mrow><annotation encoding="application/x-tex">x=0.01</annotation></semantics></math> contributed only +0.00008. We assign no physical interpretation to its small departure from unit power ratio at the lowest wavenumbers.</p>
+<p>For the last two columns we applied the same power ratio to lensing, its cross term with intrinsic galaxy alignments and the alignment auto term, at the main cutoff. We kept <a href="37-shear.html">entry 37's tidal prescription</a> with amplitudes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>±</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">A=\pm1</annotation></semantics></math> and linear growth in the alignment kernel. These are fixed sensitivity cases. <a href="https://arxiv.org/abs/1708.01538">Troxel et al., sections IV–VII</a> model survey uncertainties jointly. We have kept the source distributions and shear calibration fixed here.</p>
+<p><strong>Solver failure.</strong> With the internal CLASS limit at 20, HMcode returned linear power at redshifts 3.42, 3.51 and 3.60. We discarded that trial, raised the internal limit to 60 and required enhancement at the first sample at or above 10 in every one of the 41 slices. Rebuilding all three grids reproduced identical files. The common linear samples matched entry 35 to within 0.000076%.</p>
+<p><strong>Numerical checks.</strong> We checked the saved design hash, observed value, unit variance and angular integrals. Applying the weights before integration recovered the previous linear and smooth projections within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>9</mn></mrow></msup><annotation encoding="application/x-tex">10^{-9}</annotation></semantics></math>. Doubling 360 lens slices and the wavenumber panels changed the result by at most 0.00038. Using 21 instead of 41 ratio redshifts changed it by less than 0.000013. All numerical changes stayed below the planned 0.02 threshold.</p>
+<h2 id="what-remains-open">What remains open?</h2>
+<p>The small ΛCDM correction leaves <a href="37-shear.html">entry 37's failed reliability check</a> in place. A common shear calibration change alone shifted the prediction by 0.37. Neither method here establishes a nonlinear response for a rolling scalar. Applying one to that field without validation could manufacture a ranking.</p>
+<p>In spatially flat GR the scalar carries stress and can affect growth. A homogeneous lapse only relabels time. Minkowski vacuum has no matter fluctuations to lens the sources. These observations do not compare proper times of observers in voids and galaxies.</p>
+<p><strong>Next test.</strong> Propagate the published shear and source redshift priors through the existing weights. Distinguish coherent shifts from independent bin errors and report the induced variance for both linear models. Keep any redesigned comparison for an untouched sample.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="37-shear.html">← Experiment 37</a><a href="39-calibration.html">Experiment 39 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

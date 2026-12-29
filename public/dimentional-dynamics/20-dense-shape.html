@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did four wavelengths miss a difference between the models? · Dimensional Dynamics</title><meta name="description" content="With running, the smallest achievable maximum error on 67 scales is 0.276% for the dust-like history and 0.657% for the tracker. The four original scales missed larger differences.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="20">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>19 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 20</b><span>Simulations</span></div><h1>Did four wavelengths miss a difference between the models?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#how-well-did-the-earlier-predictions-travel">How well did the earlier predictions travel?</a><a href="#a-prediction-that-survives-running">A prediction that survives running</a><a href="#how-we-ran-the-comparison">How we ran the comparison</a><a href="#what-we-checked-and-what-remains-open">What we checked and what remains open</a></aside><article><p><strong>Yes. The four wavelengths hid peaks and troughs in the predicted matter power.</strong> In <a href="19-tilt.html">entry 19</a>, changing the size, slope and curvature of the initial ripples brought both clock models within 0.054% of standard cosmology (ΛCDM) at all four points. Across 67 scales the smallest achievable maximum mismatch rose to <strong>0.276% for the dust-like clock</strong> and <strong>0.657% for the radiation tracker</strong>. Adding another 64 points gave 0.276% and 0.678%.</p>
+<p>This changes how closely the models can imitate one another. No new sky observations entered the calculation.</p>
+<p><img alt="A comparison of the four-scale fits with the 67-scale fits. With running, the radiation tracker swings above and below the reference between the original short wavelengths." src="assets/dense.png"/></p>
+<p><em>Zero means equal matter power. The dashed curves use the parameters chosen at the four open circles. The colored curves use all 67 scales. In the top row the fits nearly overlap. In the bottom right, a smooth change to the initial spectrum cannot remove the alternating differences at short wavelengths.</em></p>
+<h2 id="how-well-did-the-earlier-predictions-travel">How well did the earlier predictions travel?</h2>
+<p>The two models differ in how much energy the scalar field carries very early on. Its share approaches zero for the dust-like history and about 2.90% for the tracker. <a href="18-plasma.html">Entry 18</a> evolved both through the era when light and ordinary matter interacted strongly. We kept those histories and the ΛCDM reference fixed.</p>
+<p>We first applied the saved initial spectra to the <strong>63 new scales</strong> without changing any parameters. We then adjusted each spectrum to minimize its largest absolute fractional power difference from ΛCDM on all 67 scales. The last column repeats that fit on 131 scales. All entries are percentages of the reference power. Each column reports a maximum over the indicated points.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Clock and adjustable initial parameters</th>
+<th style="text-align: right;">Original 4</th>
+<th style="text-align: right;">New 63, old fit</th>
+<th style="text-align: right;">All 67, refit</th>
+<th style="text-align: right;">All 131, refit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dust-like, amplitude and tilt</td>
+<td style="text-align: right;">0.900%</td>
+<td style="text-align: right;">0.920%</td>
+<td style="text-align: right;">0.910%</td>
+<td style="text-align: right;">0.910%</td>
+</tr>
+<tr class="even">
+<td>Tracker, amplitude and tilt</td>
+<td style="text-align: right;">0.999%</td>
+<td style="text-align: right;">1.001%</td>
+<td style="text-align: right;">1.000%</td>
+<td style="text-align: right;">1.000%</td>
+</tr>
+<tr class="odd">
+<td>Dust-like, also running</td>
+<td style="text-align: right;">0.040%</td>
+<td style="text-align: right;">0.468%</td>
+<td style="text-align: right;">0.276%</td>
+<td style="text-align: right;">0.276%</td>
+</tr>
+<tr class="even">
+<td>Tracker, also running</td>
+<td style="text-align: right;">0.054%</td>
+<td style="text-align: right;">0.883%</td>
+<td style="text-align: right;">0.657%</td>
+<td style="text-align: right;">0.678%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tilt changes the relative power of long and short waves. Running lets that tilt change with scale. With only amplitude and tilt, both minima remained above the planned 0.5% tolerance. With running, the dust-like history passed even before refitting. <strong>The tracker failed even after refitting.</strong> The threshold is a design choice. It has no statistical significance.</p>
+<p>The largest new errors of the old fits occurred at the following dimensionless wave numbers <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>c</mi><mi>k</mi><mi>/</mi><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">q=ck/H_0</annotation></semantics></math>, where larger values mean shorter waves.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Old fit</th>
+<th style="text-align: right;">Dust-like signed error</th>
+<th style="text-align: right;">Tracker signed error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Amplitude and tilt</td>
+<td style="text-align: right;">−0.920% at 140.59</td>
+<td style="text-align: right;">−1.001% at 154.39</td>
+</tr>
+<tr class="even">
+<td>Also running</td>
+<td style="text-align: right;">+0.468% at 235.28</td>
+<td style="text-align: right;">−0.883% at 546.38</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="a-prediction-that-survives-running">A prediction that survives running</h2>
+<p>For the tracker, consider four values of today's linear matter power at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>43.63</mn><mo>,</mo><mn>342.14</mn><mo>,</mo><mn>432.37</mn><mo>,</mo><mn>546.38</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">q=(43.63,342.14,432.37,546.38)</annotation></semantics></math>. These points emerged from the 67-scale calculation. Use the full precision values and weights in the results under the tracker's primary running fit.</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>w</mi><mi>i</mi></msub><mo>ln</mo><mspace width="-0.167em"></mspace><mrow><mo form="prefix" stretchy="true">[</mo><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>q</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><msub><mi>P</mi><mi>Λ</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>q</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>w</mi><mo>≃</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.005206</mn><mo>,</mo><mi>−</mi><mn>0.275510</mn><mo>,</mo><mn>0.494794</mn><mo>,</mo><mi>−</mi><mn>0.224490</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+S=\sum_i w_i\ln\!\left[P(q_i)/P_{\Lambda}(q_i)\right],
+\qquad
+w\simeq(0.005206,-0.275510,0.494794,-0.224490).
+</annotation></semantics></math></span></p>
+<p>The weights cancel a constant, a slope and a quadratic in log wave number. ΛCDM predicts <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">S=0</annotation></semantics></math> against itself. The fixed tracker predicts <strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>+</mi><mn>0.006573</mn></mrow><annotation encoding="application/x-tex">S=+0.006573</annotation></semantics></math></strong> for every allowed initial spectrum here. A measurement near zero with total uncertainty much smaller than this would challenge this particular tracker. For covariance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Σ</mi><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math> of the log ratios the variance is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi>𝖳</mi></msup><mi>Σ</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">w^\mathsf{T}\Sigma w</annotation></semantics></math>.</p>
+<p>Most weight falls on the three short waves. Baryon acoustic oscillations can shift with the assumed ruler and distance conversion (<a href="https://arxiv.org/abs/astro-ph/9709112">Eisenstein &amp; Hu</a>). We have not established what causes this pattern. A galaxy survey averages over bands and measures tracers at finite redshift. It needs a model for nonlinear evolution, bias, peculiar velocities, geometry and survey windows before applying such a test. The weights were selected on theory curves. They need validation with those effects included.</p>
+<h2 id="how-we-ran-the-comparison">How we ran the comparison</h2>
+<p>Use the modified CLASS solver and plasma settings of entry 18. For each history we evaluated the signed linear transfer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mrow><mi>c</mi><mi>b</mi></mrow></msub><annotation encoding="application/x-tex">D_{cb}</annotation></semantics></math> of cold dark matter plus baryons in the cold matter frame today, per unit primordial curvature. The grid contains the 65 values <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>30</mn><mspace width="0.167em"></mspace><msup><mn>20</mn><mrow><mi>j</mi><mi>/</mi><mn>64</mn></mrow></msup></mrow><annotation encoding="application/x-tex">q=30\,20^{j/64}</annotation></semantics></math> for integers <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>j</mi><mo>≤</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">0\le j\le64</annotation></semantics></math>, plus 150 and 300. The endpoints 30 and 600 were already present. We computed every requested point directly. CLASS accepts at most 30 requested outputs per call, so the runner uses three batches per grid and history.</p>
+<p>With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">H_0=68</annotation></semantics></math> km/s/Mpc the range is 0.006805 to 0.13609 per Mpc. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mo>ln</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mi>/</mi><msub><mi>k</mi><mo>*</mo></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">x=\ln(k/k_*)</annotation></semantics></math> with pivot <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mo>*</mo></msub><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">k_*=0.05</annotation></semantics></math> per Mpc. The log power ratio is</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>i</mi></msub><mo>=</mo><mn>2</mn><mo>ln</mo><mrow><mo form="prefix" stretchy="true">|</mo><msubsup><mi>D</mi><mrow><mi>c</mi><mi>b</mi><mo>,</mo><mi>i</mi></mrow><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">k</mi></mrow></msubsup><mi>/</mi><msubsup><mi>D</mi><mrow><mi>c</mi><mi>b</mi><mo>,</mo><mi>i</mi></mrow><mi>Λ</mi></msubsup><mo form="postfix" stretchy="true">|</mo></mrow><mo>+</mo><mo>ln</mo><mi>C</mi><mo>+</mo><mi>Δ</mi><msub><mi>n</mi><mi>s</mi></msub><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mi>Δ</mi><msub><mi>α</mi><mi>s</mi></msub><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+r_i=2\ln|D_{cb,i}^{\mathrm{clock}}/D_{cb,i}^{\Lambda}|
++\ln C+\Delta n_s x_i+\tfrac12\Delta\alpha_s x_i^2 .
+</annotation></semantics></math></span></p>
+<p>All terms are dimensionless. The ratio of initial power amplitudes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> is positive, the tilt difference is unrestricted, and the running difference is either zero or unrestricted. We follow the <a href="https://github.com/lesgourg/class_public/blob/5668031a8021bdc399e380ecf58f7a8e37a2a5e4/source/primordial.c#L946-L951">CLASS convention</a>. No microwave background prior was used. <a href="https://arxiv.org/abs/1807.06211">Planck 2018 X</a> describes observational constraints on these parameters. The fits here do not establish whether the required changes are observationally allowed.</p>
+<p>For identical transfers, setting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">C=1</annotation></semantics></math> and both shifts to zero gives exact agreement. Allowing arbitrary scale dependence could also compensate any nonzero transfer ratio at a single epoch. Our question concerns only the specified smooth spectra.</p>
+<p>A linear program minimizes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><msub><mo>max</mo><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>r</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow></mrow><annotation encoding="application/x-tex">E=\max_i |r_i|</annotation></semantics></math>. Subtracting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mo>cosh</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\ln\cosh E</annotation></semantics></math> from the fitted intercept balances the fractional errors, giving the minimum <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>max</mo><mi>i</mi></msub><mrow><mo form="prefix" stretchy="true">|</mo><mo>exp</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>r</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">|</mo></mrow><mo>=</mo><mo>tanh</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\max_i|\exp(r_i)-1|=\tanh E</annotation></semantics></math>. To check the result, the code reconstructs weights from the limiting points, verifies they cancel the fitted terms and have unit sum of absolute values, and checks their contrast equals <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>. This gives a lower bound attained by the fit. For the tracker with running on 67 points, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>1.25958</mn></mrow><annotation encoding="application/x-tex">C=1.25958</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>n</mi><mi>s</mi></msub><mo>=</mo><mn>0.03009</mn></mrow><annotation encoding="application/x-tex">\Delta n_s=0.03009</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>α</mi><mi>s</mi></msub><mo>=</mo><mi>−</mi><mn>0.01112</mn></mrow><annotation encoding="application/x-tex">\Delta\alpha_s=-0.01112</annotation></semantics></math>.</p>
+<h2 id="what-we-checked-and-what-remains-open">What we checked and what remains open</h2>
+<ul>
+<li>The original four transfers matched the saved values for all three histories. The new optimizer recovered the four-scale fits to within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>10</mn></mrow></msup><annotation encoding="application/x-tex">10^{-10}</annotation></semantics></math> in each reported coefficient and minimum.</li>
+<li>Repeating the 67 modes at coarser <a href="https://arxiv.org/abs/1104.2933">CLASS precision</a> changed individual transfers by at most 0.0036% and refitted minima by less than 0.00048 percentage points.</li>
+<li>We added 64 logarithmic midpoints of the original geometric grid. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>533.74</mn></mrow><annotation encoding="application/x-tex">q=533.74</annotation></semantics></math> the unchanged 67-point tracker fit with running missed by −0.695%. Refitting all 131 points raised the minimum by 0.0206 percentage points, the largest sampling shift. Neither check reached the planned 0.05 percentage point flag. Further extrema between samples remain possible.</li>
+</ul>
+<p>These checks measure numerical sensitivity within one solver. An independent implementation of the full scalar and plasma calculation remains open. The two models, grids and spectrum choices are correlated theory comparisons. No random sky realizations, data likelihood or search significance enter these numbers. The scalar supplies physical stress in a spatially flat background. Relabeling time uniformly cannot change this result. Empty Minkowski space gives no matter spectrum here, and no regional clock rates were measured.</p>
+<p><strong>Next test.</strong> Check whether a small common rescaling of wave numbers in the reference absorbs the short-wave discrepancy. Fix the dilation range and use new solver points beyond both edges before fitting. This would separate sensitivity to the assumed ruler from a change in the shape of the spectrum.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="19-tilt.html">← Experiment 19</a><a href="21-ruler.html">Experiment 21 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

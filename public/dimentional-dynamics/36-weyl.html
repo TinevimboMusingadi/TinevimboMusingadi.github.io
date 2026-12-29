@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does the lensing gap survive a direct gravity calculation? · Dimensional Dynamics</title><meta name="description" content="The 14.2% forecast gap survived both direct gravitational potentials and a spherical projection. At 60 the latter raised both predictions by about 0.034%.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="36">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>26 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 36</b><span>Forecasts</span></div><h1>Does the lensing gap survive a direct gravity calculation?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#what-might-have-gone-wrong">What might have gone wrong?</a><a href="#three-ways-to-compute-the-same-forecast">Three ways to compute the same forecast</a><a href="#separating-the-source-of-gravity-from-the-angular-approximation">Separating the source of gravity from the angular approximation</a><a href="#what-the-limber-approximation-misses">What the Limber approximation misses</a><a href="#what-failed-and-what-remains-uncertain">What failed and what remains uncertain</a></aside><article><p><strong>Yes. The clock still predicts 14.2% less lensing power than ΛCDM</strong> for the most distant source group at multipole 60, roughly a three-degree scale. We calculated how light bends using the gravitational potentials, then checked the projection using a second method. Both gave the same gap to one decimal place.</p>
+<p>That agreement checks the calculation. The <a href="35-lensing.html">DES Year 1 forecast</a> puts the gap at about half a survey standard deviation for one illustrative band. We have yet to compare the models to measured galaxy shapes.</p>
+<h2 id="what-might-have-gone-wrong">What might have gone wrong?</h2>
+<p>In <a href="35-lensing.html">entry 35</a> we followed the clumping of ordinary and cold dark matter. We allowed a scalar field to affect that clumping, but estimated the bending of light from the matter alone. The scalar and radiation can also affect the gravitational potentials directly. If their contribution were large, the earlier forecast might have attributed too much of the lensing gap to slower growth.</p>
+<p>We froze <a href="33-refit.html">all five temperature solutions</a>. The original clock carries twice the minimum smooth share for a rolling field, and the 1.10 clock carries 1.10 times that minimum. The latter lets more matter clump. Before solving we predicted its power would remain between the original clock and ΛCDM and its deficit relative to ΛCDM would change by less than 0.5 percentage points.</p>
+<h2 id="three-ways-to-compute-the-same-forecast">Three ways to compute the same forecast</h2>
+<p>The table gives dimensionless convergence power multiplied by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>9</mn></msup><annotation encoding="application/x-tex">10^9</annotation></semantics></math> for the fourth source group correlated with itself. Convergence describes how strongly gravity focuses a bundle of light rays. Smaller multipoles probe larger angles. We use the <a href="https://github.com/CobayaSampler/des_data/blob/d85645dced20ca75b559d47db3da2e112846df9a/DES_1YR_final_nz_source.dat">DES Year 1 source distributions</a> without shifts. These are linear theory calculations with survey redshift information. There are no simulated skies, observed shear scores or new parameter fits.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Calculation at multipole 60</th>
+<th style="text-align: right;">1.10 clock</th>
+<th style="text-align: right;">ΛCDM</th>
+<th style="text-align: right;">Clock deficit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Matter approximation, entry 35</td>
+<td style="text-align: right;">9.9158</td>
+<td style="text-align: right;">11.5540</td>
+<td style="text-align: right;">14.18%</td>
+</tr>
+<tr class="even">
+<td>Gravitational potentials, Limber projection</td>
+<td style="text-align: right;">9.9144</td>
+<td style="text-align: right;">11.5524</td>
+<td style="text-align: right;">14.18%</td>
+</tr>
+<tr class="odd">
+<td>Gravitational potentials, direct radial integration</td>
+<td style="text-align: right;">9.9178</td>
+<td style="text-align: right;">11.5564</td>
+<td style="text-align: right;">14.18%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The original clock gives 8.8719 in the second row. Both planned comparisons passed. The calculated shift in the deficit between rows one and two was about <strong>0.0001 percentage points</strong>. Numerical uncertainties in the individual powers are larger than this shift. The stable result is the size and direction of the gap.</p>
+<h2 id="separating-the-source-of-gravity-from-the-angular-approximation">Separating the source of gravity from the angular approximation</h2>
+<p>Use spatially flat general relativity and the <a href="32-share.html">same canonical scalar, radiation and matter backgrounds</a> as before. The code evolves perturbations in the synchronous gauge. It outputs the gauge-invariant Bardeen potentials <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mo>,</mo><mi>Ψ</mi></mrow><annotation encoding="application/x-tex">\Phi,\Psi</annotation></semantics></math> with spatial metric perturbation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mi>Φ</mi></mrow><annotation encoding="application/x-tex">-2\Phi</annotation></semantics></math> and time metric perturbation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>Ψ</mi></mrow><annotation encoding="application/x-tex">2\Psi</annotation></semantics></math> inside the usual negative time component. Light responds to their mean <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>Φ</mi><mo>+</mo><mi>Ψ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">W=(\Phi+\Psi)/2</annotation></semantics></math>, the Weyl potential in this convention.</p>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> be in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">h/\mathrm{Mpc}</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>χ</mi><annotation encoding="application/x-tex">\chi</annotation></semantics></math> in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow><mi>/</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">\mathrm{Mpc}/h</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>H</mi></msub><mo>=</mo><mi>c</mi><mi>/</mi><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">D_H=c/H_0</annotation></semantics></math> in those distance units and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>3</mn><msub><mi>Ω</mi><mrow><mi>c</mi><mi>b</mi></mrow></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><msubsup><mi>D</mi><mi>H</mi><mn>2</mn></msubsup><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=3\Omega_{cb}/(2D_H^2)</annotation></semantics></math>. The two signed transfers for unit primordial curvature are <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mi>W</mi></msub><annotation encoding="application/x-tex">T_W</annotation></semantics></math> and the comoving matter contrast <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mi>m</mi></msub><annotation encoding="application/x-tex">T_m</annotation></semantics></math>. With the sign convention in <a href="https://github.com/lesgourg/class_public/blob/5668031a8021bdc399e380ecf58f7a8e37a2a5e4/source/perturbations.c#L7750-L7797">CLASS</a>, the matter approximation is</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msup><mi>k</mi><mn>2</mn></msup><msub><mi>T</mi><mi>W</mi></msub><mo>≃</mo><mi>A</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>T</mi><mi>m</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+-k^2 T_W \simeq A(1+z)T_m.
+</annotation></semantics></math></span></p>
+<p>Both sides have inverse squared distance units. We checked the sign before squaring. If pressureless matter alone supplies the perturbation and anisotropic stress vanishes, this is the comoving Poisson relation. The two transfers then yield the same source power. Our full calculation retains the scalar and radiation in the linear equations. The difference cannot be assigned exclusively to the scalar.</p>
+<p>For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mi>m</mi><mo>,</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">X=m,W</annotation></semantics></math>, write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>X</mi></msub><mo>=</mo><mn>2</mn><msup><mi>π</mi><mn>2</mn></msup><msub><mi>𝒫</mi><mi>ℛ</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo form="postfix" stretchy="true">)</mo></mrow><msubsup><mi>T</mi><mi>X</mi><mn>2</mn></msubsup><mi>/</mi><msup><mi>k</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">P_X=2\pi^2\mathcal P_{\mathcal R}(k) T_X^2/k^3</annotation></semantics></math>, where the dimensionless primordial spectrum uses the original fit and we convert <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> to inverse Mpc at the pivot. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>g</mi><mi>i</mi></msub><annotation encoding="application/x-tex">g_i</annotation></semantics></math> be the <a href="35-lensing.html">geometric efficiency</a> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>=</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\nu=\ell+1/2</annotation></semantics></math>. Evaluating power at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mi>ν</mi><mi>/</mi><mi>χ</mi></mrow><annotation encoding="application/x-tex">k=\nu/\chi</annotation></semantics></math> gives the two dimensionless predictions</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>C</mi><mrow><mo>ℓ</mo><mo>,</mo><mi>m</mi></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msubsup><mo>=</mo><msup><mi>A</mi><mn>2</mn></msup><mo>∫</mo><mi>d</mi><mi>χ</mi><mspace width="0.167em"></mspace><msub><mi>g</mi><mi>i</mi></msub><msub><mi>g</mi><mi>j</mi></msub><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><msub><mi>P</mi><mi>m</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msubsup><mi>C</mi><mrow><mo>ℓ</mo><mo>,</mo><mi>W</mi></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msubsup><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">[</mo><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow><mn>2</mn></msup><mo>∫</mo><mi>d</mi><mi>χ</mi><mspace width="0.167em"></mspace><mfrac><mrow><msub><mi>g</mi><mi>i</mi></msub><msub><mi>g</mi><mi>j</mi></msub></mrow><msup><mi>χ</mi><mn>4</mn></msup></mfrac><msub><mi>P</mi><mi>W</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">
+C_{\ell,m}^{ij}=A^2\int d\chi\,g_i g_j(1+z)^2 P_m,
+\qquad
+C_{\ell,W}^{ij}=[\ell(\ell+1)]^2\int d\chi\,\frac{g_i g_j}{\chi^4}P_W .
+</annotation></semantics></math></span></p>
+<p>Even if the Poisson relation is exact, the second expression includes a spherical Laplacian factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mo>ℓ</mo></msub><mo>=</mo><msup><mrow><mo form="prefix" stretchy="true">[</mo><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><msup><mi>ν</mi><mn>2</mn></msup><mo form="postfix" stretchy="true">]</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">G_\ell=[\ell(\ell+1)/\nu^2]^2</annotation></semantics></math> relative to the first. It tends to one at high multipoles and is common to every model. We remove it when testing the source alone. See <a href="https://arxiv.org/abs/1702.05301">Kilbinger et al., sections 2.1–2.2 and Eq. 24</a> and <a href="https://arxiv.org/abs/0809.5112">LoVerde &amp; Afshordi</a>.</p>
+<p>The source correction <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mo>ℓ</mo><mo>,</mo><mi>W</mi></mrow></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>G</mi><mo>ℓ</mo></msub><msub><mi>C</mi><mrow><mo>ℓ</mo><mo>,</mo><mi>m</mi></mrow></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">C_{\ell,W}/(G_\ell C_{\ell,m})-1</annotation></semantics></math> is shown in parts per million for the fourth bin. Extra digits illustrate numerical scale.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Smooth share / minimum</th>
+<th style="text-align: right;">30</th>
+<th style="text-align: right;">45</th>
+<th style="text-align: right;">60</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.00 (original)</td>
+<td style="text-align: right;">6.39</td>
+<td style="text-align: right;">3.03</td>
+<td style="text-align: right;">1.77</td>
+</tr>
+<tr class="even">
+<td>1.50</td>
+<td style="text-align: right;">5.46</td>
+<td style="text-align: right;">2.57</td>
+<td style="text-align: right;">1.49</td>
+</tr>
+<tr class="odd">
+<td>1.25</td>
+<td style="text-align: right;">5.01</td>
+<td style="text-align: right;">2.34</td>
+<td style="text-align: right;">1.36</td>
+</tr>
+<tr class="even">
+<td>1.10</td>
+<td style="text-align: right;">4.73</td>
+<td style="text-align: right;">2.20</td>
+<td style="text-align: right;">1.27</td>
+</tr>
+<tr class="odd">
+<td>ΛCDM</td>
+<td style="text-align: right;">0.27</td>
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;">0.10</td>
+</tr>
+</tbody>
+</table></div>
+<p>At 60, the common angular factor lowers power by about 137 parts per million. Across the 150 ordinary comparisons (five models, ten pairs, three multipoles), the largest absolute source change was 6.39 parts per million, far inside the planned 1% threshold. The exploratory far-minus-near map reached 8.22 parts per million or less. These results apply only in the tested range. Modes near the horizon can behave differently.</p>
+<h2 id="what-the-limber-approximation-misses">What the Limber approximation misses</h2>
+<p><strong>Exploratory check after the main calculation.</strong> The Limber approximation associates each distance with one wavenumber. We lifted this restriction for the primary pair of models and the farthest sources. With a single adiabatic initial mode, linear evolution and unperturbed light paths, we instead computed</p>
+<p><span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>C</mi><mrow><mo>ℓ</mo><mo>,</mo><mi>W</mi></mrow><mn>44</mn></msubsup><mo>=</mo><mn>4</mn><mi>π</mi><msup><mrow><mo form="prefix" stretchy="true">[</mo><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow><mn>2</mn></msup><mo>∫</mo><mi>d</mi><mo>ln</mo><mi>k</mi><mspace width="0.167em"></mspace><msub><mi>𝒫</mi><mi>ℛ</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo form="postfix" stretchy="true">)</mo></mrow><msup><mrow><mo form="prefix" stretchy="true">[</mo><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>χ</mi></mrow><mi>χ</mi></mfrac><mspace width="0.167em"></mspace><msub><mi>g</mi><mn>4</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>χ</mi><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>T</mi><mi>W</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo>,</mo><mi>z</mi><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>j</mi><mo>ℓ</mo></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mi>χ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+C_{\ell,W}^{44}=4\pi[\ell(\ell+1)]^2
+\int d\ln k\,\mathcal P_{\mathcal R}(k)
+\left[\int\frac{d\chi}{\chi}\,g_4(\chi)T_W(k,z)j_\ell(k\chi)\right]^2.
+</annotation></semantics></math></span></p>
+<p>We integrate the signed wave contributions along the path before squaring. Compared with the Limber potential prediction, the direct result increased power in both models by about 0.116% at 30, 0.056% at 45 and 0.034% at 60. Because the shifts nearly coincide, the fractional difference between models hardly moves. The direct deficits were 13.55%, 13.97% and 14.18% respectively.</p>
+<h2 id="what-failed-and-what-remains-uncertain">What failed and what remains uncertain</h2>
+<ul>
+<li><strong>Tiny corrections.</strong> For 18 of the 30 ordinary ΛCDM projections the source correction was no larger than its numerical variation. We marked them unresolved. This comparison uses the larger of the resolution drift and the spread from interpolating the signed source ratio linearly. The largest source drift across all models and maps was below 0.58 parts per million. The drift measures numerical sensitivity only.</li>
+<li><strong>Resolution.</strong> Increasing the redshift grid from 11 to 21 points, increasing solver accuracy, doubling the quadrature panels and extending <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> from 5 to 10 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">h/\mathrm{Mpc}</annotation></semantics></math> changed projected potential power by at most 0.066%. No planned precision flag fired. The matter prediction reconstructed from transfers reproduced the archived fine projections within 0.000006%.</li>
+<li><strong>Radial check.</strong> We integrated from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><annotation encoding="application/x-tex">10^{-4}</annotation></semantics></math> to 10 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>/</mi><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">h/\mathrm{Mpc}</annotation></semantics></math>. Doubling log-wavenumber intervals from 512 to 1,024 and halving the step in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>χ</mi></mrow><annotation encoding="application/x-tex">k\chi</annotation></semantics></math> from 1 to 0.5 changed power by less than 0.00006%. Changing the underlying transfer grid at fixed cutoff 5 shifted it by up to 0.026%. The tests include the spherical Bessel normalization <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi>∞</mi></msubsup><msubsup><mi>j</mi><mo>ℓ</mo><mn>2</mn></msubsup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>y</mi><mi>/</mi><mi>y</mi><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo form="prefix" stretchy="true">[</mo><mn>2</mn><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">\int_0^\infty j_\ell^2(y)\,dy/y=1/[2\ell(\ell+1)]</annotation></semantics></math>.</li>
+<li><strong>Physical limits.</strong> A homogeneous lapse changes the time coordinate. Spatial flatness still allows metric perturbations. In empty unperturbed Minkowski space these focusing fluctuations vanish. Neither calculation compares the proper times of observers in voids and galaxies. We kept the original fits fixed and used all planned pairs, which share sources. The radial check reuses the transfers. None of these comparisons supplies independent evidence for the clock hypothesis.</li>
+</ul>
+<p><strong>Next decision.</strong> The <a href="35-lensing.html">strict short-scale test</a> still fails for ordinary bin pairs. DES reports shear correlations in angular bins. Before scoring any of them, project the signal and the uncertain short-scale contribution through the angular bin windows for both shear correlations. Check stability against nonlinear power and intrinsic alignments. A precise linear calculation alone cannot make those effects negligible.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="35-lensing.html">← Experiment 35</a><a href="37-shear.html">Experiment 37 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Do the clock models fit the microwave sky after light bends and scatters? · Dimensional Dynamics</title><meta name="description" content="Across 338 Planck bands, the dust-like clock fits better than the tracker. Its lead over the project reference requires adjusting power. The Planck ΛCDM control fits better than both.">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css?v=45">
+<script defer src="assets/app.js?v=45"></script></head><body data-study="25">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><img width="38" height="38" alt="" src="assets/mark.svg">Dimensional Dynamics</a>
+<nav><a href="index.html#experiments">Experiments</a><a href="method.html">Method</a><button id="theme" aria-label="Switch to dark mode" title="Change color theme"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 2a8 8 0 0 1 0 16Z"/></svg></button></nav></div></header>
+<main class="wrap" id="main">
+<div class="trail"><a href="index.html#experiments">← All experiments</a><span>20 December 2026</span></div>
+<section class="study"><div class="meta"><b>EXP. 25</b><span>Observations</span></div><h1>Do the clock models fit the microwave sky after light bends and scatters?</h1></section>
+<div class="columns"><aside class="panel contents"><div class="paneltop"><b>In this entry</b></div><a href="#measurements-from-planck">Measurements from Planck</a><a href="#theory-check-separate-from-the-data">Theory check, separate from the data</a><a href="#scoring-and-uncertainty">Scoring and uncertainty</a></aside><article><p><strong>The dust-like clock fits Planck's measured power better than the tracker. Its apparent advantage over the project's fixed ΛCDM reference depends on allowing a change in power.</strong> Keeping the predicted power gives the reference a better score. A separate comparison using Planck's published ΛCDM parameters fits better than either clock even without adjusting power.</p>
+<p><a href="24-peak-positions.html">Entry 24</a> found small differences in the positions of ten microwave peaks. Gravity along the light path blurs the peaks, and electrons released during reionization scatter some photons again. We calculated both effects before comparing the whole pattern of peaks and troughs with measurements.</p>
+<h2 id="measurements-from-planck">Measurements from Planck</h2>
+<p>We used 169 temperature (TT) and 169 E-mode polarization (EE) bands. Each band averages power over a small range of angular scales. A lower χ² means a closer fit. The planned test allowed one positive multiplier for the power of <strong>both</strong> spectra together. Peak locations were left untouched.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>History</th>
+<th style="text-align: right;">Fixed power χ²</th>
+<th style="text-align: right;">Fitted power multiplier</th>
+<th style="text-align: right;">Joint χ²</th>
+<th style="text-align: right;">TT alone χ²</th>
+<th style="text-align: right;">EE given TT χ²</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Project ΛCDM</td>
+<td style="text-align: right;">374.24</td>
+<td style="text-align: right;">0.9992 ± 0.0018</td>
+<td style="text-align: right;">374.05</td>
+<td style="text-align: right;">218.29</td>
+<td style="text-align: right;">155.76</td>
+</tr>
+<tr class="even">
+<td>Dust-like clock</td>
+<td style="text-align: right;">398.62</td>
+<td style="text-align: right;">0.9897 ± 0.0018</td>
+<td style="text-align: right;">364.19</td>
+<td style="text-align: right;">201.41</td>
+<td style="text-align: right;">162.78</td>
+</tr>
+<tr class="odd">
+<td>Tracker</td>
+<td style="text-align: right;">671.88</td>
+<td style="text-align: right;">0.9776 ± 0.0017</td>
+<td style="text-align: right;">504.74</td>
+<td style="text-align: right;">323.18</td>
+<td style="text-align: right;">181.56</td>
+</tr>
+<tr class="even">
+<td>Planck ΛCDM control, exploratory</td>
+<td style="text-align: right;">310.83</td>
+<td style="text-align: right;">0.9984 ± 0.0018</td>
+<td style="text-align: right;">310.04</td>
+<td style="text-align: right;">161.51</td>
+<td style="text-align: right;">148.53</td>
+</tr>
+</tbody>
+</table></div>
+<p><img alt="The tracker gives the highest joint score. The dust-like model gains most of its advantage over the fixed reference from the temperature bands. The Planck control gives the lowest score." src="assets/lensed_bands.png"/></p>
+<p><em>Left, the same data scored with and without fitting power. Right, we first estimate the multiplier using temperature alone, then predict polarization while allowing for correlated measurement errors and uncertainty in the temperature fit. The two contributions sum to the joint score.</em></p>
+<p>The dust-like clock needed a <strong>1.03% reduction</strong> in power. Relative to the project reference, the temperature score improved by 16.89 but the polarization prediction worsened by 7.03. The tracker performed worse than the dust-like clock in both tests, as predicted. A change in overall power cannot fix its pattern. We have not isolated the cause of that mismatch.</p>
+<p><strong>Why the second reference matters.</strong> After the planned tests, we used the rounded Plik best fit in <a href="https://arxiv.org/abs/1807.06209v4">Planck 2018 VI, Table 1</a> in CAMB. This uses Planck information, including polarization, and differs from our illustrative reference in several parameters. It is a check on the choice of baseline. Neither clock received an equivalent cosmological fit. The scores cannot establish a preference for a class of models.</p>
+<h2 id="theory-check-separate-from-the-data">Theory check, separate from the data</h2>
+<p>We kept the entry 24 peak windows and its geometric mapping <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>θ</mi><mo>*</mo></msub><mi>/</mi><msub><mi>θ</mi><mrow><mi>*</mi><mo>,</mo><mi>Λ</mi></mrow></msub><mo>−</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">L=(\ell+1/2)\theta_*/\theta_{*,\Lambda}-1/2</annotation></semantics></math> using the original last-scattering angles. A multipole <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>ℓ</mo><annotation encoding="application/x-tex">\ell</annotation></semantics></math> is a dimensionless angular frequency. The table compares the two clocks across five TT peaks and five EE peaks.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Calculation</th>
+<th style="text-align: right;">Raw RMS separation</th>
+<th style="text-align: right;">RMS after matching angles</th>
+<th style="text-align: right;">Largest matched change in TT minus EE gap</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original calculation</td>
+<td style="text-align: right;">4.925</td>
+<td style="text-align: right;">1.706</td>
+<td style="text-align: right;">0.465</td>
+</tr>
+<tr class="even">
+<td>Add reionization</td>
+<td style="text-align: right;">4.925</td>
+<td style="text-align: right;">1.706</td>
+<td style="text-align: right;">0.465</td>
+</tr>
+<tr class="odd">
+<td>Also add lensing</td>
+<td style="text-align: right;">4.941</td>
+<td style="text-align: right;">1.685</td>
+<td style="text-align: right;">0.461</td>
+</tr>
+<tr class="even">
+<td>Also average through Planck windows</td>
+<td style="text-align: right;">4.941</td>
+<td style="text-align: right;">1.685</td>
+<td style="text-align: right;">0.463</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both planned geometric predictions held. The matched separation exceeded one multipole and every gap change stayed below one. In an exploratory check we divided the predicted band powers by the response to constant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mo>ℓ</mo></msub><annotation encoding="application/x-tex">D_\ell</annotation></semantics></math>, used the same weights for effective multipoles, and fitted a quartic over seven bands around each peak. Averaging changed no predicted position by more than 0.026. We did not fit peaks to the noisy sky.</p>
+<p>We used the entry 18 solver with spatially flat general relativity, adiabatic scalar modes, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">H_0=68</annotation></semantics></math> km/s/Mpc, 2.72063 K, massless neutrinos, RECFAST and the same initial spectrum as entry 24. We added a smooth tanh ionization history with optical depth 0.0544 from Planck and <a href="https://arxiv.org/abs/astro-ph/0502425">lensing</a> from linear gravitational potentials. At high multipoles rescattering roughly multiplies primary power by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>τ</mi></mrow></msup><annotation encoding="application/x-tex">e^{-2\tau}</annotation></semantics></math>. A uniform factor preserves peak positions. Zero optical depth and zero lensing recover the original prescription. The fields supply physical stress in a spatially flat universe. A homogeneous time relabeling leaves observables unchanged. Empty Minkowski space has no microwave plasma, and these spectra compare no regional clocks.</p>
+<h2 id="scoring-and-uncertainty">Scoring and uncertainty</h2>
+<p>The <a href="https://arxiv.org/abs/1907.12875">2018 Plik-lite likelihood</a> supplies foreground-marginalized band powers and covariance. We used the <a href="https://github.com/heatherprince/planck-lite-py/tree/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_plik_lite">v22 files</a> distributed with <a href="https://arxiv.org/abs/1909.05869">Planck-lite-py</a>. Only complete TT and EE bands inside <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>≤</mo><mo>ℓ</mo><mo>≤</mo><mn>1500</mn></mrow><annotation encoding="application/x-tex">30\le\ell\le1500</annotation></semantics></math> enter, ending at 1494. We excluded the temperature–polarization cross-spectrum and kept the TT–EE covariance. The loader applies the supplied weights to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mo>ℓ</mo></msub><mo>=</mo><mn>2</mn><mi>π</mi><msub><mi>D</mi><mo>ℓ</mo></msub><mi>/</mi><mrow><mo form="prefix" stretchy="true">[</mo><mo>ℓ</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>ℓ</mo><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">C_\ell=2\pi D_\ell/[\ell(\ell+1)]</annotation></semantics></math> in squared microkelvin. It selects the covariance submatrix before inversion.</p>
+<p>For measured vector <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>, template <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> and covariance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>, minimize <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><mi>a</mi><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mo>−</mo><mi>a</mi><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">(y-at)^TC^{-1}(y-at)</annotation></semantics></math>. The dimensionless solution is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>a</mi><mo accent="true">̂</mo></mover><mo>=</mo><msup><mi>t</mi><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>y</mi><mi>/</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>t</mi><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\hat a=t^TC^{-1}y/(t^TC^{-1}t)</annotation></semantics></math> with conditional error <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>t</mi><mi>T</mi></msup><msup><mi>C</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><annotation encoding="application/x-tex">(t^TC^{-1}t)^{-1/2}</annotation></semantics></math>. All solutions are positive. This free multiplier rescales the finished spectra. A physical change in primordial amplitude would also change lensing.</p>
+<p>For the polarization prediction let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><msub><mi>C</mi><mrow><mi>E</mi><mi>T</mi></mrow></msub><msubsup><mi>C</mi><mrow><mi>T</mi><mi>T</mi></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msubsup></mrow><annotation encoding="application/x-tex">G=C_{ET}C_{TT}^{-1}</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><msub><mi>t</mi><mi>E</mi></msub><mo>−</mo><mi>G</mi><msub><mi>t</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">v=t_E-Gt_T</annotation></semantics></math>, where subscripts label blocks of the band vector. Fit <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mi>T</mi></msub><annotation encoding="application/x-tex">a_T</annotation></semantics></math> with error <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>s</mi><mi>T</mi></msub><annotation encoding="application/x-tex">s_T</annotation></semantics></math> from temperature alone. Score <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>E</mi></msub><mo>−</mo><mi>G</mi><msub><mi>y</mi><mi>T</mi></msub><mo>−</mo><msub><mi>a</mi><mi>T</mi></msub><mi>v</mi></mrow><annotation encoding="application/x-tex">y_E-Gy_T-a_Tv</annotation></semantics></math> with covariance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi>E</mi><mi>E</mi></mrow></msub><mo>−</mo><mi>G</mi><msub><mi>C</mi><mrow><mi>T</mi><mi>E</mi></mrow></msub><mo>+</mo><msubsup><mi>s</mi><mi>T</mi><mn>2</mn></msubsup><mi>v</mi><msup><mi>v</mi><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">C_{EE}-GC_{TE}+s_T^2vv^T</annotation></semantics></math>. This includes uncertainty from fitting the scale. With independent blocks <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">G=0</annotation></semantics></math>, but scale uncertainty still couples the predicted bands.</p>
+<ul>
+<li>We reproduced the published full validation log likelihood of −291.33481235, recovered an injected factor of 1.03 without noise and verified the score decomposition to within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup><annotation encoding="application/x-tex">10^{-8}</annotation></semantics></math>. No random skies were simulated.</li>
+<li>Finer sampling and more lensing padding shifted any peak by at most 0.034 and the matched RMS by less than 0.001. Joint scores changed by less than 0.20 with the ranking intact. <a href="https://arxiv.org/abs/1104.2933">CLASS</a> and <a href="https://arxiv.org/abs/astro-ph/9911177">CAMB</a> agreed within 0.042 multipoles and 0.34 in joint χ² on the project reference. CAMB did not validate the two scalar spectra.</li>
+<li>The same sky enters several comparisons. Earlier stages used Planck summaries and distance data to set parameters. Template errors, nonlinear lensing and uncertainty in the inherited plasma settings are outside the quoted errors. These are conditional checks with no discovery significance.</li>
+</ul>
+<p><strong>Next test.</strong> Give all three histories the same freedom in physical baryon density, expansion rate, primordial amplitude and tilt. Set bounds and a polarization prediction rule before fitting temperature. Recompute radiation density at the measured microwave temperature, recombination and lensing at every point. Previously inspected EE bands remain a diagnostic.</p>
+<p class="more"><a href="method.html">Data and methods <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20L20 4M5 4h15v15"/></svg></span></a></p></article></div>
+<nav class="paging"><a href="24-peak-positions.html">← Experiment 24</a><a href="26-temperature-fit.html">Experiment 26 →</a></nav>
+<dialog><button id="close">Close ×</button><img alt=""></dialog></main>
+<footer class="wrap"><span>Dimensional Dynamics &nbsp; / &nbsp; Research journal</span><a href="#main">Back to top ↑</a></footer>
+</body></html>
